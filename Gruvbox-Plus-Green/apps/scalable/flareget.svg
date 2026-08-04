@@ -20,7 +20,7 @@
    <path d="M 55.5 140.548 L 128 201.894 L 200.5 140.548 L 193.908 140.548 L 128 196.317 L 62.092 140.548 L 55.5 140.548 Z"/>
   </g>
   <linearGradient id="_lgradient_62" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(145,0,0,145,55.5,54.106)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%" style="stop-color:#91b47b"/>
+   <stop offset="0%" style="stop-color:#98b982"/>
    <stop offset="100%" style="stop-color:#6e9554"/>
   </linearGradient>
   <path fill="url(#_lgradient_62)" d="M 200.5 137.76 L 178.192 137.76 L 178.192 62.471 C 178.192 58.455 172.838 54.106 169.827 54.106 L 86.173 54.106 C 83.16 54.106 77.808 58.455 77.808 62.471 L 77.808 137.76 L 55.5 137.76 L 128 199.106 L 200.5 137.76 Z"/>

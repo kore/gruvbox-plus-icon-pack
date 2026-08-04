@@ -8,8 +8,8 @@
       <stop stop-opacity=".2" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient6" x1="140" x2="140" y1="12" y2="240" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb277" offset="0"/>
-      <stop stop-color="#759f59" offset="1"/>
+      <stop stop-color="#94b67e" offset="0"/>
+      <stop stop-color="#76a05a" offset="1"/>
     </linearGradient>
     <linearGradient id="_lgradient_9" x1=".5" x2=".5" y1="1" gradientTransform="matrix(46.944 0 0 13.868 141.87 151.69)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#504945" offset="0"/>
@@ -31,16 +31,16 @@
   <rect x="44.102" y="171.98" width="167.81" height="11.179" fill="#ebdbb2" stroke-width="1.1557" style="isolation:isolate"/>
   <path d="m58.502 148.63-14.412 23.634 167.69-0.10644-14.608-23.53h-138.68z" fill="url(#_lgradient_7)" stroke-width="1.1557" style="isolation:isolate"/>
   <path d="m62.124 56.092v112.1h79.744v-3.4668c0 1.9138 1.553 3.4668 3.4668 3.4668h43.916v-13.867h-43.916c-1.9138 0-3.4668 1.553-3.4668 3.4668v-86.678h-23.115v-6.9336h-23.113v-8.0898z" fill="#282828" opacity=".15" stroke-width="1.1557" style="isolation:isolate"/>
-  <path d="m62.125 53.454h33.515v112.1h-33.515z" fill="#83aa69" stroke-width="1.1557" style="isolation:isolate"/>
-  <path d="m95.64 65.011h-33.515v-11.557h33.515zm0 88.989h-33.515v11.557h33.515z" fill="#61844a" stroke-width="1.1557" style="isolation:isolate"/>
+  <path d="m62.125 53.454h33.515v112.1h-33.515z" fill="#86ad6d" stroke-width="1.1557" style="isolation:isolate"/>
+  <path d="m95.64 65.011h-33.515v-11.557h33.515zm0 88.989h-33.515v11.557h33.515z" fill="#5f8148" stroke-width="1.1557" style="isolation:isolate"/>
   <path d="m95.64 61.544h23.114v104.01h-23.114z" fill="#6e9554" stroke-width="1.1557" style="isolation:isolate"/>
-  <path d="m95.64 61.544v11.557h23.114v-11.557zm0 92.456v11.557h23.114v-11.557z" fill="#4a6439" stroke-width="1.1557" style="isolation:isolate"/>
-  <path d="m118.75 68.478h23.114v97.079h-23.114z" fill="#6a9051" stroke-width="1.1557" style="isolation:isolate"/>
-  <path d="m118.75 68.478v5.7785h23.114v-5.7785zm0 91.3v5.7785h23.114v-5.7785z" fill="#547240" stroke-width="1.1557" style="isolation:isolate"/>
+  <path d="m95.64 61.544v11.557h23.114v-11.557zm0 92.456v11.557h23.114v-11.557z" fill="#435c33" stroke-width="1.1557" style="isolation:isolate"/>
+  <path d="m118.75 68.478h23.114v97.079h-23.114z" fill="#698f50" stroke-width="1.1557" style="isolation:isolate"/>
+  <path d="m118.75 68.478v5.7785h23.114v-5.7785zm0 91.3v5.7785h23.114v-5.7785z" fill="#4f6b3c" stroke-width="1.1557" style="isolation:isolate"/>
   <path d="m145.34 151.69h43.917v13.868h-43.917c-1.9138 0-3.4671-1.5533-3.4671-3.4671v-6.9342c0-1.9138 1.5533-3.4671 3.4671-3.4671z" fill="url(#_lgradient_9)" stroke-width="1.1557" style="isolation:isolate"/>
   <path d="m145.34 154 43.917-4e-4v9.2303l-43.917 0.0153c-0.63783-8.9e-4 -1.1557-0.44501-1.1557-0.99156v-7.266c0-0.54615 0.51787-0.9889 1.1557-0.98801z" fill="url(#_lgradient_10)" stroke-width="1.0694" style="isolation:isolate"/>
-  <rect transform="rotate(-19.983)" x="101.9" y="134.9" width="23.114" height="63.563" fill="#60834a" style="paint-order:markers fill stroke"/>
-  <path d="m141.87 91.952 2.3697 6.5167 21.722-7.899-2.3697-6.5167z" fill="#3c512e" style="paint-order:markers fill stroke"/>
-  <path d="m161.22 145.17 2.3697 6.5167 21.722-7.899-2.3697-6.5167z" fill="#3c512e" style="paint-order:markers fill stroke"/>
+  <rect transform="rotate(-19.983)" x="101.9" y="134.9" width="23.114" height="63.563" fill="#5e8048" style="paint-order:markers fill stroke"/>
+  <path d="m141.87 91.952 2.3697 6.5167 21.722-7.899-2.3697-6.5167z" fill="#334527" style="paint-order:markers fill stroke"/>
+  <path d="m161.22 145.17 2.3697 6.5167 21.722-7.899-2.3697-6.5167z" fill="#334527" style="paint-order:markers fill stroke"/>
   <path d="m91 12c-72 0-85 15-85 87v56c0 70 13 85 85 85h74c72 0 85-15 85-85v-56c0-72-13-87-85-87zm0 4h74c68 0 80 15 80 83v56c0 66-12 81-80 81h-74c-68 0-80-15-80-81v-56c0-68 12-83 80-83z" fill="url(#linearGradient31)" style="isolation:isolate"/>
 </svg>

@@ -7,12 +7,12 @@
             <stop offset="1" stop-opacity=".498"/>
         </linearGradient>
         <clipPath id="d">
-            <path d="M361.938-212C507.235-212 528-191.287 528-46.125v116.25C528 215.286 507.235 236 361.937 236H214.063C68.766 236 48 215.286 48 70.125v-116.25C48-191.287 68.765-212 214.063-212z" fill="#83aa69"/>
+            <path d="M361.938-212C507.235-212 528-191.287 528-46.125v116.25C528 215.286 507.235 236 361.937 236H214.063C68.766 236 48 215.286 48 70.125v-116.25C48-191.287 68.765-212 214.063-212z" fill="#86ad6d"/>
         </clipPath>
         <linearGradient id="c" x1="256.038" x2="47.81" y1="273.39" y2="35.4" gradientTransform="matrix(.2697 0 0 .2697 -7.129 220.56)" gradientUnits="userSpaceOnUse">
-            <stop offset="0" stop-color="#83aa69"/>
-            <stop offset=".491" stop-color="#83aa69"/>
-            <stop offset="1" stop-color="#83aa69"/>
+            <stop offset="0" stop-color="#86ad6d"/>
+            <stop offset=".491" stop-color="#86ad6d"/>
+            <stop offset="1" stop-color="#86ad6d"/>
         </linearGradient>
         <linearGradient id="f" x1="56" x2="56" y1="288" y2="83.578" gradientTransform="rotate(90 88.529 33.158) scale(.19922)" gradientUnits="userSpaceOnUse" spreadMethod="reflect">
             <stop offset="0" stop-color="#ebdbb2"/>
@@ -35,7 +35,7 @@
     <g transform="matrix(.58796 0 0 .58796 -142.097 -745.494)" fill="#282828" filter="url(#g)" opacity=".3">
         <path d="M318.999 1302.178v5h5v-5zm10 0v5h5v-5zm10 0v5h5v-5zm-20 10v5h5v-5zm10 0v5h5v-5zm10 0v5h5v-5zm-20 10v5h5v-5zm10 0v5h5v-5zm10 0v5h5v-5zm-20 10v5h5v-5zm10 0v5h5v-5zm10 0v5h5v-5zm-20 10v5h5v-5zm10 0v5h5v-5zm10 0v5h5v-5z" opacity=".645"/>
     </g>
-    <path d="M45.463 20.14v2.939h2.94v-2.94zm5.88 0v2.939h2.939v-2.94zm5.879 0v2.939h2.94v-2.94zm-11.76 5.879v2.94h2.94v-2.94zm5.88 0v2.94h2.94v-2.94zm5.88 0v2.94h2.94v-2.94zm-11.76 5.88v2.94h2.94v-2.94zm5.88 0v2.94h2.94v-2.94zm5.88 0v2.94h2.94v-2.94zm-11.76 5.879v2.94h2.94v-2.94zm5.88 0v2.94h2.94v-2.94zm5.88 0v2.94h2.94v-2.94zm-11.76 5.88v2.94h2.94v-2.94zm5.88 0v2.94h2.94v-2.94zm5.88 0v2.94h2.94v-2.94z" fill="#83aa69" opacity=".645"/>
+    <path d="M45.463 20.14v2.939h2.94v-2.94zm5.88 0v2.939h2.939v-2.94zm5.879 0v2.939h2.94v-2.94zm-11.76 5.879v2.94h2.94v-2.94zm5.88 0v2.94h2.94v-2.94zm5.88 0v2.94h2.94v-2.94zm-11.76 5.88v2.94h2.94v-2.94zm5.88 0v2.94h2.94v-2.94zm5.88 0v2.94h2.94v-2.94zm-11.76 5.879v2.94h2.94v-2.94zm5.88 0v2.94h2.94v-2.94zm5.88 0v2.94h2.94v-2.94zm-11.76 5.88v2.94h2.94v-2.94zm5.88 0v2.94h2.94v-2.94zm5.88 0v2.94h2.94v-2.94z" fill="#86ad6d" opacity=".645"/>
     <g transform="matrix(.56757 0 0 .56757 .129 32.236)">
         <circle transform="matrix(0 -.12933 -.12933 0 2.444 -31.372)" cx="-258" cy="-256" r="176" fill-opacity=".996" filter="url(#h)" opacity=".1"/>
         <g transform="translate(99.7 -38.614) scale(.25866)">
@@ -43,10 +43,10 @@
             <circle transform="matrix(0 -1 -1 0 0 0)" cx="-157" cy="248" r="80" fill="#ebdbb2"/>
             <circle transform="matrix(0 -1 -1 0 0 0)" cx="-156" cy="248" r="80" fill="#282828"/>
             <path d="M-248 76a80 80 0 0 0-80 80 80 80 0 0 0 80 80 80 80 0 0 0 80-80 80 80 0 0 0-80-80zm0 28.622A51.378 51.378 0 0 1-196.624 156 51.378 51.378 0 0 1-248 207.378 51.378 51.378 0 0 1-299.379 156 51.378 51.378 0 0 1-248 104.622z" fill="url(#i)" opacity=".1"/>
-            <circle transform="matrix(0 -1 -1 0 0 0)" cx="-156" cy="248" r="64" fill="#60834a"/>
-            <circle transform="matrix(0 -1 -1 0 0 0)" cx="-156" cy="248" r="60" fill="#83aa69"/>
-            <circle transform="matrix(0 -1 -1 0 0 0)" cx="-156" cy="248" r="40" fill="#83aa69"/>
-            <circle transform="scale(-1 1) rotate(-82)" cx="-119.981" cy="267.198" r="20" fill="#83aa69"/>
+            <circle transform="matrix(0 -1 -1 0 0 0)" cx="-156" cy="248" r="64" fill="#5e8048"/>
+            <circle transform="matrix(0 -1 -1 0 0 0)" cx="-156" cy="248" r="60" fill="#86ad6d"/>
+            <circle transform="matrix(0 -1 -1 0 0 0)" cx="-156" cy="248" r="40" fill="#86ad6d"/>
+            <circle transform="scale(-1 1) rotate(-82)" cx="-119.981" cy="267.198" r="20" fill="#86ad6d"/>
             <circle transform="rotate(-8)" cx="-258.262" cy="113.158" r="6" fill="#ebdbb2" opacity=".3"/>
             <circle transform="rotate(-8)" cx="-276.333" cy="126.776" r="2" fill="#ebdbb2" opacity=".3"/>
             <circle cx="-222" cy="130" r="24" fill="#ebdbb2" opacity=".2"/>

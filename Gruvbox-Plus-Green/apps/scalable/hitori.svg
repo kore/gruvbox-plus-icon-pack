@@ -20,8 +20,8 @@
   </g>
   <defs>
     <linearGradient id="_lgradient_20" x1=".5" x2=".5" y1="1">
-      <stop stop-color="#597944" offset="0"/>
-      <stop stop-color="#7ba560" offset="1"/>
+      <stop stop-color="#557441" offset="0"/>
+      <stop stop-color="#7ea763" offset="1"/>
     </linearGradient>
   </defs>
   <path d="m47.365 43.973h32.939c1.0287 0 1.8639 0.83518 1.8639 1.8639v32.939c0 1.0287-0.83517 1.8639-1.8639 1.8639h-32.939c-1.0287 0-1.8639-0.83518-1.8639-1.8639v-32.939c0-1.0287 0.83517-1.8639 1.8639-1.8639z" fill="url(#_lgradient_20)"/>
@@ -34,7 +34,7 @@
   <path d="m90.143 43.973h32.939c1.0287 0 1.8639 0.83518 1.8639 1.8639v32.939c0 1.0287-0.83517 1.8639-1.8639 1.8639h-32.939c-1.0287 0-1.8639-0.83518-1.8639-1.8639v-32.939c0-1.0287 0.83517-1.8639 1.8639-1.8639z" fill="url(#_lgradient_21)"/>
   <defs>
     <linearGradient id="_lgradient_22" x2="0" y2="1">
-      <stop stop-color="#91b47b" offset="0"/>
+      <stop stop-color="#98b982" offset="0"/>
       <stop stop-color="#6e9554" offset="1"/>
     </linearGradient>
   </defs>
@@ -57,8 +57,8 @@
   <path d="m132.92 129.53h32.939c1.0287 0 1.8639 0.83517 1.8639 1.8639v32.939c0 1.0287-0.83518 1.8639-1.8639 1.8639h-32.939c-1.0287 0-1.8639-0.83517-1.8639-1.8639v-32.939c0-1.0287 0.83517-1.8639 1.8639-1.8639z" fill="url(#_lgradient_21)"/>
   <defs>
     <linearGradient id="_lgradient_31" x2="0" y2="1">
-      <stop stop-color="#6a9051" offset="0"/>
-      <stop stop-color="#547240" offset="1"/>
+      <stop stop-color="#698f50" offset="0"/>
+      <stop stop-color="#4f6b3c" offset="1"/>
     </linearGradient>
   </defs>
   <path d="m175.7 129.53h32.939c1.0287 0 1.8639 0.83517 1.8639 1.8639v32.939c0 1.0287-0.83518 1.8639-1.8639 1.8639h-32.939c-1.0287 0-1.8639-0.83517-1.8639-1.8639v-32.939c0-1.0287 0.83518-1.8639 1.8639-1.8639z" fill="url(#_lgradient_31)"/>

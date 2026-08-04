@@ -11,43 +11,43 @@
             <stop offset="1" stop-opacity=".498"/>
         </linearGradient>
         <clipPath id="l">
-            <path d="M361.938-212C507.235-212 528-191.287 528-46.125v116.25C528 215.286 507.235 236 361.937 236H214.063C68.766 236 48 215.286 48 70.125v-116.25C48-191.287 68.765-212 214.063-212z" fill="#83aa69"/>
+            <path d="M361.938-212C507.235-212 528-191.287 528-46.125v116.25C528 215.286 507.235 236 361.937 236H214.063C68.766 236 48 215.286 48 70.125v-116.25C48-191.287 68.765-212 214.063-212z" fill="#86ad6d"/>
         </clipPath>
         <linearGradient id="d" x1="332.436" x2="111.159" y1="91.745" y2="342.099" gradientTransform="translate(-40.663 -41.967)" gradientUnits="userSpaceOnUse">
-            <stop offset="0" stop-color="#85ac6b"/>
-            <stop offset=".446" stop-color="#91b47b"/>
+            <stop offset="0" stop-color="#89af70"/>
+            <stop offset=".446" stop-color="#98b982"/>
             <stop offset="1" stop-color="#665c54"/>
         </linearGradient>
         <linearGradient id="e" x1="285.584" x2="64.307" y1="50.334" y2="300.689" gradientTransform="translate(-40.663 -41.967)" gradientUnits="userSpaceOnUse">
-            <stop offset="0" stop-color="#526f3f"/>
+            <stop offset="0" stop-color="#4d683b"/>
             <stop offset="1" stop-color="#ebdbb2"/>
         </linearGradient>
         <linearGradient id="f" x1="229.5" x2="8.223" y1=".764" y2="251.118" gradientTransform="translate(-40.663 -41.967)" gradientUnits="userSpaceOnUse">
-            <stop offset="0" stop-color="#6a9051"/>
-            <stop offset="1" stop-color="#8eb277"/>
+            <stop offset="0" stop-color="#698f50"/>
+            <stop offset="1" stop-color="#94b67e"/>
         </linearGradient>
         <linearGradient id="g" x1="219.382" x2="-1.894" y1="-8.178" y2="242.176" gradientTransform="translate(-40.663 -41.967)" gradientUnits="userSpaceOnUse">
-            <stop offset="0" stop-color="#8eb277"/>
-            <stop offset="1" stop-color="#8eb277"/>
+            <stop offset="0" stop-color="#94b67e"/>
+            <stop offset="1" stop-color="#94b67e"/>
         </linearGradient>
         <linearGradient id="h" x1="226.072" x2="4.795" y1="-2.266" y2="248.089" gradientTransform="translate(-40.663 -41.967)" gradientUnits="userSpaceOnUse">
-            <stop offset="0" stop-color="#85ac6b"/>
-            <stop offset="1" stop-color="#85ac6b"/>
+            <stop offset="0" stop-color="#89af70"/>
+            <stop offset="1" stop-color="#89af70"/>
         </linearGradient>
         <linearGradient id="i" x1="272.921" x2="51.645" y1="39.144" y2="289.498" gradientTransform="translate(-40.663 -41.967)" gradientUnits="userSpaceOnUse">
-            <stop offset="0" stop-color="#6b9252"/>
-            <stop offset=".446" stop-color="#6b9252"/>
-            <stop offset="1" stop-color="#6b9252"/>
+            <stop offset="0" stop-color="#6b9152"/>
+            <stop offset=".446" stop-color="#6b9152"/>
+            <stop offset="1" stop-color="#6b9152"/>
         </linearGradient>
         <linearGradient id="j" x1="329.008" x2="107.731" y1="88.713" y2="339.068" gradientTransform="translate(-40.663 -41.967)" gradientUnits="userSpaceOnUse">
-            <stop offset="0" stop-color="#547240"/>
-            <stop offset=".446" stop-color="#547240"/>
-            <stop offset="1" stop-color="#547240"/>
+            <stop offset="0" stop-color="#4f6b3c"/>
+            <stop offset=".446" stop-color="#4f6b3c"/>
+            <stop offset="1" stop-color="#4f6b3c"/>
         </linearGradient>
         <linearGradient id="k" x1="339.125" x2="117.848" y1="97.656" y2="348.01" gradientTransform="translate(-40.663 -41.967)" gradientUnits="userSpaceOnUse">
             <stop offset="0" stop-color="#6e9554"/>
             <stop offset=".446" stop-color="#6e9554"/>
-            <stop offset="1" stop-color="#91b47b"/>
+            <stop offset="1" stop-color="#98b982"/>
         </linearGradient>
     </defs>
     <path d="M43.837 3.161c19.594 0 22.395 2.793 22.395 22.369v15.677c0 19.575-2.8 22.369-22.395 22.369H23.896c-19.594 0-22.394-2.794-22.394-22.37V25.53c0-19.576 2.8-22.369 22.394-22.369z" fill="none" opacity=".115" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.079" stroke="#282828"/>

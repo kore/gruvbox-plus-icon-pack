@@ -9,11 +9,11 @@
     </linearGradient>
     <radialGradient id="radialGradient11" cx="111.1" cy="264.35" r="122" gradientTransform="matrix(0 -2.1721 1.7623 -3.365e-8 -295.87 526.32)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#6e9554" offset="0"/>
-      <stop stop-color="#3c512e" offset="1"/>
+      <stop stop-color="#334527" offset="1"/>
     </radialGradient>
     <radialGradient id="radialGradient11-5" cx="176.33" cy="214.1" r="122" gradientTransform="matrix(4.0396e-8 1.1651 -1.2705 6.3e-8 312.01 -190.43)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#ebdbb2" offset="0"/>
-      <stop stop-color="#3c512e" stop-opacity="0" offset="1"/>
+      <stop stop-color="#334527" stop-opacity="0" offset="1"/>
     </radialGradient>
   </defs>
   <path d="m165 12c72 0 85 15 85 87v56c0 70-13 85-85 85h-74c-72 0-85-15-85-85v-56c0-72 13-87 85-87z" fill="url(#radialGradient11)" style="isolation:isolate"/>

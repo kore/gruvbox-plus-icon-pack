@@ -1,8 +1,8 @@
 <svg width="256" height="256" style="isolation:isolate" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
   <g transform="translate(0 -.1185)" filter="url(#a)">
     <linearGradient id="b" x1=".5002" x2=".5002" y2="1" gradientTransform="matrix(244,0,0,228,5.981,12.12)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb276" offset="0"/>
-      <stop stop-color="#60834a" offset="1"/>
+      <stop stop-color="#94b67d" offset="0"/>
+      <stop stop-color="#5e8048" offset="1"/>
     </linearGradient>
     <path d="m165 12.12c72 0 85 15 85 87v56c0 70-13 85-85 85h-74c-72 0-85-15-85-85v-56c0-72 13-87 85-87z" fill="url(#b)"/>
   </g>
@@ -15,13 +15,13 @@
     <circle cx="107" cy="130" r="13" fill="#1d2021" fill-rule="evenodd" stroke-linejoin="round" stroke-width="3.931" style="isolation:isolate"/>
     <path d="m107 118a12 12 0 0 0-0.0519 2e-3l0.2047 2e-3a12 12 0 0 0-0.1529-5e-3zm-3.381 0.4859a12 12 0 0 0-8.139 8.168l3.019-0.2639s4.401-0.4118 4.881-4.893zm6.785 7e-3 0.2146 3.004c0.4422 4.461 4.883 4.873 4.883 4.873l3.009 0.2417a12 12 0 0 0-8.107-8.119zm8.107 14.89-3.009 0.2417s-4.394 0.5233-4.871 4.873l-0.2417 3.009a12 12 0 0 0 8.122-8.124zm-23.01 0.0197a12 12 0 0 0 8.114 8.104l-0.2417-3.009c-0.5203-4.437-4.871-4.859-4.871-4.859z" fill="#282828" fill-rule="evenodd" stroke-linejoin="round" stroke-width="3.629" style="isolation:isolate"/>
     <path d="m114.9 126.7s-4.14-0.4195-4.549-4.55l-0.2955-3.224-6.056-0.0144-0.2978 3.239c-0.4442 4.15-4.547 4.55-4.547 4.55l-3.239 0.2949v6.056l3.239 0.2915s4.066 0.445 4.548 4.553l0.2967 3.239h6.056l0.2966-3.239c0.4416-4.028 4.548-4.549 4.548-4.549l3.239-0.2958v-6.056" color="#ebdbb2" fill="url(#radialGradient56)" stroke-width="7.408" style="isolation:isolate"/>
-    <path d="m171 109.3a5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5 5 5 0 0 1 5 5z" fill="#7ba560" fill-rule="evenodd" filter="url(#filter32)" opacity=".5" stroke-linejoin="round" stroke-width="3.78" style="isolation:isolate"/>
+    <path d="m171 109.3a5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5 5 5 0 0 1 5 5z" fill="#7ea763" fill-rule="evenodd" filter="url(#filter32)" opacity=".5" stroke-linejoin="round" stroke-width="3.78" style="isolation:isolate"/>
     <path d="m166 104.8c2.533-1e-5 4.587 2.054 4.587 4.587s-2.054 4.587-4.587 4.587c-2.533-1e-5 -4.587-2.054-4.587-4.587s2.054-4.587 4.587-4.587z" color="#ebdbb2" fill="url(#radialGradient33)" stroke-width="9.174" style="isolation:isolate"/>
-    <path d="m180.1 100.1a5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5 5 5 0 0 1 5 5z" fill="#91b47b" fill-rule="evenodd" filter="url(#filter31)" opacity=".5" stroke-linejoin="round" stroke-width="3.78" style="isolation:isolate"/>
+    <path d="m180.1 100.1a5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5 5 5 0 0 1 5 5z" fill="#98b982" fill-rule="evenodd" filter="url(#filter31)" opacity=".5" stroke-linejoin="round" stroke-width="3.78" style="isolation:isolate"/>
     <path d="m175.2 95.59c2.533-1e-5 4.587 2.054 4.587 4.587s-2.054 4.587-4.587 4.587c-2.533-1e-5 -4.587-2.054-4.587-4.587s2.054-4.587 4.587-4.587z" color="#ebdbb2" fill="url(#radialGradient35)" stroke-width="9.174" style="isolation:isolate"/>
-    <path d="m171 91a5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5 5 5 0 0 1 5 5z" fill="#8eb277" fill-rule="evenodd" filter="url(#filter30)" opacity=".5" stroke-linejoin="round" stroke-width="3.78" style="isolation:isolate"/>
+    <path d="m171 91a5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5 5 5 0 0 1 5 5z" fill="#94b67e" fill-rule="evenodd" filter="url(#filter30)" opacity=".5" stroke-linejoin="round" stroke-width="3.78" style="isolation:isolate"/>
     <path d="m166 86.41c2.533-1e-5 4.587 2.054 4.587 4.587s-2.054 4.587-4.587 4.587c-2.533-1e-5 -4.587-2.054-4.587-4.587s2.054-4.587 4.587-4.587z" color="#ebdbb2" fill="url(#radialGradient37)" stroke-width="9.174" style="isolation:isolate"/>
-    <path d="m161.8 100.2a5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5 5 5 0 0 1 5 5z" fill="#60834a" fill-rule="evenodd" filter="url(#filter29)" opacity=".5" stroke-linejoin="round" stroke-width="3.78" style="isolation:isolate"/>
+    <path d="m161.8 100.2a5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5 5 5 0 0 1 5 5z" fill="#5e8048" fill-rule="evenodd" filter="url(#filter29)" opacity=".5" stroke-linejoin="round" stroke-width="3.78" style="isolation:isolate"/>
     <path d="m156.8 95.59c2.533-1e-5 4.587 2.054 4.587 4.587s-2.054 4.587-4.587 4.587c-2.533-1e-5 -4.587-2.054-4.587-4.587s2.054-4.587 4.587-4.587z" color="#ebdbb2" fill="url(#radialGradient39)" stroke-width="9.174" style="isolation:isolate"/>
   </g>
   <defs>
@@ -49,20 +49,20 @@
       <stop stop-color="#282828" offset="1"/>
     </radialGradient>
     <radialGradient id="radialGradient33" cx="166.2" cy="112.9" r="4.587" gradientTransform="translate(-.2383 -3.587)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#7ba560" offset="0"/>
-      <stop stop-color="#597944" offset="1"/>
+      <stop stop-color="#7ea763" offset="0"/>
+      <stop stop-color="#557441" offset="1"/>
     </radialGradient>
     <radialGradient id="radialGradient35" cx="175.4" cy="103.8" r="4.587" gradientTransform="translate(-.2383 -3.587)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#91b47b" offset="0"/>
+      <stop stop-color="#98b982" offset="0"/>
       <stop stop-color="#6e9554" offset="1"/>
     </radialGradient>
     <radialGradient id="radialGradient37" cx="166.2" cy="94.59" r="4.587" gradientTransform="translate(-.2383 -3.587)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb277" offset="0"/>
-      <stop stop-color="#759f59" offset="1"/>
+      <stop stop-color="#94b67e" offset="0"/>
+      <stop stop-color="#76a05a" offset="1"/>
     </radialGradient>
     <radialGradient id="radialGradient39" cx="157.1" cy="103.8" r="4.587" gradientTransform="translate(-.2383 -3.587)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#60834a" offset="0"/>
-      <stop stop-color="#3c512e" offset="1"/>
+      <stop stop-color="#5e8048" offset="0"/>
+      <stop stop-color="#334527" offset="1"/>
     </radialGradient>
   </defs>
   <g transform="translate(.0005039 -.1185)" opacity=".5">

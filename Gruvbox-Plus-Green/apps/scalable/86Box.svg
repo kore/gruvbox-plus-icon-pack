@@ -12,8 +12,8 @@
             <stop stop-color="#282828" stop-opacity=".15" offset="1"/>
         </linearGradient>
         <linearGradient id="linearGradient57" x1="125.36" x2="125.36" y1="164.38" y2="169.61" gradientUnits="userSpaceOnUse">
-            <stop stop-color="#6a9051" offset="0"/>
-            <stop stop-color="#547240" offset="1"/>
+            <stop stop-color="#698f50" offset="0"/>
+            <stop stop-color="#4f6b3c" offset="1"/>
         </linearGradient>
         <linearGradient id="linearGradient68" x1="65.01" x2="73.885" y1="121.5" y2="139.5" gradientUnits="userSpaceOnUse">
             <stop stop-color="#d5c4a1" offset="0"/>
@@ -43,8 +43,8 @@
             <stop stop-color="#ebdbb2" stop-opacity="0" offset=".74659"/>
         </radialGradient>
         <linearGradient id="linearGradient87" x1="102.2" x2="102.2" y1="75.5" y2="90.337" gradientTransform="translate(.0040747 -.50102)" gradientUnits="userSpaceOnUse">
-            <stop stop-color="#8eb276" offset="0"/>
-            <stop stop-color="#60834a" offset="1"/>
+            <stop stop-color="#94b67d" offset="0"/>
+            <stop stop-color="#5e8048" offset="1"/>
         </linearGradient>
     </defs>
     <path d="m165 12c72 0 85 15 85 87v56c0 70-13 85-85 85h-74c-72 0-85-15-85-85v-56c0-72 13-87 85-87z" fill="url(#b)" style="isolation:isolate"/>
@@ -204,13 +204,13 @@
     </g>
     <g transform="matrix(1.2546,0,0,1.2546,-23.215,-46.26)">
         
-        <path d="m69.385 75.001a22.539 22.539 0 0 0-22.539 22.539 22.539 22.539 0 0 0 7.2063 16.461 22.539 22.539 0 0 0-7.2063 16.461 22.539 22.539 0 0 0 22.539 22.539 22.539 22.539 0 0 0 16.964-7.8524 22.053 22.053 0 0 0 16.85 7.8555 22.053 22.053 0 0 0 22.053-22.053 22.053 22.053 0 0 0-22.053-22.053 22.053 22.053 0 0 0-16.394 7.3386 22.539 22.539 0 0 0-2.0612-2.2636 22.539 22.539 0 0 0 7.1798-16.433 22.539 22.539 0 0 0-0.27088-3.4296c6.0732-5.324 15.054-5.8011 21.742-0.84221a7.4423 7.4423 0 0 0 10.412-1.5474 7.4423 7.4423 0 0 0-1.5459-10.41c-5.0833-3.7688-10.961-5.8185-16.9-6.2318v-0.0016c-7.3126-0.50885-14.718 1.466-20.851 5.7632a22.539 22.539 0 0 0-15.124-5.8394z" fill="none" opacity=".6" stroke="#282828" stroke-width="3.9853" style="paint-order:markers fill stroke"/><circle cx="103.2" cy="130.95" r="22.053" fill="#60834a" style="paint-order:markers fill stroke"/>
+        <path d="m69.385 75.001a22.539 22.539 0 0 0-22.539 22.539 22.539 22.539 0 0 0 7.2063 16.461 22.539 22.539 0 0 0-7.2063 16.461 22.539 22.539 0 0 0 22.539 22.539 22.539 22.539 0 0 0 16.964-7.8524 22.053 22.053 0 0 0 16.85 7.8555 22.053 22.053 0 0 0 22.053-22.053 22.053 22.053 0 0 0-22.053-22.053 22.053 22.053 0 0 0-16.394 7.3386 22.539 22.539 0 0 0-2.0612-2.2636 22.539 22.539 0 0 0 7.1798-16.433 22.539 22.539 0 0 0-0.27088-3.4296c6.0732-5.324 15.054-5.8011 21.742-0.84221a7.4423 7.4423 0 0 0 10.412-1.5474 7.4423 7.4423 0 0 0-1.5459-10.41c-5.0833-3.7688-10.961-5.8185-16.9-6.2318v-0.0016c-7.3126-0.50885-14.718 1.466-20.851 5.7632a22.539 22.539 0 0 0-15.124-5.8394z" fill="none" opacity=".6" stroke="#282828" stroke-width="3.9853" style="paint-order:markers fill stroke"/><circle cx="103.2" cy="130.95" r="22.053" fill="#5e8048" style="paint-order:markers fill stroke"/>
         <circle cx="103.2" cy="130.95" r="22.053" fill="url(#radialGradient84)" style="paint-order:markers fill stroke"/>
         <circle cx="103.2" cy="130.95" r="9.9902" fill="#282828" opacity=".3" style="paint-order:markers fill stroke"/>
         <circle cx="103.2" cy="130.95" r="9" fill="url(#linearGradient82)" style="paint-order:markers fill stroke"/>
         <path d="m105.36 75.077c-9.8992-0.6889-19.97 3.1682-26.822 11.186a7.4423 7.4423 0 0 0 0.82227 10.492 7.4423 7.4423 0 0 0 10.492-0.82226c5.9742-6.9899 16.157-8.1424 23.543-2.666a7.4423 7.4423 0 0 0 10.412-1.5469 7.4423 7.4423 0 0 0-1.5469-10.41c-5.0833-3.7688-10.961-5.8191-16.9-6.2324z" fill="url(#linearGradient87)" style="paint-order:markers fill stroke"/>
         
-        <path d="m69.385 75a22.539 22.539 0 0 0-22.539 22.539 22.539 22.539 0 0 0 7.207 16.461 22.539 22.539 0 0 0-7.207 16.461 22.539 22.539 0 0 0 22.539 22.539 22.539 22.539 0 0 0 22.539-22.539 22.539 22.539 0 0 0-7.1797-16.488 22.539 22.539 0 0 0 7.1797-16.434 22.539 22.539 0 0 0-22.539-22.539z" fill="#91b47b" style="paint-order:markers fill stroke"/>
+        <path d="m69.385 75a22.539 22.539 0 0 0-22.539 22.539 22.539 22.539 0 0 0 7.207 16.461 22.539 22.539 0 0 0-7.207 16.461 22.539 22.539 0 0 0 22.539 22.539 22.539 22.539 0 0 0 22.539-22.539 22.539 22.539 0 0 0-7.1797-16.488 22.539 22.539 0 0 0 7.1797-16.434 22.539 22.539 0 0 0-22.539-22.539z" fill="#98b982" style="paint-order:markers fill stroke"/>
         <circle cx="69.385" cy="97.539" r="22.539" fill="url(#radialGradient71)" style="paint-order:markers fill stroke"/>
         <circle cx="69.385" cy="130.46" r="22.539" fill="url(#radialGradient71-7)" style="paint-order:markers fill stroke"/>
         <circle cx="69.385" cy="130.5" r="9.9902" fill="#282828" opacity=".3" style="paint-order:markers fill stroke"/>

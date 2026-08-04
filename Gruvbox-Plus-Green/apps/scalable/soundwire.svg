@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" version="1.0" enable-background="new">
     <defs>
         <linearGradient id="c">
-            <stop offset="0" stop-color="#85ac6b"/>
-            <stop offset=".5" stop-color="#85ac6b"/>
-            <stop offset=".75" stop-color="#85ac6b"/>
-            <stop offset="1" stop-color="#85ac6b"/>
+            <stop offset="0" stop-color="#89af70"/>
+            <stop offset=".5" stop-color="#89af70"/>
+            <stop offset=".75" stop-color="#89af70"/>
+            <stop offset="1" stop-color="#89af70"/>
         </linearGradient>
         <linearGradient id="b">
             <stop offset="0" stop-color="#282828"/>
@@ -18,7 +18,7 @@
             <stop offset="1" stop-opacity=".498"/>
         </linearGradient>
         <clipPath id="h" clipPathUnits="userSpaceOnUse">
-            <path d="M361.938-212C507.235-212 528-191.287 528-46.125v116.25C528 215.286 507.235 236 361.937 236H214.063C68.766 236 48 215.286 48 70.125v-116.25C48-191.287 68.765-212 214.063-212z" fill="#83aa69"/>
+            <path d="M361.938-212C507.235-212 528-191.287 528-46.125v116.25C528 215.286 507.235 236 361.937 236H214.063C68.766 236 48 215.286 48 70.125v-116.25C48-191.287 68.765-212 214.063-212z" fill="#86ad6d"/>
         </clipPath>
         <linearGradient id="f" x1="127.568" x2="130.568" y1="62.432" y2="233.432" gradientUnits="userSpaceOnUse" xlink:href="#b"/>
         <linearGradient id="g" x1="-717.801" x2="-721.986" y1="-32.872" y2="545.802" gradientTransform="matrix(.40007 0 0 .40007 406.644 29.071)" gradientUnits="userSpaceOnUse" xlink:href="#c"/>

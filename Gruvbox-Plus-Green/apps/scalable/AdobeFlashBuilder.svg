@@ -2,7 +2,7 @@
   <defs>
     <linearGradient id="b-3" x1=".5002" x2=".5002" y2="1" gradientTransform="matrix(244 0 0 228 5.981 12)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#6e9554" offset="0"/>
-      <stop stop-color="#4a6439" offset="1"/>
+      <stop stop-color="#435c33" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient31-7" x1=".5002" x2=".5002" y2="1" gradientTransform="matrix(244,0,0,228,5.986,12)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#ebdbb2" stop-opacity=".2" offset="0"/>

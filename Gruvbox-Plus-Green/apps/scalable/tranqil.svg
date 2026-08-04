@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" style="isolation:isolate" width="256" height="256" viewBox="0 0 256 256">
  <g filter="url(#zVGM8V5ibNvrV5HcyhLinoUXdQZ1zQev)">
   <linearGradient id="_lgradient_160" x1=".458" x2="0" y1=".191" y2="1" gradientTransform="matrix(244.648309,0,0,228.338396,5.68,11.95)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%" style="stop-color:#83aa69"/>
-   <stop offset="100%" style="stop-color:#60834a"/>
+   <stop offset="0%" style="stop-color:#86ad6d"/>
+   <stop offset="100%" style="stop-color:#5e8048"/>
   </linearGradient>
   <path fill="url(#_lgradient_160)" d="M 165.688919 11.95 C 239.744626 11.95 250.328309 22.507198 250.328309 96.493859 L 250.328309 155.744653 C 250.328309 229.73091 239.744626 240.288396 165.688919 240.288396 L 90.319393 240.288396 C 16.26369 240.288396 5.68 229.73091 5.68 155.744653 L 5.68 96.493859 C 5.68 22.507198 16.26369 11.95 90.319393 11.95 L 165.688919 11.95 Z"/>
  </g>
  <linearGradient id="_lgradient_161" x1=".5" x2=".5" y1="0" y2="1" gradientTransform="matrix(138.364792,0,0,138.364792,38.556422,55.370128)" gradientUnits="userSpaceOnUse">
-  <stop offset="0%" style="stop-color:#a8c495"/>
-  <stop offset="100%" style="stop-color:#91b47b"/>
+  <stop offset="0%" style="stop-color:#b2cba2"/>
+  <stop offset="100%" style="stop-color:#98b982"/>
  </linearGradient>
  <circle fill="url(#_lgradient_161)" class="st11" cx="107.739" cy="124.553" r="69.182" vector-effect="non-scaling-stroke"/>
  <g opacity=".1">
   <path fill="#ebdbb2" d="M 107.738818 55.370942 C 69.530432 55.370942 38.556422 86.344952 38.556422 124.553338 C 38.570518 125.223964 38.594363 125.894342 38.627957 126.564269 C 39.74057 89.189916 70.347916 59.462601 107.738818 59.440494 C 145.108397 59.479374 175.69304 89.187758 176.817886 126.540424 C 176.86185 125.878585 176.896298 125.216155 176.921214 124.553338 C 176.921214 86.344952 145.947196 55.370942 107.738818 55.370942 Z"/>
  </g>
  <linearGradient id="_lgradient_162" x1=".5" x2=".499" y1="0" y2=".535" gradientTransform="matrix(244.573674,0,0,79.471744,5.729869,160.816652)" gradientUnits="userSpaceOnUse">
-  <stop offset="0%" style="stop-color:#91b47b"/>
+  <stop offset="0%" style="stop-color:#98b982"/>
   <stop offset="100%" style="stop-color:#6e9554"/>
  </linearGradient>
  <path fill="url(#_lgradient_162)" d="M 250.303543 161.666406 C 249.702783 230.299774 237.721848 240.288396 165.688919 240.288396 L 90.319393 240.288396 C 19.109076 240.288396 6.587 230.526609 5.729873 163.994891 C 5.695624 161.336451 250.320413 159.739092 250.303543 161.666406 Z"/>

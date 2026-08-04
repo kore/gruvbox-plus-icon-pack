@@ -12,8 +12,8 @@
       <stop stop-color="#1d2021" stop-opacity=".6039" offset="1"/>
     </linearGradient>
     <linearGradient id="b-9-6" x1=".6312" x2=".6312" y1=".4998" y2=".9998" gradientTransform="matrix(244,0,0,228,6.0037,11.996)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb277" offset="0"/>
-      <stop stop-color="#5f8148" offset="1"/>
+      <stop stop-color="#94b67e" offset="0"/>
+      <stop stop-color="#5c7d46" offset="1"/>
     </linearGradient>
     <radialGradient id="_rgradient_0-0" cx=".5" cy=".5" r=".5" gradientTransform="matrix(165,0,0,165,45.5,43.5)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#ebdbb2" offset="0"/>

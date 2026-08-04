@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" style="isolation:isolate" width="256" height="256" viewBox="0 0 256 256">
  <g filter="url(#yQbKI2kInfa5tUBcTfJ675QgLisCDLed)">
   <linearGradient id="_lgradient_22" x1=".187" x2=".19" y1=".005" y2=".999" gradientTransform="matrix(244.648,0,0,228.338,5.68,11.952)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%" style="stop-color:#8eb276"/>
-   <stop offset="100%" style="stop-color:#60834a"/>
+   <stop offset="0%" style="stop-color:#94b67d"/>
+   <stop offset="100%" style="stop-color:#5e8048"/>
   </linearGradient>
   <path fill="url(#_lgradient_22)" d="M 165.689 11.952 C 239.745 11.952 250.328 22.509 250.328 96.495 L 250.328 155.746 C 250.328 229.733 239.745 240.29 165.689 240.29 L 90.319 240.29 C 16.264 240.29 5.68 229.733 5.68 155.746 L 5.68 96.495 C 5.68 22.509 16.264 11.952 90.319 11.952 L 165.689 11.952 Z"/>
  </g>
@@ -21,12 +21,12 @@
   <g opacity=".2">
    <circle cx="86.917" cy="141.292" r="26.583" vector-effect="non-scaling-stroke"/>
   </g>
-  <circle fill="#6a9051" cx="86.917" cy="138.876" r="26.583" vector-effect="non-scaling-stroke"/>
+  <circle fill="#698f50" cx="86.917" cy="138.876" r="26.583" vector-effect="non-scaling-stroke"/>
   <circle fill="#372c1e" cx="84.5" cy="136.459" r="4.833" vector-effect="non-scaling-stroke"/>
   <g opacity=".2">
    <circle cx="169.08" cy="141.292" r="26.583" vector-effect="non-scaling-stroke"/>
   </g>
-  <circle fill="#6a9051" cx="169.08" cy="138.876" r="26.583" vector-effect="non-scaling-stroke"/>
+  <circle fill="#698f50" cx="169.08" cy="138.876" r="26.583" vector-effect="non-scaling-stroke"/>
   <circle fill="#372c1e" cx="171.497" cy="136.459" r="4.833" vector-effect="non-scaling-stroke"/>
   <path fill="#372c1e" d="M 176.06 78.778 C 176.28 79.277 161.837 85.16 149.583 90.614 C 137.328 96.067 131.904 99.025 131.683 98.527 C 131.556 98.238 139.107 93.443 144.213 90.972 C 154.08 86.712 164.021 82.138 176.06 78.778 L 176.06 78.778 Z"/>
   <path fill="#372c1e" d="M 165.678 104.117 C 165.151 104.257 159.129 98.486 153.382 90.791 C 147.636 83.099 144.344 76.398 144.866 76.259 C 145.391 76.12 149.069 82.245 154.816 89.938 C 160.562 97.631 166.2 103.979 165.675 104.117 L 165.678 104.117 Z"/>

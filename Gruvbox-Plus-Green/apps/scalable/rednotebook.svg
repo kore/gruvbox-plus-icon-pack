@@ -1,7 +1,7 @@
 <svg width="256" height="256" style="isolation:isolate" version="1.1" xmlns="http://www.w3.org/2000/svg">
   <g filter="url(#a)">
     <linearGradient id="b" x1=".50002" x2=".50002" y1="-.00051239" y2="1" gradientTransform="matrix(244.65,0,0,228.34,5.676,11.947)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#91b47b" offset="0"/>
+      <stop stop-color="#98b982" offset="0"/>
       <stop stop-color="#6e9554" offset="1"/>
     </linearGradient>
     <path d="m165.68 11.947c72.707 0 84.639 12.053 84.639 84.544v59.251c0 72.561-11.932 84.543-84.639 84.543h-75.37c-72.294 0-84.639-11.982-84.639-84.543v-59.251c0-72.491 12.329-84.544 84.639-84.544z" fill="url(#b)"/>
@@ -14,8 +14,8 @@
   </g>
   <defs>
     <linearGradient id="_lgradient_74" x1="-.379" x2=".463" y1="-.175" y2="1.085" gradientTransform="matrix(37.149 0 0 131.72 163.94 11.576)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb277" offset="0"/>
-      <stop stop-color="#8eb277" offset="1"/>
+      <stop stop-color="#94b67e" offset="0"/>
+      <stop stop-color="#94b67e" offset="1"/>
     </linearGradient>
   </defs>
   <g opacity=".4">

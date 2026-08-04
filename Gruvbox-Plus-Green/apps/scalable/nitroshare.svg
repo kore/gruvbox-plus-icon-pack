@@ -23,8 +23,8 @@
    <path id="path46" d="m90.5 99.75v52.5h22.5v-22.5l30 30h22.5v-52.5h-22.5v22.5l-30-30h-22.5z"/>
   </g>
   <linearGradient id="_lgradient_51" x1=".5" x2=".5" y2="1" gradientTransform="matrix(75,0,0,60,90.5,96)" gradientUnits="userSpaceOnUse">
-   <stop id="stop50" stop-color="#98b983" offset="0"/>
-   <stop id="stop52" stop-color="#8eb276" offset="1"/>
+   <stop id="stop50" stop-color="#a0be8c" offset="0"/>
+   <stop id="stop52" stop-color="#94b67d" offset="1"/>
   </linearGradient>
   <path id="path55" d="m90.5 96v52.5h22.5v-22.5l30 30h22.5v-52.5h-22.5v22.5l-30-30h-22.5z" fill="url(#_lgradient_51)"/>
  </g>

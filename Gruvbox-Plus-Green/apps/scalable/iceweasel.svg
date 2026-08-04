@@ -8,12 +8,12 @@
       <stop stop-opacity=".2" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient6" x1="140" x2="140" y1="12" y2="240" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#60834a" offset="0"/>
-      <stop stop-color="#3c512e" offset="1"/>
+      <stop stop-color="#5e8048" offset="0"/>
+      <stop stop-color="#334527" offset="1"/>
     </linearGradient>
     <radialGradient id="k" cx="167.7" cy="141.7" r="21.77" gradientTransform="matrix(1.063 0 .1928 1.164 -40 -175.2)" gradientUnits="userSpaceOnUse" xlink:href="#a"/>
     <linearGradient id="a">
-      <stop stop-color="#60834a" offset="0"/>
+      <stop stop-color="#5e8048" offset="0"/>
       <stop stop-color="#ebdbb2" offset="1"/>
     </linearGradient>
     <radialGradient id="l" cx="167.7" cy="141.7" r="21.77" gradientTransform="matrix(-.9206 -.5315 -.7489 .9116 530.6 -22.33)" gradientUnits="userSpaceOnUse" xlink:href="#a"/>

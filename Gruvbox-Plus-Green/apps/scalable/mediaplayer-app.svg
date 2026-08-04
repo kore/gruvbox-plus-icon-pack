@@ -6,7 +6,7 @@
             <stop offset="1" stop-color="#282828" stop-opacity="0"/>
         </linearGradient>
         <clipPath id="i">
-            <path d="M188.969 44C261.617 44 272 54.357 272 126.938v58.124C272 257.644 261.617 268 188.969 268H115.03C42.383 268 32 257.643 32 185.062v-58.125C32 54.358 42.383 44 115.031 44z" fill="#6a9051"/>
+            <path d="M188.969 44C261.617 44 272 54.357 272 126.938v58.124C272 257.644 261.617 268 188.969 268H115.03C42.383 268 32 257.643 32 185.062v-58.125C32 54.358 42.383 44 115.031 44z" fill="#698f50"/>
         </clipPath>
         <linearGradient id="h" x1="256" x2="256" y1="375" y2="135.281" gradientTransform="matrix(.1323 0 0 .1323 -.036 229.381)" gradientUnits="userSpaceOnUse">
             <stop offset="0" stop-color="#ebdbb2"/>
@@ -24,12 +24,12 @@
             <stop offset="1" stop-opacity=".498"/>
         </linearGradient>
         <clipPath id="d">
-            <path d="M361.938-212C507.235-212 528-191.287 528-46.125v116.25C528 215.286 507.235 236 361.937 236H214.063C68.766 236 48 215.286 48 70.125v-116.25C48-191.287 68.765-212 214.063-212z" fill="#83aa69"/>
+            <path d="M361.938-212C507.235-212 528-191.287 528-46.125v116.25C528 215.286 507.235 236 361.937 236H214.063C68.766 236 48 215.286 48 70.125v-116.25C48-191.287 68.765-212 214.063-212z" fill="#86ad6d"/>
         </clipPath>
         <linearGradient id="c" x1="24" x2="328" y1="28" y2="332" gradientTransform="matrix(.26458 0 0 .26458 -6.993 221.973)" gradientUnits="userSpaceOnUse">
-            <stop offset="0" stop-color="#83aa69"/>
-            <stop offset=".529" stop-color="#83aa69"/>
-            <stop offset="1" stop-color="#83aa69"/>
+            <stop offset="0" stop-color="#86ad6d"/>
+            <stop offset=".529" stop-color="#86ad6d"/>
+            <stop offset="1" stop-color="#86ad6d"/>
         </linearGradient>
     </defs>
     <path transform="matrix(.26458 0 0 .26458 0 3.404)" d="M162.537 3.568c72.648 0 83.031 10.357 83.031 82.938v58.125c0 72.58-10.383 82.937-83.031 82.937H88.599c-72.648 0-83.031-10.357-83.031-82.937V86.506c0-72.581 10.383-82.938 83.031-82.938z" filter="url(#a)" opacity=".1"/>

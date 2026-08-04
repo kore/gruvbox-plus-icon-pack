@@ -17,11 +17,11 @@
     </linearGradient>
     <linearGradient id="linearGradient955" x1="7.2784" x2="32.67" y1="18.67" y2="6.9034" gradientTransform="matrix(0 3.3086 -3.4015 0 231.96 21.82)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#6e9554" offset="0"/>
-      <stop stop-color="#4a6439" offset="1"/>
+      <stop stop-color="#435c33" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient4533" x1="25.199" x2="25.26" y1="17.299" y2="17.299" gradientTransform="matrix(4.2132 0 0 3.9982 29.409 30.694)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#ebdbb2" offset="0"/>
-      <stop stop-color="#4a6439" offset="1"/>
+      <stop stop-color="#435c33" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient5543" x1="35.5" x2="23" y1="17.5" y2="17.5" gradientTransform="matrix(4.2132 0 0 3.9982 29.409 30.694)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#282828" offset="0"/>

@@ -8,10 +8,10 @@
       <stop stop-color="#282828" stop-opacity=".14902" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient6" x1="6" x2="250" y1="127" y2="127" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#91b47b" offset="0"/>
-      <stop stop-color="#85ac6b" offset=".029661"/>
-      <stop stop-color="#91b47b" offset=".09887"/>
-      <stop stop-color="#7ea863" offset=".4"/>
+      <stop stop-color="#98b982" offset="0"/>
+      <stop stop-color="#89af70" offset=".029661"/>
+      <stop stop-color="#98b982" offset=".09887"/>
+      <stop stop-color="#81aa67" offset=".4"/>
       <stop stop-color="#6e9554" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient18" x1="152.7" x2="187.13" y1="112.61" y2="74.867" gradientTransform="translate(10.728 -10.761)" gradientUnits="userSpaceOnUse">

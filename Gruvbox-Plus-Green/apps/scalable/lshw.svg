@@ -9,8 +9,8 @@
       <stop stop-color="#928374" offset="1"/>
     </radialGradient>
     <linearGradient id="linearGradient8" x1="128" x2="128" y1="12" y2="240" gradientTransform="matrix(.88793 0 0 .88793 14.345 14.121)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb277" offset="0"/>
-      <stop stop-color="#759f59" offset="1"/>
+      <stop stop-color="#94b67e" offset="0"/>
+      <stop stop-color="#76a05a" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient6" x1="140" x2="140" y1="12" y2="240" gradientUnits="userSpaceOnUse">
       <stop stop-color="#504945" offset="0"/>

@@ -8,8 +8,8 @@
       <stop stop-color="#1d2021" stop-opacity=".25" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient15" x1="128" x2="128" y1="12" y2="240" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb276" offset="0"/>
-      <stop stop-color="#60834a" offset="1"/>
+      <stop stop-color="#94b67d" offset="0"/>
+      <stop stop-color="#5e8048" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient18" x1="115.02" x2="115.02" y1="50.301" y2="195" gradientTransform="translate(-.048828 3)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#504945" offset="0"/>

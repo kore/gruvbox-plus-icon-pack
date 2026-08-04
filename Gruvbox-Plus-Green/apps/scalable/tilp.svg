@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" style="isolation:isolate" width="256" height="256" viewBox="0 0 256 256">
  <g filter="url(#iiblS7Y8pmlMIRXVr4wy8p6v7ToxBmff)">
   <linearGradient id="_lgradient_438" x1=".5" x2=".5" y1="0" y2="1" gradientTransform="matrix(244.648,0,0,228.338,5.68,11.95)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%" style="stop-color:#98b983"/>
-   <stop offset="100%" style="stop-color:#8eb276"/>
+   <stop offset="0%" style="stop-color:#a0be8c"/>
+   <stop offset="100%" style="stop-color:#94b67d"/>
   </linearGradient>
   <path fill="url(#_lgradient_438)" d="M 165.689 11.95 C 239.745 11.95 250.328 22.507 250.328 96.494 L 250.328 155.745 C 250.328 229.731 239.745 240.288 165.689 240.288 L 90.319 240.288 C 16.264 240.288 5.68 229.731 5.68 155.745 L 5.68 96.494 C 5.68 22.507 16.264 11.95 90.319 11.95 L 165.689 11.95 Z"/>
  </g>
@@ -25,18 +25,18 @@
   </linearGradient>
   <path fill="url(#_lgradient_440)" d="M 92.58 53.96 C 88.083 53.966 84.482 58.805 84.506 64.811 L 84.694 111.785 L 84.882 158.759 L 84.926 169.599 C 84.99 185.614 97.109 198.491 112.099 198.472 L 144.569 198.43 C 159.559 198.411 171.575 185.503 171.511 169.488 L 171.468 158.648 L 171.28 111.674 L 171.092 64.7 C 171.068 58.695 167.428 53.865 162.931 53.87 L 92.58 53.96 Z"/>
   <linearGradient id="_lgradient_441" x1=".5" x2=".5" y1="0" y2="1" gradientTransform="matrix(71.749,-41.677,37.388,64.365,73.07,74.136)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%" style="stop-color:#98b983"/>
-   <stop offset="100%" style="stop-color:#8eb276"/>
+   <stop offset="0%" style="stop-color:#a0be8c"/>
+   <stop offset="100%" style="stop-color:#94b67d"/>
   </linearGradient>
   <path fill="url(#_lgradient_441)" d="M 93.483 62.279 C 93.235 62.662 92.823 63.534 92.828 64.778 L 93.003 108.453 L 162.944 108.014 L 162.77 64.734 C 162.765 63.482 162.344 62.584 162.086 62.195 L 93.483 62.279 Z"/>
-  <rect fill="#98b983" width="11.634" height="7.784" x="93.16" y="116.2" transform="matrix(1,-0.006,-0.001,1,0.117,0.619)"/>
-  <rect fill="#98b983" width="11.634" height="7.784" x="112.55" y="116.08" transform="matrix(1,-0.006,-0.001,1,0.118,0.741)"/>
-  <rect fill="#98b983" width="11.634" height="7.784" x="131.94" y="115.96" transform="matrix(1,-0.006,-0.001,1,0.118,0.863)"/>
-  <rect fill="#98b983" width="11.634" height="7.784" x="151.33" y="115.84" transform="matrix(1,-0.006,-0.001,1,0.118,0.985)"/>
-  <rect fill="#8eb277" width="11.634" height="7.784" x="93.14" y="131.76" transform="matrix(1,-0.006,-0.001,1,0.132,0.619)"/>
-  <rect fill="#83aa69" width="11.634" height="7.784" x="112.53" y="131.64" transform="matrix(1,-0.006,-0.001,1,0.133,0.74)"/>
-  <rect fill="#98b983" width="11.634" height="7.784" x="131.92" y="131.52" transform="matrix(1,-0.006,-0.001,1,0.133,0.862)"/>
-  <rect fill="#98b983" width="11.634" height="7.784" x="151.31" y="131.4" transform="matrix(1,-0.006,-0.001,1,0.133,0.984)"/>
+  <rect fill="#a0be8c" width="11.634" height="7.784" x="93.16" y="116.2" transform="matrix(1,-0.006,-0.001,1,0.117,0.619)"/>
+  <rect fill="#a0be8c" width="11.634" height="7.784" x="112.55" y="116.08" transform="matrix(1,-0.006,-0.001,1,0.118,0.741)"/>
+  <rect fill="#a0be8c" width="11.634" height="7.784" x="131.94" y="115.96" transform="matrix(1,-0.006,-0.001,1,0.118,0.863)"/>
+  <rect fill="#a0be8c" width="11.634" height="7.784" x="151.33" y="115.84" transform="matrix(1,-0.006,-0.001,1,0.118,0.985)"/>
+  <rect fill="#94b67e" width="11.634" height="7.784" x="93.14" y="131.76" transform="matrix(1,-0.006,-0.001,1,0.132,0.619)"/>
+  <rect fill="#86ad6d" width="11.634" height="7.784" x="112.53" y="131.64" transform="matrix(1,-0.006,-0.001,1,0.133,0.74)"/>
+  <rect fill="#a0be8c" width="11.634" height="7.784" x="131.92" y="131.52" transform="matrix(1,-0.006,-0.001,1,0.133,0.862)"/>
+  <rect fill="#a0be8c" width="11.634" height="7.784" x="151.31" y="131.4" transform="matrix(1,-0.006,-0.001,1,0.133,0.984)"/>
   <rect fill="#d5c4a1" width="11.634" height="7.784" x="93.13" y="147.33" transform="matrix(1,-0.006,-0.001,1,0.147,0.618)"/>
   <rect fill="#d5c4a1" width="11.634" height="7.784" x="112.52" y="147.21" transform="matrix(1,-0.006,-0.001,1,0.148,0.74)"/>
   <rect fill="#d5c4a1" width="11.634" height="7.784" x="131.91" y="147.08" transform="matrix(1,-0.006,-0.001,1,0.148,0.862)"/>

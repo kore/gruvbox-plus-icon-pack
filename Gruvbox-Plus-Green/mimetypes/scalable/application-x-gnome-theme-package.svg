@@ -5,20 +5,20 @@
       <stop stop-color="#d5c4a1" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient14" x1="128" x2="128" y1="15.001" y2="241" gradientTransform="translate(0,4.8e-4)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#3c512e" stop-opacity=".1" offset="0"/>
-      <stop stop-color="#3c512e" stop-opacity=".05477" offset=".2"/>
-      <stop stop-color="#3c512e" stop-opacity=".051237" offset=".70405"/>
-      <stop stop-color="#3c512e" stop-opacity=".05" offset=".80473"/>
-      <stop stop-color="#3c512e" stop-opacity=".1" offset="1"/>
+      <stop stop-color="#334527" stop-opacity=".1" offset="0"/>
+      <stop stop-color="#334527" stop-opacity=".05477" offset=".2"/>
+      <stop stop-color="#334527" stop-opacity=".051237" offset=".70405"/>
+      <stop stop-color="#334527" stop-opacity=".05" offset=".80473"/>
+      <stop stop-color="#334527" stop-opacity=".1" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient7-6-0" x1="186" x2="156" y1="45.006" y2="75.012" gradientTransform="matrix(1.0833 0 0 1.0833 -17.998 -1.2506)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb276" offset="0"/>
-      <stop stop-color="#60834a" offset=".3027"/>
-      <stop stop-color="#3c512e" offset="1"/>
+      <stop stop-color="#94b67d" offset="0"/>
+      <stop stop-color="#5e8048" offset=".3027"/>
+      <stop stop-color="#334527" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient22" x1="113.13" x2="185" y1="103.56" y2="160" gradientTransform="matrix(1.1587 0 0 1.1587 -20.316 18.819)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#3c512e" offset="0"/>
-      <stop stop-color="#8eb276" offset="1"/>
+      <stop stop-color="#334527" offset="0"/>
+      <stop stop-color="#94b67d" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient19" x1="113.13" x2="185" y1="103.56" y2="160" gradientTransform="matrix(1.1587 0 0 1.1587 -20.316 18.819)" gradientUnits="userSpaceOnUse" xlink:href="#linearGradient22"/>
   </defs>

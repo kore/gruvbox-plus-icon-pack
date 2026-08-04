@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" style="isolation:isolate" width="256" height="256" viewBox="0 0 256 256">
  <g filter="url(#m2zO29L74oMNOUst0GcehJvwMprAndOW)">
   <linearGradient id="_lgradient_708" x1=".5" x2=".5" y1="0" y2="1" gradientTransform="matrix(244.648,0,0,228.338,5.68,11.95)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%" style="stop-color:#98b983"/>
-   <stop offset="100%" style="stop-color:#7ba560"/>
+   <stop offset="0%" style="stop-color:#a0be8c"/>
+   <stop offset="100%" style="stop-color:#7ea763"/>
   </linearGradient>
   <path fill="url(#_lgradient_708)" d="M 165.689 11.95 C 239.745 11.95 250.328 22.507 250.328 96.494 L 250.328 155.745 C 250.328 229.731 239.745 240.288 165.689 240.288 L 90.319 240.288 C 16.264 240.288 5.68 229.731 5.68 155.745 L 5.68 96.494 C 5.68 22.507 16.264 11.95 90.319 11.95 L 165.689 11.95 Z"/>
  </g>
@@ -34,18 +34,18 @@
    <circle fill="#d5c4a1" cx="128" cy="97.474" r="30.526" vector-effect="non-scaling-stroke"/>
   </g>
   <g>
-   <circle fill="#8eb276" cx="93.658" cy="131.816" r="15.263" vector-effect="non-scaling-stroke"/>
-   <circle fill="#8eb276" cx="162.342" cy="131.816" r="15.263" vector-effect="non-scaling-stroke"/>
-   <circle fill="#8eb276" cx="150.895" cy="154.711" r="15.263" vector-effect="non-scaling-stroke"/>
-   <circle fill="#8eb276" cx="105.105" cy="154.711" r="15.263" vector-effect="non-scaling-stroke"/>
-   <circle fill="#8eb276" cx="128" cy="169.974" r="15.263" vector-effect="non-scaling-stroke"/>
-   <circle fill="#8eb276" cx="97.474" cy="112.737" r="7.632" vector-effect="non-scaling-stroke"/>
-   <circle fill="#8eb276" cx="158.526" cy="112.737" r="7.632" vector-effect="non-scaling-stroke"/>
+   <circle fill="#94b67d" cx="93.658" cy="131.816" r="15.263" vector-effect="non-scaling-stroke"/>
+   <circle fill="#94b67d" cx="162.342" cy="131.816" r="15.263" vector-effect="non-scaling-stroke"/>
+   <circle fill="#94b67d" cx="150.895" cy="154.711" r="15.263" vector-effect="non-scaling-stroke"/>
+   <circle fill="#94b67d" cx="105.105" cy="154.711" r="15.263" vector-effect="non-scaling-stroke"/>
+   <circle fill="#94b67d" cx="128" cy="169.974" r="15.263" vector-effect="non-scaling-stroke"/>
+   <circle fill="#94b67d" cx="97.474" cy="112.737" r="7.632" vector-effect="non-scaling-stroke"/>
+   <circle fill="#94b67d" cx="158.526" cy="112.737" r="7.632" vector-effect="non-scaling-stroke"/>
   </g>
   <path fill="#7c6f64" d="M 99.416 101.289 C 98.183 103.892 97.474 107.013 97.474 110.829 C 97.474 124.528 111.142 166.158 128 166.158 C 144.858 166.158 158.526 124.528 158.526 110.829 C 158.526 107.013 157.817 103.892 156.584 101.289 L 99.416 101.289 Z"/>
   <g>
-   <circle fill="#8eb277" cx="110.829" cy="110.829" r="9.539" vector-effect="non-scaling-stroke"/>
-   <circle fill="#8eb277" cx="145.171" cy="110.829" r="9.539" vector-effect="non-scaling-stroke"/>
+   <circle fill="#94b67e" cx="110.829" cy="110.829" r="9.539" vector-effect="non-scaling-stroke"/>
+   <circle fill="#94b67e" cx="145.171" cy="110.829" r="9.539" vector-effect="non-scaling-stroke"/>
   </g>
   <circle cx="145.171" cy="107.013" r="5.724" vector-effect="non-scaling-stroke"/>
   <circle cx="110.829" cy="107.013" r="5.724" vector-effect="non-scaling-stroke"/>

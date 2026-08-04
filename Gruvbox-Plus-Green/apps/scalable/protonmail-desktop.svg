@@ -12,8 +12,8 @@
       <stop stop-color="#3c3836" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient12" x1="108.98" x2="108.98" y1="64.17" y2="187.83" gradientTransform="matrix(1.2029 0 0 1.2029 -25.971 -25.992)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#a8c495" offset="0"/>
-      <stop stop-color="#61844a" offset="1"/>
+      <stop stop-color="#b2cba2" offset="0"/>
+      <stop stop-color="#5f8148" offset="1"/>
     </linearGradient>
   </defs>
   <path d="m165 12c72 0 85 15 85 87v56c0 70-13 85-85 85h-74c-72 0-85-15-85-85v-56c0-72 13-87 85-87z" fill="url(#linearGradient6)" style="isolation:isolate"/>

@@ -14,25 +14,25 @@
   </g>
   <g>
    <linearGradient id="_lgradient_31" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(123.205,0,0,113.318,5.687,126.971)" gradientUnits="userSpaceOnUse">
-    <stop offset="0%" style="stop-color:#8eb277"/>
-    <stop offset="50%" style="stop-color:#85ac6b"/>
-    <stop offset="100%" style="stop-color:#6b9252"/>
+    <stop offset="0%" style="stop-color:#94b67e"/>
+    <stop offset="50%" style="stop-color:#89af70"/>
+    <stop offset="100%" style="stop-color:#6b9152"/>
    </linearGradient>
    <path fill="url(#_lgradient_31)" d="M 96.76 240.288 L 90.319 240.288 C 17.042 240.288 5.91 229.952 5.687 158.036 L 128.892 126.971 L 96.76 240.288 L 96.76 240.288 Z"/>
    <linearGradient id="_lgradient_32" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(135.351,0,0,113.422,96.76,126.866)" gradientUnits="userSpaceOnUse">
-    <stop offset="0%" style="stop-color:#8eb277"/>
-    <stop offset="50%" style="stop-color:#8eb277"/>
-    <stop offset="100%" style="stop-color:#759f59"/>
+    <stop offset="0%" style="stop-color:#94b67e"/>
+    <stop offset="50%" style="stop-color:#94b67e"/>
+    <stop offset="100%" style="stop-color:#76a05a"/>
    </linearGradient>
    <path fill="url(#_lgradient_32)" d="M 96.76 240.288 L 165.689 240.288 C 199.175 240.288 219.684 238.13 232.11 228.93 L 232.11 228.93 L 129.307 126.866 L 128.892 126.971 L 96.76 240.288 L 96.76 240.288 Z"/>
    <linearGradient id="_lgradient_33" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(121.021,0,0,132.579,129.307,96.351)" gradientUnits="userSpaceOnUse">
-    <stop offset="0%" style="stop-color:#7ba560"/>
-    <stop offset="100%" style="stop-color:#597944"/>
+    <stop offset="0%" style="stop-color:#7ea763"/>
+    <stop offset="100%" style="stop-color:#557441"/>
    </linearGradient>
    <path fill="url(#_lgradient_33)" d="M 232.11 228.93 C 247.152 217.772 250.328 196.276 250.328 155.745 L 250.328 96.494 C 250.328 96.445 250.328 96.397 250.328 96.351 L 250.328 96.351 L 129.307 126.866 L 232.11 228.93 L 232.11 228.93 Z"/>
    <linearGradient id="_lgradient_34" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(123.326,0,0,135.17,5.68,22.866)" gradientUnits="userSpaceOnUse">
-    <stop offset="0%" style="stop-color:#78a35c"/>
-    <stop offset="100%" style="stop-color:#719a56"/>
+    <stop offset="0%" style="stop-color:#7aa55e"/>
+    <stop offset="100%" style="stop-color:#719a57"/>
    </linearGradient>
    <path fill="url(#_lgradient_34)" d="M 128.892 126.971 L 5.687 158.036 C 5.681 157.293 5.68 156.522 5.68 155.745 L 5.68 96.494 C 5.68 55.398 8.945 33.872 24.553 22.866 L 129.006 126.567 L 128.892 126.971 L 128.892 126.971 Z"/>
    <linearGradient id="_lgradient_35" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(0.415,0,0,0.403,128.892,126.567)" gradientUnits="userSpaceOnUse">
@@ -41,13 +41,13 @@
    </linearGradient>
    <path fill="url(#_lgradient_35)" d="M 128.892 126.971 L 129.307 126.866 L 129.307 126.866 L 129.006 126.567 L 128.892 126.971 L 128.892 126.971 Z"/>
    <linearGradient id="_lgradient_36" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(136.954,0,0,114.617,24.553,11.95)" gradientUnits="userSpaceOnUse">
-    <stop offset="0%" style="stop-color:#61844a"/>
-    <stop offset="100%" style="stop-color:#83aa69"/>
+    <stop offset="0%" style="stop-color:#5f8148"/>
+    <stop offset="100%" style="stop-color:#86ad6d"/>
    </linearGradient>
    <path fill="url(#_lgradient_36)" d="M 129.006 126.567 L 24.553 22.866 C 37.02 14.036 57.398 11.95 90.319 11.95 L 161.507 11.95 L 129.006 126.567 L 129.006 126.567 Z"/>
    <linearGradient id="_lgradient_37" x1=".187" x2=".19" y1=".005" y2=".999" gradientTransform="matrix(121.322,0,0,114.916,129.006,11.95)" gradientUnits="userSpaceOnUse">
-    <stop offset="0%" style="stop-color:#8eb276"/>
-    <stop offset="100%" style="stop-color:#60834a"/>
+    <stop offset="0%" style="stop-color:#94b67d"/>
+    <stop offset="100%" style="stop-color:#5e8048"/>
    </linearGradient>
    <path fill="url(#_lgradient_37)" d="M 129.006 126.567 L 129.307 126.866 L 129.307 126.866 L 250.328 96.351 L 250.328 96.351 C 250.314 22.493 239.696 11.95 165.689 11.95 L 161.507 11.95 L 129.006 126.567 L 129.006 126.567 Z"/>
   </g>

@@ -5,8 +5,8 @@
   <path transform="translate(0,-2)" d="m150 177v3.999h48v-3.999zm0 7.997v4.003h40v-4.003zm0 8.002v3.999h48v-3.999zm0 8.001v3.999h32v-3.999z" fill="#ebdbb2" opacity=".5"/>
   <defs>
     <linearGradient id="linearGradient26" x1="-160" x2="-160" y2="226" gradientTransform="translate(267,15)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#a8c495" offset="0"/>
-      <stop stop-color="#61844a" offset="1"/>
+      <stop stop-color="#b2cba2" offset="0"/>
+      <stop stop-color="#5f8148" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient30" x1="119" x2="137" y1="127" y2="127" gradientUnits="userSpaceOnUse">
       <stop stop-color="#a89984" offset="0"/>
@@ -33,9 +33,9 @@
   <rect x="124" y="90" width="8" height="18" ry="4" fill="#a89984" style="paint-order:markers fill stroke"/>
   <path d="m124 103c-2.77 0-5 2.23-5 5v38c0 2.77 2.23 5 5 5h8c2.77 0 5-2.23 5-5v-38c0-2.77-2.23-5-5-5v10c0 2.216-1.784 4-4 4s-4-1.784-4-4zm-1 31h10v12h-10z" fill="url(#linearGradient30)" style="paint-order:markers fill stroke"/>
   <path d="m124 99c-2.77 0-5 2.23-5 5v38c0 2.77 2.23 5 5 5h8c2.77 0 5-2.23 5-5v-38c0-2.77-2.23-5-5-5v10c0 2.216-1.784 4-4 4s-4-1.784-4-4zm-1 31h10v13h-10z" fill="#ebdbb2" style="paint-order:markers fill stroke"/>
-  <path d="m57 15c-9.9393 0-17 7.0595-17 17v43h176v-43c0-9.9405-7.0607-17-17-17z" fill="#61844a" opacity=".3" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="0" style="paint-order:markers fill stroke"/>
+  <path d="m57 15c-9.9393 0-17 7.0595-17 17v43h176v-43c0-9.9405-7.0607-17-17-17z" fill="#5f8148" opacity=".3" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="0" style="paint-order:markers fill stroke"/>
   <path d="m124.9 57.64v5.36h-18.52v-27.72h6.24v22.36zm24.28-18.04c-3.2392 3.3405-9.7476 11.606-13.68 18.16h14.12v5.24h-21.8v-3.72c2.2694-4.1336 7.6579-12.226 13.08-18.76h-12.44v-5.24h20.72z" fill="#ebdbb2" opacity=".15" aria-label="LZIP"/>
-  <path d="m124.9 54.64v5.36h-18.52v-27.72h6.24v22.36zm24.28-18.04c-3.2392 3.3405-9.7476 11.606-13.68 18.16h14.12v5.24h-21.8v-3.72c2.2694-4.1336 7.6579-12.226 13.08-18.76h-12.44v-5.24h20.72z" fill="#61844a" aria-label="LZIP"/>
+  <path d="m124.9 54.64v5.36h-18.52v-27.72h6.24v22.36zm24.28-18.04c-3.2392 3.3405-9.7476 11.606-13.68 18.16h14.12v5.24h-21.8v-3.72c2.2694-4.1336 7.6579-12.226 13.08-18.76h-12.44v-5.24h20.72z" fill="#5f8148" aria-label="LZIP"/>
   <path d="m106.38 32.28v3h6.2402v-3zm22.08 0v3h20.721v-3zm10.041 8.2402c-4.5508 5.8546-8.7471 12.24-10.68 15.76v3c2.2694-4.1336 7.658-12.225 13.08-18.76zm-25.881 14.121v3h12.281v-3zm24.785 0.11914c-0.67472 1.0218-1.3232 2.0315-1.9043 3h14.119v-3z" fill="#282828" opacity=".2"/>
   <path d="m57 15c-9.9393 0-17 7.0595-17 17v192c0 9.9393 7.0595 17 17 17h142c9.9405 0 17-7.0607 17-17v-192c0-9.9405-7.0607-17-17-17zm4.0332 5h133.93c9.3746 0 16.033 6.7474 16.033 16.248v183.5c0 9.4995-6.6575 16.248-16.033 16.248h-133.93c-9.3757 0-16.033-6.7486-16.033-16.248v-183.5c0-9.5007 6.6586-16.248 16.033-16.248z" fill="url(#linearGradient23)" style="paint-order:markers fill stroke"/>
 </svg>

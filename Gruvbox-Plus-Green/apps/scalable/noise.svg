@@ -13,12 +13,12 @@
             <stop offset="1" stop-opacity=".498"/>
         </linearGradient>
         <clipPath id="A">
-            <path d="M361.938-212C507.235-212 528-191.287 528-46.125v116.25C528 215.286 507.235 236 361.937 236H214.063C68.766 236 48 215.286 48 70.125v-116.25C48-191.287 68.765-212 214.063-212z" fill="#83aa69"/>
+            <path d="M361.938-212C507.235-212 528-191.287 528-46.125v116.25C528 215.286 507.235 236 361.937 236H214.063C68.766 236 48 215.286 48 70.125v-116.25C48-191.287 68.765-212 214.063-212z" fill="#86ad6d"/>
         </clipPath>
         <linearGradient id="p" x1="256" x2="256" y1="232" y2="400" gradientUnits="userSpaceOnUse" xlink:href="#a"/>
         <linearGradient id="a">
-            <stop offset="0" stop-color="#8eb277"/>
-            <stop offset="1" stop-color="#8eb277" stop-opacity="0"/>
+            <stop offset="0" stop-color="#94b67e"/>
+            <stop offset="1" stop-color="#94b67e" stop-opacity="0"/>
         </linearGradient>
         <linearGradient id="q" x1="256" x2="256" y1="232" y2="472" gradientTransform="translate(-40)" gradientUnits="userSpaceOnUse" xlink:href="#a"/>
         <linearGradient id="r" x1="256" x2="256" y1="200" y2="400" gradientTransform="translate(-80)" gradientUnits="userSpaceOnUse" xlink:href="#a"/>
@@ -32,8 +32,8 @@
         <linearGradient id="z" x1="256" x2="256" y1="128" y2="352" gradientTransform="translate(200)" gradientUnits="userSpaceOnUse" xlink:href="#a"/>
         <linearGradient id="e" x1="288" x2="288" y1="296" y2="72" gradientUnits="userSpaceOnUse" xlink:href="#b"/>
         <linearGradient id="b">
-            <stop offset="0" stop-color="#91b47b"/>
-            <stop offset="1" stop-color="#91b47b" stop-opacity="0"/>
+            <stop offset="0" stop-color="#98b982"/>
+            <stop offset="1" stop-color="#98b982" stop-opacity="0"/>
         </linearGradient>
         <linearGradient id="f" x1="216" x2="218" y1="326.102" y2="-32" gradientUnits="userSpaceOnUse" xlink:href="#b"/>
         <linearGradient id="g" x1="177.6" x2="176" y1="264" y2="136" gradientUnits="userSpaceOnUse" xlink:href="#b"/>
@@ -48,7 +48,7 @@
     </defs>
     <path d="M188.969 44C261.617 44 272 54.357 272 126.938v58.124C272 257.644 261.617 268 188.969 268H115.03C42.383 268 32 257.643 32 185.062v-58.125C32 54.358 42.383 44 115.031 44z" transform="matrix(.2697 0 0 .2697 -7.129 -8.706)" filter="url(#c)" opacity=".1"/>
     <path d="M188.969 46C261.617 46 272 56.357 272 128.938v58.125c0 72.58-10.383 82.937-83.031 82.937H115.03C42.383 270 32 259.643 32 187.062v-58.125C32 56.358 42.383 46 115.031 46z" transform="matrix(.2697 0 0 .2697 -7.129 -8.706)" filter="url(#d)" opacity=".2"/>
-    <path d="M43.837 3.161c19.594 0 22.395 2.793 22.395 22.369v15.677c0 19.575-2.8 22.369-22.395 22.369H23.896c-19.594 0-22.394-2.794-22.394-22.37V25.53c0-19.576 2.8-22.369 22.394-22.369z" fill="#91b47b"/>
+    <path d="M43.837 3.161c19.594 0 22.395 2.793 22.395 22.369v15.677c0 19.575-2.8 22.369-22.395 22.369H23.896c-19.594 0-22.394-2.794-22.394-22.37V25.53c0-19.576 2.8-22.369 22.394-22.369z" fill="#98b982"/>
     <g opacity="1">
         <path d="M272 72v16h32V72zm0 24v16h32V96zm0 24v16h32v-16zm0 24v16h32v-16zm0 24v16h32v-16zm0 24v16h32v-16zm0 24v16h32v-16zm0 24v16h32v-16zm0 24v16h32v-16z" transform="matrix(.13485 0 0 .13485 -4.971 -5.47)" fill="url(#e)"/>
         <path d="M200 40v16h32V40zm0 24v16h32V64zm0 24v16h32V88zm0 24v16h32v-16zm0 24v16h32v-16zm0 24v16h32v-16zm0 24v16h32v-16zm0 24v16h32v-16zm0 24v16h32v-16z" fill="url(#f)" transform="matrix(.13485 0 0 .13485 -.656 -1.154)"/>

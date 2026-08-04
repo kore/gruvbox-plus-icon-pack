@@ -8,16 +8,16 @@
       <stop stop-opacity=".2" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient26" x1="20.33" x2="64.87" y1="58.92" y2="47.83" gradientTransform="matrix(0 -4.545 4.864 0 -42.71 274.9)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#61844a" offset=".1016"/>
-      <stop stop-color="#91b47b" offset=".3957"/>
+      <stop stop-color="#5f8148" offset=".1016"/>
+      <stop stop-color="#98b982" offset=".3957"/>
     </linearGradient>
     <linearGradient id="linearGradient24" x1="20" x2="240" y1="30" y2="220" gradientTransform="matrix(0 .9344 -1.07 0 262.8 6.393)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#91b47b" offset=".2706"/>
-      <stop stop-color="#85ac6b" offset=".799"/>
+      <stop stop-color="#98b982" offset=".2706"/>
+      <stop stop-color="#89af70" offset=".799"/>
     </linearGradient>
   </defs>
   <path d="m165 12c72 0 85 15 85 87v56c0 70-13 85-85 85h-74c-72 0-85-15-85-85v-56c0-72 13-87 85-87z" fill="#504945" style="isolation:isolate"/>
-  <path d="m91.04 12c-72.18 0.01295-85.04 15.47-85.04 86l144 142h14.99c70.29 0 84.29-14.32 84.99-79.66l-137.8-148.3z" fill="#61844a" stroke-width=".9998"/>
+  <path d="m91.04 12c-72.18 0.01295-85.04 15.47-85.04 86l144 142h14.99c70.29 0 84.29-14.32 84.99-79.66l-137.8-148.3z" fill="#5f8148" stroke-width=".9998"/>
   <path d="m127.2 12c10.06 74.68 21.39 155.2 55.21 227.6 56.55-2.635 67.54-20.35 67.54-84.63v-56c0-72-13-87-85-87z" fill="url(#linearGradient26)"/>
   <path d="m112.2 12-106.2 86v57c0 70 13 85 85 85h59l96.84-185c-7.044-34.54-27.87-43-81.84-43z" fill="url(#linearGradient24)" stroke-width=".9998"/>
   <path d="m204.2 51.75h-152.5v152.5h152.5z" fill="#282828" stroke-width="3.812"/>

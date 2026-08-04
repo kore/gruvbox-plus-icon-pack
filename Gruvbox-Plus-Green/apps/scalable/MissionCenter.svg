@@ -5,11 +5,11 @@
   </linearGradient>
   <defs>
     <linearGradient id="linearGradient22">
-      <stop stop-color="#8eb276" stop-opacity=".20091" offset="0"/>
-      <stop stop-color="#8eb276" offset=".29661"/>
-      <stop stop-color="#8eb276" offset=".49859"/>
-      <stop stop-color="#8eb276" offset=".69986"/>
-      <stop stop-color="#8eb276" stop-opacity=".2" offset=".75424"/>
+      <stop stop-color="#94b67d" stop-opacity=".20091" offset="0"/>
+      <stop stop-color="#94b67d" offset=".29661"/>
+      <stop stop-color="#94b67d" offset=".49859"/>
+      <stop stop-color="#94b67d" offset=".69986"/>
+      <stop stop-color="#94b67d" stop-opacity=".2" offset=".75424"/>
     </linearGradient>
     <linearGradient id="linearGradient31" x1=".5002" x2=".5002" y2="1" gradientTransform="matrix(244,0,0,228,5.988,12)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#282828" stop-opacity=".1" offset="0"/>

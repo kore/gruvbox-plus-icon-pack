@@ -14,8 +14,8 @@
    <stop offset="1" stop-color="#3c3836"/>
   </linearGradient>
   <linearGradient id="paint1_linear" x1="70" x2="70" y1="58" y2="198" gradientUnits="userSpaceOnUse">
-   <stop offset="0" stop-color="#98b983"/>
-   <stop offset="1" stop-color="#98b983"/>
+   <stop offset="0" stop-color="#a0be8c"/>
+   <stop offset="1" stop-color="#a0be8c"/>
   </linearGradient>
   <clipPath id="clip0">
    <rect fill="#ebdbb2" width="256" height="256"/>

@@ -12,9 +12,9 @@
       <stop stop-color="#3c3836" offset="1"/>
     </linearGradient>
     <radialGradient id="radialGradient8" cx="250" cy="12.252" r="113.75" gradientTransform="matrix(-2.1451 0 -1.3856e-8 -2.0044 786.27 36.558)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#91b47b" offset="0"/>
+      <stop stop-color="#98b982" offset="0"/>
       <stop stop-color="#6e9554" offset=".5"/>
-      <stop stop-color="#61844a" offset="1"/>
+      <stop stop-color="#5f8148" offset="1"/>
     </radialGradient>
   </defs>
   <path d="m165 12c72 0 85 15 85 87v56c0 70-13 85-85 85h-74c-72 0-85-15-85-85v-56c0-72 13-87 85-87z" fill="url(#linearGradient6)" style="isolation:isolate"/>

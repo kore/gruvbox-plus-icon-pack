@@ -7,8 +7,8 @@
   <path fill="url(#_lgradient_21)" d="M 165.439 11.577 C 239.495 11.577 250.078 22.134 250.078 96.12 L 250.078 155.371 C 250.078 229.358 239.495 239.915 165.439 239.915 L 90.069 239.915 C 16.014 239.915 5.43 229.358 5.43 155.371 L 5.43 96.12 C 5.43 22.134 16.014 11.577 90.069 11.577 L 165.439 11.577 Z"/>
  </g>
  <linearGradient id="_lgradient_22" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(122.57,0,0,113.565,5.43,126.35)" gradientUnits="userSpaceOnUse">
-  <stop offset="0%" style="stop-color:#7ba560"/>
-  <stop offset="100%" style="stop-color:#7ba560"/>
+  <stop offset="0%" style="stop-color:#7ea763"/>
+  <stop offset="100%" style="stop-color:#7ea763"/>
  </linearGradient>
  <path fill="url(#_lgradient_22)" d="M 128 239.915 L 90.069 239.915 C 16.014 239.915 5.43 229.358 5.43 155.371 L 5.43 126.35 L 128 126.35 L 128 239.915 L 128 239.915 Z"/>
  <linearGradient id="_lgradient_23" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(122.078,0,0,113.565,128,126.35)" gradientUnits="userSpaceOnUse">
@@ -46,13 +46,13 @@
  </linearGradient>
  <path fill="url(#_lgradient_28)" d="M 180.289 33.963 L 180.289 60.213 L 154.039 60.213 L 154.039 77.713 L 180.289 77.713 L 180.289 103.963 L 197.789 103.963 L 197.789 77.713 L 224.039 77.713 L 224.039 60.213 L 197.789 60.213 L 197.789 33.963 L 180.289 33.963 Z"/>
  <linearGradient id="_lgradient_29" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(70,0,0,70,36.715,142.132)" gradientUnits="userSpaceOnUse">
-  <stop offset="0%" style="stop-color:#8eb277"/>
-  <stop offset="50%" style="stop-color:#8eb277"/>
-  <stop offset="100%" style="stop-color:#759f59"/>
+  <stop offset="0%" style="stop-color:#94b67e"/>
+  <stop offset="50%" style="stop-color:#94b67e"/>
+  <stop offset="100%" style="stop-color:#76a05a"/>
  </linearGradient>
  <path fill="url(#_lgradient_29)" d="M 71.715 142.132 L 89.215 177.132 L 106.715 212.132 L 71.715 212.132 L 36.715 212.132 L 54.215 177.132 L 71.715 142.132 Z"/>
  <g>
   <rect fill="#bdae93" width="15.556" height="62.222" x="208.48" y="157.69" transform="matrix(1,0,0,1,0,0)"/>
-  <path fill="#91b47b" d="M 154.039 169.355 L 189.039 182.966 L 224.039 196.577 L 224.039 169.355 L 224.039 142.132 L 189.039 155.744 L 154.039 169.355 Z"/>
+  <path fill="#98b982" d="M 154.039 169.355 L 189.039 182.966 L 224.039 196.577 L 224.039 169.355 L 224.039 142.132 L 189.039 155.744 L 154.039 169.355 Z"/>
  </g>
 </svg>

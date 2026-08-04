@@ -13,9 +13,9 @@
    <path fill="url(#_lgradient_65)" d="M 165.689 11.95 C 239.745 11.95 250.328 22.507 250.328 96.494 L 250.328 155.745 C 250.328 229.731 239.745 240.288 165.689 240.288 L 90.319 240.288 C 16.264 240.288 5.68 229.731 5.68 155.745 L 5.68 96.494 C 5.68 22.507 16.264 11.95 90.319 11.95 L 165.689 11.95 Z"/>
   </g>
   <linearGradient id="_lgradient_66" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(243.837,0,0,58.082,5.793,11.95)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%" style="stop-color:#8eb277"/>
-   <stop offset="50%" style="stop-color:#85ac6b"/>
-   <stop offset="100%" style="stop-color:#6b9252"/>
+   <stop offset="0%" style="stop-color:#94b67e"/>
+   <stop offset="50%" style="stop-color:#89af70"/>
+   <stop offset="100%" style="stop-color:#6b9152"/>
   </linearGradient>
   <path fill="url(#_lgradient_66)" d="M 165.689 11.95 C 229.814 11.95 246.349 19.866 249.63 70.024 C 235.436 70.137 -8.796 69.02 6.481 68.535 C 9.995 19.708 26.834 11.95 90.319 11.95 L 165.689 11.95 Z"/>
   <g opacity=".4">

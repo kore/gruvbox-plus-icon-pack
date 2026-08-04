@@ -12,8 +12,8 @@
       <stop stop-color="#282828" stop-opacity=".15" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient9" x1="45.787" x2="207.41" y1="208.67" y2="46.504" gradientTransform="matrix(.91936 0 0 .91936 8.5465 10.322)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#60834a" offset="0"/>
-      <stop stop-color="#8eb276" offset="1"/>
+      <stop stop-color="#5e8048" offset="0"/>
+      <stop stop-color="#94b67d" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient11" x1="76.269" x2="178.82" y1="38.345" y2="211.9" gradientTransform="matrix(.91936 0 0 .91936 8.5465 10.322)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#665c54" offset="0"/>

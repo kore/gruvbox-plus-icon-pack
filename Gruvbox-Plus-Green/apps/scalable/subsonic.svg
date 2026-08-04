@@ -21,15 +21,15 @@
   </g>
   <defs>
    <linearGradient id="_lgradient_40" x1=".5" x2=".5" y1="0" y2="1">
-    <stop offset="0%" style="stop-color:#98b983"/>
-    <stop offset="100%" style="stop-color:#8eb276"/>
+    <stop offset="0%" style="stop-color:#a0be8c"/>
+    <stop offset="100%" style="stop-color:#94b67d"/>
    </linearGradient>
   </defs>
   <path d="M 91.426 80.098 L 92.074 80.098 C 94.753 80.098 96.929 82.274 96.929 84.953 L 96.929 116.672 C 96.929 119.351 94.753 121.527 92.074 121.527 L 91.426 121.527 C 88.747 121.527 86.571 119.351 86.571 116.672 L 86.571 84.953 C 86.571 82.274 88.747 80.098 91.426 80.098 Z" style="fill:url(#_lgradient_40)"/>
   <linearGradient id="_lgradient_41" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(145,0,0,93.214,55.5,80.098)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%" style="stop-color:#8eb277"/>
-   <stop offset="50%" style="stop-color:#85ac6b"/>
-   <stop offset="100%" style="stop-color:#85ac6b"/>
+   <stop offset="0%" style="stop-color:#94b67e"/>
+   <stop offset="50%" style="stop-color:#89af70"/>
+   <stop offset="100%" style="stop-color:#89af70"/>
   </linearGradient>
   <path fill="url(#_lgradient_41)" d="M 120.75 80.098 C 116.733 80.098 112.464 83.296 112.464 87.268 L 112.464 95.641 C 99.012 99.892 90.196 111.767 86.571 118.938 C 82.946 111.767 60.679 108.58 60.679 108.58 L 60.679 126.705 L 55.5 126.705 L 55.5 147.42 L 60.679 147.42 L 60.679 162.955 C 60.537 162.955 82.946 159.768 86.571 152.598 C 90.196 159.768 109.875 173.313 138.875 173.313 C 167.875 173.313 200.5 157.636 200.5 133.876 C 200.468 116.99 186.291 102.58 164.25 95.627 L 164.25 87.268 C 164.25 83.296 161.017 80.098 157 80.098 L 120.75 80.098 Z"/>
   <circle fill="#ebdbb2" cx="138.357" cy="131.884" r="10.357" vector-effect="non-scaling-stroke"/>

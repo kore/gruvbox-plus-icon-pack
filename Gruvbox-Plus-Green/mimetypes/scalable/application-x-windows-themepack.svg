@@ -5,24 +5,24 @@
       <stop stop-color="#d5c4a1" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient22" x1="113.13" x2="185" y1="103.56" y2="160" gradientTransform="matrix(1.1587 0 0 1.1587 -20.316 18.819)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#3c512e" offset="0"/>
-      <stop stop-color="#8eb276" offset="1"/>
+      <stop stop-color="#334527" offset="0"/>
+      <stop stop-color="#94b67d" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient19" x1="113.13" x2="185" y1="103.56" y2="160" gradientTransform="matrix(1.1587 0 0 1.1587 -20.316 18.819)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#597944" offset="0"/>
-      <stop stop-color="#98b983" offset="1"/>
+      <stop stop-color="#557441" offset="0"/>
+      <stop stop-color="#a0be8c" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient7-6-0-15" x1="186" x2="156" y1="45.006" y2="75.012" gradientTransform="matrix(1.0833 0 0 1.0833 -20.497 1.2487)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#98b983" offset="0"/>
-      <stop stop-color="#7ba560" offset=".3027"/>
-      <stop stop-color="#597944" offset="1"/>
+      <stop stop-color="#a0be8c" offset="0"/>
+      <stop stop-color="#7ea763" offset=".3027"/>
+      <stop stop-color="#557441" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient14-6" x1="128" x2="128" y1="15.001" y2="241" gradientTransform="translate(0,4.8e-4)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#597944" stop-opacity=".1" offset="0"/>
-      <stop stop-color="#597944" stop-opacity=".047703" offset=".2"/>
-      <stop stop-color="#597944" stop-opacity=".051237" offset=".70405"/>
-      <stop stop-color="#597944" stop-opacity=".051237" offset=".80473"/>
-      <stop stop-color="#597944" stop-opacity=".1" offset="1"/>
+      <stop stop-color="#557441" stop-opacity=".1" offset="0"/>
+      <stop stop-color="#557441" stop-opacity=".047703" offset=".2"/>
+      <stop stop-color="#557441" stop-opacity=".051237" offset=".70405"/>
+      <stop stop-color="#557441" stop-opacity=".051237" offset=".80473"/>
+      <stop stop-color="#557441" stop-opacity=".1" offset="1"/>
     </linearGradient>
   </defs>
   <path d="m57 15c-9.9393 0-17 7.0595-17 17v192c0 9.9393 7.0595 17 17 17h142c9.9405 0 17-7.0607 17-17v-144l-64.999-64.999z" fill="url(#linearGradient26)" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="0" style="paint-order:markers fill stroke"/>

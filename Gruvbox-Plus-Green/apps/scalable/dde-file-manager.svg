@@ -7,8 +7,8 @@
       <stop stop-color="#282828" stop-opacity=".498" offset="1"/>
     </linearGradient>
     <linearGradient id="b" x1=".5" x2=".5" y1="-.0005124" y2="1" gradientTransform="matrix(244.6 0 0 228.3 5.676 11.95)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#60834a" offset="0"/>
-      <stop stop-color="#8eb276" offset="1"/>
+      <stop stop-color="#5e8048" offset="0"/>
+      <stop stop-color="#94b67d" offset="1"/>
     </linearGradient>
   </defs>
   <g transform="translate(.004996 -.116)" filter="url(#a)" style="isolation:isolate">
@@ -19,14 +19,14 @@
   </g>
   <path d="m55.33 53.67h145.3v145.3h-145.3v-145.3z" fill="#ebdbb2"/>
   <g opacity=".7">
-    <path transform="translate(.004996 -.116)" d="m5.671 125.1v30.63c0 72.56 12.34 84.54 84.64 84.54h75.37c72.71 0 84.64-11.98 84.64-84.54v-30.63h-244.6z" fill="#8eb276" opacity=".7" style="isolation:isolate"/>
+    <path transform="translate(.004996 -.116)" d="m5.671 125.1v30.63c0 72.56 12.34 84.54 84.64 84.54h75.37c72.71 0 84.64-11.98 84.64-84.54v-30.63h-244.6z" fill="#94b67d" opacity=".7" style="isolation:isolate"/>
   </g>
   <g opacity=".7">
-    <path d="m5.676 125.7v30h244.6v-30z" fill="#8eb276" opacity=".7" style="isolation:isolate"/>
+    <path d="m5.676 125.7v30h244.6v-30z" fill="#94b67d" opacity=".7" style="isolation:isolate"/>
   </g>
   <linearGradient id="_lgradient_144" x2="0" y2="1" gradientTransform="matrix(10,0,0,10,123,137)" gradientUnits="userSpaceOnUse">
-    <stop stop-color="#8eb277" offset="0"/>
-    <stop stop-color="#5f8148" offset="1"/>
+    <stop stop-color="#94b67e" offset="0"/>
+    <stop stop-color="#5c7d46" offset="1"/>
   </linearGradient>
   <g transform="translate(0 -.9745)">
     <circle cx="128" cy="142" r="9" fill="#665c54" vector-effect="non-scaling-stroke"/>

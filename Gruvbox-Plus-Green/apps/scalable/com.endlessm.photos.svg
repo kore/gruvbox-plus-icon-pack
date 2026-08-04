@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" style="isolation:isolate" width="256" height="256" viewBox="0 0 256 256">
  <g filter="url(#fsFnZCfilQJyi9stwZjyFCJLWXhU5F68)">
   <linearGradient id="_lgradient_121" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(244.648,0,0,228.338,5.682,11.95)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%" style="stop-color:#85ac6b"/>
-   <stop offset="100%" style="stop-color:#719a56"/>
+   <stop offset="0%" style="stop-color:#89af70"/>
+   <stop offset="100%" style="stop-color:#719a57"/>
   </linearGradient>
   <path fill="url(#_lgradient_121)" d="M 165.691 11.95 C 239.746 11.95 250.33 22.507 250.33 96.494 L 250.33 155.745 C 250.33 229.731 239.746 240.288 165.691 240.288 L 90.321 240.288 C 16.265 240.288 5.682 229.731 5.682 155.745 L 5.682 96.494 C 5.682 22.507 16.265 11.95 90.321 11.95 L 165.691 11.95 Z"/>
  </g>
@@ -10,7 +10,7 @@
   <path fill="#3c3836" d="M 44 97 L 83.5 123.5 L 106 65.5 L 121.5 122 L 143 97 L 155 133.5 L 175.5 61.5 L 199 93.5 L 222 71.5 L 227.5 122 L 241 59.5 L 250.33 155.745 C 250.33 229.731 239.746 240.288 165.691 240.288 L 90.321 240.288 C 16.265 240.288 5.682 229.731 5.682 155.745 L 44 97 Z"/>
  </g>
  <linearGradient id="_lgradient_122" x1=".567" x2=".567" y1="1.071" y2="-.742" gradientTransform="matrix(243.122,0,0,56.963,6.434,183.326)" gradientUnits="userSpaceOnUse">
-  <stop offset="0%" style="stop-color:#8eb277"/>
+  <stop offset="0%" style="stop-color:#94b67e"/>
   <stop offset="100%" style="stop-color:#ebdbb2"/>
  </linearGradient>
  <path fill="url(#_lgradient_122)" d="M 249.556 183.326 C 246.102 232.49 229.339 240.288 165.691 240.288 L 90.321 240.288 C 26.795 240.288 9.975 232.52 6.476 183.609 C 2.769 184.749 247.004 184.545 249.556 183.326 Z"/>
@@ -29,15 +29,15 @@
   </g>
   <defs>
    <linearGradient id="_lgradient_124" x1="0" x2="0" y1="0" y2="1">
-    <stop offset="0%" style="stop-color:#85ac6b"/>
-    <stop offset="100%" style="stop-color:#719a56"/>
+    <stop offset="0%" style="stop-color:#89af70"/>
+    <stop offset="100%" style="stop-color:#719a57"/>
    </linearGradient>
   </defs>
   <g filter="url(#8FEmq9fhOTvTyfpZfe93mZQw7HfwvEx4)">
    <path d="M 62 200.333 L 146 200.333 C 149.311 200.333 152 203.022 152 206.333 L 152 206.333 C 152 209.645 149.311 212.333 146 212.333 L 62 212.333 C 58.689 212.333 56 209.645 56 206.333 L 56 206.333 C 56 203.022 58.689 200.333 62 200.333 Z" style="fill:url(#_lgradient_124)"/>
   </g>
   <g filter="url(#amqTrp6NiiyL5mNcgbmrg94zgdPEUVo2)">
-   <circle fill="#fdfefd" cx="152" cy="206.333" r="12" vector-effect="non-scaling-stroke"/>
+   <circle fill="#e9f0e5" cx="152" cy="206.333" r="12" vector-effect="non-scaling-stroke"/>
   </g>
  </g>
 </svg>

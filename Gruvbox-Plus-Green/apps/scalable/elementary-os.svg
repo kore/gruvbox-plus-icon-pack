@@ -13,8 +13,8 @@
  </g>
  <defs>
   <linearGradient id="paint0_linear" x1="51.474" x2="52.096" y1="12.995" y2="239.997" gradientUnits="userSpaceOnUse">
-   <stop stop-color="#8eb276"/>
-   <stop offset="1" stop-color="#60834a"/>
+   <stop stop-color="#94b67d"/>
+   <stop offset="1" stop-color="#5e8048"/>
   </linearGradient>
   <clipPath id="clip0">
    <rect fill="#ebdbb2" width="256" height="256"/>

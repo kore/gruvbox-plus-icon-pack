@@ -38,11 +38,11 @@
     <linearGradient
        id="linearGradient5798">
       <stop
-         style="stop-color:#a8c495;stop-opacity:1"
+         style="stop-color:#b2cba2;stop-opacity:1"
          offset="0"
          id="stop5800" />
       <stop
-         style="stop-color:#61844a;stop-opacity:1"
+         style="stop-color:#5f8148;stop-opacity:1"
          offset="1"
          id="stop5802" />
     </linearGradient>
@@ -63,7 +63,7 @@
          offset="0"
          id="stop7578" />
       <stop
-         style="stop-color:#6b9252;stop-opacity:1"
+         style="stop-color:#6b9152;stop-opacity:1"
          offset="1"
          id="stop7580" />
     </linearGradient>
@@ -84,7 +84,7 @@
          offset="0"
          id="stop6691" />
       <stop
-         style="stop-color:#8eb277;stop-opacity:1"
+         style="stop-color:#94b67e;stop-opacity:1"
          offset="1"
          id="stop6695" />
     </linearGradient>
