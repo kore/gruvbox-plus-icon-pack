@@ -14,14 +14,14 @@
    <stop stop-color="#3c3836" offset="1"/>
   </linearGradient>
   <linearGradient id="paint1_linear" x1="104.72" x2="104.72" y1="11.95" y2="166.774" gradientUnits="userSpaceOnUse">
-   <stop stop-color="#8eb277" offset="1e-7"/>
-   <stop stop-color="#8eb277" offset=".5"/>
-   <stop stop-color="#759f59" offset="1"/>
+   <stop stop-color="#94b67e" offset="1e-7"/>
+   <stop stop-color="#94b67e" offset=".5"/>
+   <stop stop-color="#76a05a" offset="1"/>
   </linearGradient>
   <linearGradient id="paint2_linear" x1="5.67999" x2="5.67999" y1="11.95" y2="231.481" gradientUnits="userSpaceOnUse">
-   <stop stop-color="#8eb277" offset="1e-7"/>
-   <stop stop-color="#85ac6b" offset=".5"/>
-   <stop stop-color="#6b9252" offset="1"/>
+   <stop stop-color="#94b67e" offset="1e-7"/>
+   <stop stop-color="#89af70" offset=".5"/>
+   <stop stop-color="#6b9152" offset="1"/>
   </linearGradient>
   <linearGradient id="paint3_linear" x1="132.082" x2="132.082" y1="11.95" y2="240.29" gradientUnits="userSpaceOnUse">
    <stop stop-color="#ebdbb2" offset="0"/>

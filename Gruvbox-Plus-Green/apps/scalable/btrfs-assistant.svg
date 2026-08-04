@@ -12,12 +12,12 @@
       <stop stop-color="#1d2021" stop-opacity=".6039" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient30289" x1="101.77" x2="199.3" y1="58.614" y2="102.65" gradientTransform="matrix(2.0394 .76523 -.76523 2.0394 -116.87 -154.73)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#85ac6b" offset="0"/>
-      <stop stop-color="#91b47b" offset="1"/>
+      <stop stop-color="#89af70" offset="0"/>
+      <stop stop-color="#98b982" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient1426" x1="135.03" x2="626.78" y1="925.37" y2="925.37" gradientTransform="matrix(.29738 0 0 .29738 9.9795 -149.59)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#85ac6b" offset="0"/>
-      <stop stop-color="#91b47b" offset="1"/>
+      <stop stop-color="#89af70" offset="0"/>
+      <stop stop-color="#98b982" offset="1"/>
     </linearGradient>
   </defs>
   <path d="m165 12c72 0 85 15 85 87v56c0 70-13 85-85 85h-74c-72 0-85-15-85-85v-56c0-72 13-87 85-87z" fill="url(#linearGradient6)" style="isolation:isolate"/>

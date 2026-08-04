@@ -1,9 +1,9 @@
 <svg width="256" height="256" style="isolation:isolate" version="1.1" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
   <g filter="url(#3gqOY5mePjk6tgIlZuP4hAzbdNWqPbrA)">
     <linearGradient id="_lgradient_0" x1=".5" x2=".5" y1="1.059" y2="-.01584" gradientTransform="matrix(244.6 0 0 228.3 5.68 11.95)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#3c512e" offset=".008696"/>
-      <stop stop-color="#60834a" offset=".9783"/>
-      <stop stop-color="#60834a" offset=".9957"/>
+      <stop stop-color="#334527" offset=".008696"/>
+      <stop stop-color="#5e8048" offset=".9783"/>
+      <stop stop-color="#5e8048" offset=".9957"/>
     </linearGradient>
     <path d="m165.7 11.95c74.06 0 84.64 10.56 84.64 84.54v59.25c0 73.99-10.58 84.54-84.64 84.54h-75.37c-74.06 0-84.64-10.56-84.64-84.54v-59.25c0-73.99 10.58-84.54 84.64-84.54h75.37z" fill="url(#_lgradient_0)"/>
   </g>

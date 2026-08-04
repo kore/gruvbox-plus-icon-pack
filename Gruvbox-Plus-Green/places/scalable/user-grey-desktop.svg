@@ -1,6 +1,6 @@
 <svg width="256" height="256" version="1.1" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#282828; } .ColorScheme-Highlight { color:#8eb276; }</style>
+    <style id="current-color-scheme" type="text/css">.ColorScheme-Text { color:#282828; } .ColorScheme-Highlight { color:#94b67d; }</style>
   </defs>
   <path class="ColorScheme-Highlight" d="m16.833 39.881h222.32c2.1236 0 3.8332 1.7096 3.8332 3.8332v167.45c0 2.1236-1.7096 3.8332-3.8332 3.8332h-222.32c-2.1236 0-3.8332-1.7096-3.8332-3.8332v-167.45c0-2.1236 1.7096-3.8332 3.8332-3.8332z" fill="#928374"/>
   <path d="m58.004 204v3c0 3.324 2.676 6 6 6h8c3.324 0 6-2.676 6-6v-3c0 3.324-2.676 6-6 6h-8c-3.324 0-6-2.676-6-6zm30 0v3c0 3.324 2.676 6 6 6h8c3.324 0 6-2.676 6-6v-3c0 3.324-2.676 6-6 6h-8c-3.324 0-6-2.676-6-6zm30 0v3c0 3.324 2.676 6 6 6h8c3.324 0 6-2.676 6-6v-3c0 3.324-2.676 6-6 6h-8c-3.324 0-6-2.676-6-6zm30 0v3c0 3.324 2.676 6 6 6h8c3.324 0 6-2.676 6-6v-3c0 3.324-2.676 6-6 6h-8c-3.324 0-6-2.676-6-6zm30 0v3c0 3.324 2.676 6 6 6h8c3.324 0 6-2.676 6-6v-3c0 3.324-2.676 6-6 6h-8c-3.324 0-6-2.676-6-6z" fill="#ebdbb2" opacity=".1"/>

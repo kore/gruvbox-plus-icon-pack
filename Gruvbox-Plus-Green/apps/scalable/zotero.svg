@@ -12,7 +12,7 @@
       <stop stop-color="#282828" stop-opacity=".15" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient9" x1="57.5" x2="198.5" y1="57.5" y2="198.5" gradientTransform="translate(0,-2)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#91b47b" offset="0"/>
+      <stop stop-color="#98b982" offset="0"/>
       <stop stop-color="#6e9554" offset=".64972"/>
     </linearGradient>
   </defs>

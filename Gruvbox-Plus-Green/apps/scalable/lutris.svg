@@ -20,8 +20,8 @@
       <stop stop-color="#fbf1c7" offset="1"/>
     </linearGradient>
     <radialGradient id="radialGradient4544-0-1" cx="365.9" cy="-121.3" r="77.06" gradientTransform="matrix(.92967 .010679 -.011643 1.0552 -213.29 256.99)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb277" offset="0"/>
-      <stop stop-color="#85ac6b" offset="1"/>
+      <stop stop-color="#94b67e" offset="0"/>
+      <stop stop-color="#89af70" offset="1"/>
     </radialGradient>
   </defs>
   <path d="m165 12c72 0 85 15 85 87v56c0 70-13 85-85 85h-74c-72 0-85-15-85-85v-56c0-72 13-87 85-87z" fill="url(#b)" style="isolation:isolate"/>

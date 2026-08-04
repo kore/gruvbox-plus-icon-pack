@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" style="isolation:isolate" width="256" height="256" viewBox="0 0 256 256">
  <g filter="url(#XYxvnfJyzLbH1x4WFCHatdZOG3mHm5Df)">
   <linearGradient id="_lgradient_72" x1=".5" x2=".5" y1="1" y2="0" gradientTransform="matrix(244.648309,0,0,228.338396,5.68,11.95)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%" style="stop-color:#597944"/>
-   <stop offset="100%" style="stop-color:#7ba560"/>
+   <stop offset="0%" style="stop-color:#557441"/>
+   <stop offset="100%" style="stop-color:#7ea763"/>
   </linearGradient>
   <path fill="url(#_lgradient_72)" d="M 165.688919 11.95 C 239.744626 11.95 250.328309 22.507198 250.328309 96.493859 L 250.328309 155.744653 C 250.328309 229.73091 239.744626 240.288396 165.688919 240.288396 L 90.319393 240.288396 C 16.26369 240.288396 5.68 229.73091 5.68 155.744653 L 5.68 96.493859 C 5.68 22.507198 16.26369 11.95 90.319393 11.95 L 165.688919 11.95 Z"/>
  </g>
@@ -22,9 +22,9 @@
   <path d="M 128 95.556099 L 128 95.556099 C 136.487607 95.556099 143.378468 102.446959 143.378468 110.934567 L 143.378468 180.63675 C 143.378468 189.124357 136.487607 196.015218 128 196.015218 L 128 196.015218 C 119.512393 196.015218 112.621532 189.124357 112.621532 180.63675 L 112.621532 110.934567 C 112.621532 102.446959 119.512393 95.556099 128 95.556099 Z" style="fill:#ebdbb2"/>
   <defs>
    <linearGradient id="_lgradient_74" x1="0" x2="0" y1="0" y2="1">
-    <stop offset="0%" style="stop-color:#85ac6b"/>
-    <stop offset="50%" style="stop-color:#85ac6b"/>
-    <stop offset="100%" style="stop-color:#91b47b"/>
+    <stop offset="0%" style="stop-color:#89af70"/>
+    <stop offset="50%" style="stop-color:#89af70"/>
+    <stop offset="100%" style="stop-color:#98b982"/>
    </linearGradient>
   </defs>
   <path d="M 128 107.216546 L 128 107.216546 C 131.637546 107.216546 134.590772 110.169772 134.590772 113.807318 L 134.590772 175.970109 C 134.590772 179.607655 131.637546 182.560881 128 182.560881 L 128 182.560881 C 124.362454 182.560881 121.409228 179.607655 121.409228 175.970109 L 121.409228 113.807318 C 121.409228 110.169772 124.362454 107.216546 128 107.216546 Z" style="fill:url(#_lgradient_74)"/>

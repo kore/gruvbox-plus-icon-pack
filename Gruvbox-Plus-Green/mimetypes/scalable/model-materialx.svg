@@ -17,30 +17,30 @@
       <stop stop-opacity=".1" offset="1"/>
     </linearGradient>
     <linearGradient id="linear-gradient-2" x1="567.8" x2="426.1" y1="55.5" y2="300.93" gradientTransform="matrix(.24814 0 0 .24814 57.447 73.413)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#60834a" offset="0"/>
-      <stop stop-color="#8eb276" offset=".05"/>
-      <stop stop-color="#8eb276" offset=".08"/>
-      <stop stop-color="#60834a" offset=".2"/>
-      <stop stop-color="#60834a" offset=".5"/>
-      <stop stop-color="#3c512e" offset="1"/>
+      <stop stop-color="#5e8048" offset="0"/>
+      <stop stop-color="#94b67d" offset=".05"/>
+      <stop stop-color="#94b67d" offset=".08"/>
+      <stop stop-color="#5e8048" offset=".2"/>
+      <stop stop-color="#5e8048" offset=".5"/>
+      <stop stop-color="#334527" offset="1"/>
     </linearGradient>
     <linearGradient id="linear-gradient" x1="166.21" x2="402.46" y1="369.24" y2="-39.96" gradientTransform="matrix(.24814 0 0 .24814 57.447 73.413)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#3c512e" offset="0"/>
-      <stop stop-color="#60834a" offset=".38"/>
-      <stop stop-color="#3c512e" offset=".42"/>
-      <stop stop-color="#3c512e" offset=".58"/>
-      <stop stop-color="#60834a" offset=".62"/>
-      <stop stop-color="#3c512e" offset="1"/>
+      <stop stop-color="#334527" offset="0"/>
+      <stop stop-color="#5e8048" offset=".38"/>
+      <stop stop-color="#334527" offset=".42"/>
+      <stop stop-color="#334527" offset=".58"/>
+      <stop stop-color="#5e8048" offset=".62"/>
+      <stop stop-color="#334527" offset="1"/>
     </linearGradient>
   </defs>
   <path d="m57 15c-9.9393 0-17 7.0595-17 17v192c0 9.9393 7.0595 17 17 17h142c9.9405 0 17-7.0607 17-17v-144l-64.999-64.999z" fill="url(#linearGradient28)" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="0" style="paint-order:markers fill stroke"/>
-  <polygon class="cls-1" transform="matrix(.24814 0 0 .24814 57.447 73.413)" points="378.83 164.52 378.83 273.64 284.33 219.08" fill="#3c512e"/>
-  <polygon class="cls-2" transform="matrix(.24814 0 0 .24814 57.447 73.413)" points="378.83 273.64 378.83 164.52 473.33 219.08" fill="#60834a"/>
-  <polygon class="cls-3" transform="matrix(.24814 0 0 .24814 57.447 73.413)" points="473.33 219.08 473.33 328.2 378.83 273.64" fill="#8eb276"/>
+  <polygon class="cls-1" transform="matrix(.24814 0 0 .24814 57.447 73.413)" points="378.83 164.52 378.83 273.64 284.33 219.08" fill="#334527"/>
+  <polygon class="cls-2" transform="matrix(.24814 0 0 .24814 57.447 73.413)" points="378.83 273.64 378.83 164.52 473.33 219.08" fill="#5e8048"/>
+  <polygon class="cls-3" transform="matrix(.24814 0 0 .24814 57.447 73.413)" points="473.33 219.08 473.33 328.2 378.83 273.64" fill="#94b67d"/>
   <path class="cls-4" d="m81.102 73.652v27.076l23.449 13.539 23.449-13.539-23.449-13.539z" fill="#6e9554" stroke-width=".24814"/>
-  <path class="cls-4" d="m81.309 73.533v27.076l23.449 13.539 23.449-13.539-23.449-13.539z" fill="#61844a" opacity=".5" stroke-width=".24814"/>
-  <path class="cls-6" d="m80.896 73.771-23.449 13.537v54.154l23.449 13.537v-54.152z" fill="#91b47b" stroke-width=".24814"/>
-  <path class="cls-6" d="m81.309 73.652-23.449 13.537v54.154l23.449 13.537v-54.152z" fill="#61844a" opacity=".5" stroke-width=".24814"/>
+  <path class="cls-4" d="m81.309 73.533v27.076l23.449 13.539 23.449-13.539-23.449-13.539z" fill="#5f8148" opacity=".5" stroke-width=".24814"/>
+  <path class="cls-6" d="m80.896 73.771-23.449 13.537v54.154l23.449 13.537v-54.152z" fill="#98b982" stroke-width=".24814"/>
+  <path class="cls-6" d="m81.309 73.652-23.449 13.537v54.154l23.449 13.537v-54.152z" fill="#5f8148" opacity=".5" stroke-width=".24814"/>
   <path class="cls-8" d="m81.102 127.8 93.796-54.154v27.077l-93.796 54.154z" fill="url(#linear-gradient)" stroke-width=".24814"/>
   <path class="cls-10" d="m174.9 73.651 23.449 13.538v54.124l-23.449 13.538z" fill="url(#linear-gradient-2)" stroke-width=".24814"/>
   <path class="cls-5" d="m81.102 73.414-23.654 13.656v54.393l23.654 13.654 46.898-27.074 46.873 27.061 23.68-13.67v-54.363l-23.654-13.656-46.896 27.074zm-0.20508 0.59375v26.363c-7.612-4.3916-15.222-8.7867-22.832-13.182zm0.41211 0 22.83 13.182-22.83 13.182zm93.383 0v26.602l-93.383 53.916v-26.602zm0.41211 0 23.037 13.301v53.887l-23.037 13.299c-0.38719-157.8 0.82278 122.57 0-80.486zm-117.24 13.537 22.83 13.184c-7.6093 4.3952-15.22 8.788-22.83 13.182zm46.486 0v26.365l-22.832-13.182c7.6114-4.3933 15.222-8.7885 22.832-13.184zm0.41211 0.0117 22.828 13.172-22.828 13.18zm-23.861 13.529v26.361c-7.6114-4.392-15.222-8.7859-22.832-13.18zm0.41211 0 22.832 13.18-22.832 13.182zm93.383 0v26.361l-22.83-13.18zm-23.242 13.416 23.242 13.42v26.604l-46.279-26.721zm-93.59 0.11914c7.6084 4.3973 15.219 8.7903 22.83 13.184-7.6088 4.3959-15.219 8.7887-22.83 13.182zm23.037 13.539v26.365l-22.832-13.182c7.61-4.3958 15.221-8.7896 22.832-13.184z" fill="#ebdbb2" stroke-width=".24814"/>

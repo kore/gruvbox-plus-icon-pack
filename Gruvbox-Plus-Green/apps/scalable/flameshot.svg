@@ -1,8 +1,8 @@
 <svg width="256" height="256" style="isolation:isolate" version="1.1" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
   <g filter="url(#sgnKPsGDqDbWadPozxyyhRR5jA7tTWWl)">
     <linearGradient id="_lgradient_0" x2="0" y2="1" gradientTransform="matrix(244.65 0 0 228.34 5.68 11.95)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#83aa69" offset="0"/>
-      <stop stop-color="#61844a" offset="1"/>
+      <stop stop-color="#86ad6d" offset="0"/>
+      <stop stop-color="#5f8148" offset="1"/>
     </linearGradient>
     <path d="m165.69 11.95c74.056 0 84.639 10.557 84.639 84.544v59.251c0 73.986-10.583 84.543-84.639 84.543h-75.37c-74.055 0-84.639-10.557-84.639-84.543v-59.251c0-73.987 10.584-84.544 84.639-84.544h75.37z" fill="url(#_lgradient_0)"/>
   </g>
@@ -17,17 +17,17 @@
   </g>
   <linearGradient id="_lgradient_2" x1=".987" x2=".014" y1=".052" y2="1.004" gradientTransform="matrix(138.06 0 0 140.74 71.638 70.55)" gradientUnits="userSpaceOnUse">
     <stop stop-color="#6e9554" offset="0"/>
-    <stop stop-color="#4a6439" offset="1"/>
+    <stop stop-color="#435c33" offset="1"/>
   </linearGradient>
   <path d="m72.382 210.53c-2.162-2.323 0.973-4.747 1.991-8.615 3.564-13.777 12.821-26.625 26.933-37.38 3.575-2.724 13.42-8.308 21.877-12.409 17.24-8.359 22.568-12.752 27.365-22.561l6.448-21.237c0.899 2.469 23.628-7.259 33.31-14.542 8.041-6.05 14.072-10.229 19.274-23.235 0 0 0.367 7.226-0.168 10.779-3.004 19.939-9.263 42.87-16.912 58.081-11.212 22.298-23.863 31.933-45.737 34.837-20.857 2.768-34.151 6.376-46.925 12.734-12.544 6.244-22.682 14.661-25.739 21.371-1.19 2.611-0.691 3.837-1.717 2.177z" fill="url(#_lgradient_2)"/>
   <linearGradient id="_lgradient_3" x1=".878" x2=".326" y1=".158" y2="1.212" gradientTransform="matrix(87.762 0 0 167.36 69.572 40.733)" gradientUnits="userSpaceOnUse">
-    <stop stop-color="#85ac6b" offset="0"/>
-    <stop stop-color="#6b9252" offset="1"/>
+    <stop stop-color="#89af70" offset="0"/>
+    <stop stop-color="#6b9152" offset="1"/>
   </linearGradient>
   <path d="m72.817 208.08c-11.015 0.734 7.831-74.445 29.2-104.31 10.536-5.085 23.252-15.019 31.77-25.629 12.51-15.583 12.489-37.416 12.489-37.416s13.322 44.93 10.72 67.594c-1.211 10.552-5.064 21.472-11.994 29.521-9.064 10.527-27.033 17.113-37.82 22.777-25.671 13.48-34.887 47.338-34.365 47.46z" fill="url(#_lgradient_3)"/>
   <linearGradient id="_lgradient_4" x1=".638" x2=".571" y1=".291" y2="1.062" gradientTransform="matrix(57.901 0 0 155.71 46.306 55.798)" gradientUnits="userSpaceOnUse">
-    <stop stop-color="#8eb277" offset="0"/>
-    <stop stop-color="#759f59" offset="1"/>
+    <stop stop-color="#94b67e" offset="0"/>
+    <stop stop-color="#76a05a" offset="1"/>
   </linearGradient>
   <path d="m65.926 201.61c-12.239-18.408-19.62-36.953-19.62-49.292 0-7.439 2.359-14.307 7.06-20.557 15.856-21.078 25.94-46.946 26.129-67.028 0.047-4.915 0.205-8.936 0.351-8.936 0.147 0 2.624 3.675 5.506 8.166 16.081 25.069 22.334 49.736 16.98 66.979-2.011 6.477-3.746 9.27-14.788 23.813-13.323 17.546-18.917 36.784-15.27 52.514 0.507 2.184 0.804 4.089 0.661 4.232s-3.297-4.308-7.009-9.891z" fill="url(#_lgradient_4)"/>
 </svg>

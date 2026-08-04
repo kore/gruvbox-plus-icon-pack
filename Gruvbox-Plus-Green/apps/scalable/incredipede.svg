@@ -14,15 +14,15 @@
     <radialGradient id="_rgradient_38" cx=".5" cy=".5" r=".5" gradientTransform="matrix(93.3 0 0 87.6 81.35 85.24)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#282828" offset="0"/>
       <stop stop-color="#282828" offset=".22"/>
-      <stop stop-color="#8eb276" offset=".52"/>
-      <stop stop-color="#8eb276" offset=".7"/>
-      <stop stop-color="#3c512e" offset=".99"/>
-      <stop stop-color="#3c512e" offset="1"/>
+      <stop stop-color="#94b67d" offset=".52"/>
+      <stop stop-color="#94b67d" offset=".7"/>
+      <stop stop-color="#334527" offset=".99"/>
+      <stop stop-color="#334527" offset="1"/>
     </radialGradient>
   </defs>
   <path d="m165 12c72 0 85 15 85 87v56c0 70-13 85-85 85h-74c-72 0-85-15-85-85v-56c0-72 13-87 85-87z" fill="url(#b)" style="isolation:isolate"/>
   <path d="m91 12c-72 0-85 15-85 87v56c0 70 13 85 85 85h74c72 0 85-15 85-85v-56c0-72-13-87-85-87zm0 4h74c68 0 80 15 80 83v56c0 66-12 81-80 81h-74c-68 0-80-15-80-81v-56c0-68 12-83 80-83z" fill="url(#linearGradient31)" style="isolation:isolate"/>
-  <path d="m33.09 121.8c-2.016 2.165-2.016 5.52 0 7.684 11.35 12.18 32.95 60.95 94.91 60.95 58.62 0 83.55-48.77 94.91-60.95 2.017-2.165 2.017-5.522 0-7.687-11.35-12.18-35.68-56.18-95.08-56.18-61.47 0-83.38 44-94.73 56.18z" fill="#a8c495" stroke-width="1.164" style="isolation:isolate"/>
+  <path d="m33.09 121.8c-2.016 2.165-2.016 5.52 0 7.684 11.35 12.18 32.95 60.95 94.91 60.95 58.62 0 83.55-48.77 94.91-60.95 2.017-2.165 2.017-5.522 0-7.687-11.35-12.18-35.68-56.18-95.08-56.18-61.47 0-83.38 44-94.73 56.18z" fill="#b2cba2" stroke-width="1.164" style="isolation:isolate"/>
   <path d="m33.09 121.8c-1.999 2.18-1.999 5.54 0 7.63 11.35 12.26 49.59 49.23 94.91 49.23 45.32 0 83.56-36.97 94.91-49.23 1.998-2.09 1.998-5.449 0-7.63-11.35-12.17-49.59-37.15-94.91-37.15-45.32 0-83.56 24.98-94.91 37.15z" fill="#ebdbb2" stroke-width="1.164" style="isolation:isolate"/>
   <path d="m101.1 88.09c-11.95 8.417-19.77 22.35-19.77 38.1 0 25.75 20.91 46.65 46.65 46.65 25.75 0 46.65-20.9 46.65-46.65 0-15.75-7.827-29.68-19.77-38.1-8.835-1.885-17.84-2.84-26.88-2.85-9.321 0-18.37 1.041-26.88 2.85z" fill="url(#_rgradient_38)" stroke-width="1.164" style="isolation:isolate"/>
   <g transform="matrix(1.164 0 0 1.164 -21.21 -21.01)" opacity=".57" style="isolation:isolate">

@@ -7,8 +7,8 @@
  <g clip-path="url(#_clipPath_AkfMUbxy7boLTAr26BZqpjFiydDgBVqp)">
   <g filter="url(#VW1AAZ7xM1QJTqkvg0ROGoI8q9gMYtl2)">
    <linearGradient id="_lgradient_273" x1=".5" x2=".5" y1="0" y2="1" gradientTransform="matrix(244.648,0,0,228.338,5.68,11.95)" gradientUnits="userSpaceOnUse">
-    <stop offset="0%" style="stop-color:#98b983"/>
-    <stop offset="100%" style="stop-color:#8eb276"/>
+    <stop offset="0%" style="stop-color:#a0be8c"/>
+    <stop offset="100%" style="stop-color:#94b67d"/>
    </linearGradient>
    <path fill="url(#_lgradient_273)" d="M 165.689 11.95 C 239.745 11.95 250.328 22.507 250.328 96.494 L 250.328 155.745 C 250.328 229.731 239.745 240.288 165.689 240.288 L 90.319 240.288 C 16.264 240.288 5.68 229.731 5.68 155.745 L 5.68 96.494 C 5.68 22.507 16.264 11.95 90.319 11.95 L 165.689 11.95 Z"/>
   </g>
@@ -23,8 +23,8 @@
   </g>
   <g>
    <linearGradient id="_lgradient_275" x1=".5" x2=".5" y1="0" y2="1" gradientTransform="matrix(79.75,0,0,80.946,88.125,86.234)" gradientUnits="userSpaceOnUse">
-    <stop offset="0%" style="stop-color:#98b983"/>
-    <stop offset="100%" style="stop-color:#8eb276"/>
+    <stop offset="0%" style="stop-color:#a0be8c"/>
+    <stop offset="100%" style="stop-color:#94b67d"/>
    </linearGradient>
    <rect fill="url(#_lgradient_275)" width="79.75" height="80.946" x="88.13" y="86.23" transform="matrix(1,0,0,1,0,0)"/>
    <g opacity=".4" filter="url(#KsQKQCoPt5pxsDzDEbEtLV80YzO7Wcjh)">
@@ -40,8 +40,8 @@
    </g>
    <g opacity=".8">
     <linearGradient id="_lgradient_277" x1=".5" x2=".5" y1="0" y2="1" gradientTransform="matrix(129.464,0,0,123.713,63.268,64.847)" gradientUnits="userSpaceOnUse">
-     <stop offset="0%" style="stop-color:#98b983"/>
-     <stop offset="100%" style="stop-color:#8eb276"/>
+     <stop offset="0%" style="stop-color:#a0be8c"/>
+     <stop offset="100%" style="stop-color:#94b67d"/>
     </linearGradient>
     <path fill="url(#_lgradient_277)" fill-rule="evenodd" d="M 63.268 143.704 L 63.268 164.822 L 128 188.559 L 128 166.936 C 127.09 166.939 126.186 166.781 125.33 166.471 L 63.268 143.704 Z M 128 64.847 L 128 86.47 C 128.91 86.468 129.814 86.625 130.67 86.935 L 192.732 109.702 L 192.732 88.584 L 128 64.847 Z"/>
    </g>

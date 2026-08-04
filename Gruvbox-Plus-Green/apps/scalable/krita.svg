@@ -5,20 +5,20 @@
   </linearGradient>
   <defs>
     <linearGradient id="h" x1="244.3" x2="74.57" y1="219.2" y2="174.4" gradientTransform="matrix(.5622 0 0 .5622 54.475 64.03)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#60834a" offset="0"/>
-      <stop stop-color="#60834a" stop-opacity="0" offset="1"/>
+      <stop stop-color="#5e8048" offset="0"/>
+      <stop stop-color="#5e8048" stop-opacity="0" offset="1"/>
     </linearGradient>
     <linearGradient id="b-3" x1=".42949" x2="1.0001" y1=".5081" y2="1" gradientTransform="matrix(244,0,0,228,5.981,12)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb277" stop-opacity="0" offset="0"/>
-      <stop stop-color="#8eb277" offset="1"/>
+      <stop stop-color="#94b67e" stop-opacity="0" offset="0"/>
+      <stop stop-color="#94b67e" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient8" x1=".43286" x2="7.7869e-5" y1=".47206" y2="1" gradientTransform="matrix(244,0,0,228,5.981,12)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#7ba560" stop-opacity="0" offset="0"/>
-      <stop stop-color="#7ba560" offset="1"/>
+      <stop stop-color="#7ea763" stop-opacity="0" offset="0"/>
+      <stop stop-color="#7ea763" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient15" x1=".50008" x2=".50008" y1=".78918" gradientTransform="matrix(244,0,0,228,5.981,12)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#83aa69" stop-opacity="0" offset="0"/>
-      <stop stop-color="#83aa69" offset="1"/>
+      <stop stop-color="#86ad6d" stop-opacity="0" offset="0"/>
+      <stop stop-color="#86ad6d" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient31-0" x1=".5002" x2=".5002" y2="1" gradientTransform="matrix(244,0,0,228,5.986,12)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#ebdbb2" stop-opacity=".2" offset="0"/>

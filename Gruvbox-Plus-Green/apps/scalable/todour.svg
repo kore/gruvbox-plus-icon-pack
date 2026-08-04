@@ -26,8 +26,8 @@
 </g>
 <defs>
 <linearGradient id="paint0_linear" x1="126.487" y1="11.8597" x2="127.02" y2="241.039" gradientUnits="userSpaceOnUse">
-<stop stop-color="#98b983"/>
-<stop offset="1" stop-color="#8eb276"/>
+<stop stop-color="#a0be8c"/>
+<stop offset="1" stop-color="#94b67d"/>
 </linearGradient>
 <linearGradient id="paint1_linear" x1="132.082" y1="11.95" x2="132.082" y2="240.29" gradientUnits="userSpaceOnUse">
 <stop stop-color="#ebdbb2"/>
@@ -40,7 +40,7 @@
 <stop offset="1" stop-color="#ebdbb2"/>
 </linearGradient>
 <linearGradient id="paint3_linear" x1="153.672" y1="145.198" x2="153.672" y2="195.122" gradientUnits="userSpaceOnUse">
-<stop offset="1e-07" stop-color="#91b47b"/>
+<stop offset="1e-07" stop-color="#98b982"/>
 <stop offset="1" stop-color="#6e9554"/>
 </linearGradient>
 <clipPath id="clip0">

@@ -21,8 +21,8 @@
   </g>
   <defs>
    <linearGradient id="_lgradient_66" x1=".5" x2="1.207" y1="1.207" y2=".5">
-    <stop offset="0%" style="stop-color:#98b983"/>
-    <stop offset="100%" style="stop-color:#60834a"/>
+    <stop offset="0%" style="stop-color:#a0be8c"/>
+    <stop offset="100%" style="stop-color:#5e8048"/>
    </linearGradient>
   </defs>
   <path d="M 197.317 118.626 L 135.707 56.847 C 131.456 52.584 124.554 52.584 120.303 56.847 L 58.693 118.626 C 54.442 122.889 54.442 129.81 58.693 134.073 L 120.303 195.852 C 124.554 200.115 131.456 200.115 135.707 195.852 L 197.317 134.073 C 201.568 129.81 201.568 122.889 197.317 118.626 Z" style="fill:url(#_lgradient_66)"/>

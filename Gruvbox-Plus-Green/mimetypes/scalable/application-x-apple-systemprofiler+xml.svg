@@ -17,8 +17,8 @@
       <stop stop-color="#3c3836" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient12-9" x1="6" x2="223.5" y1="128" y2="128" gradientTransform="matrix(.7841 0 0 .7841 27.635 -.32359)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#547240" offset="0"/>
-      <stop stop-color="#85ac6b" offset="1"/>
+      <stop stop-color="#4f6b3c" offset="0"/>
+      <stop stop-color="#89af70" offset="1"/>
     </linearGradient>
   </defs>
   <path d="m57 15c-9.9393 0-17 7.0595-17 17v192c0 9.9393 7.0595 17 17 17h142c9.9405 0 17-7.0607 17-17v-144l-64.999-64.999z" fill="url(#linearGradient28)" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="0" style="paint-order:markers fill stroke"/>

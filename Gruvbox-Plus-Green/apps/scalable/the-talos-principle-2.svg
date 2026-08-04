@@ -1,7 +1,7 @@
 <svg width="256" height="256" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
   <defs>
     <linearGradient id="linearGradient6" x1="390" x2="40" y1="-280" y2="220" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#3c512e" offset="0"/>
+      <stop stop-color="#334527" offset="0"/>
       <stop stop-color="#3c3836" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient10" x1="128" x2="128" y1="12" y2="240" gradientUnits="userSpaceOnUse">
@@ -12,8 +12,8 @@
       <stop stop-color="#1d2021" stop-opacity=".6039" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient12" x1="127.95" x2="127.95" y1="47.125" y2="204.88" gradientTransform="matrix(.93415 0 0 .93415 8.4291 8.2974)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#759f59" offset="0"/>
-      <stop stop-color="#5f8148" offset="1"/>
+      <stop stop-color="#76a05a" offset="0"/>
+      <stop stop-color="#5c7d46" offset="1"/>
     </linearGradient>
   </defs>
   <path d="m165 12c72 0 85 15 85 87v56c0 70-13 85-85 85h-74c-72 0-85-15-85-85v-56c0-72 13-87 85-87z" fill="url(#linearGradient6)" style="isolation:isolate"/>

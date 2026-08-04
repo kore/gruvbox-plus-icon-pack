@@ -12,8 +12,8 @@
       <stop stop-color="#1d2021" stop-opacity=".4" offset="1"/>
     </linearGradient>
     <linearGradient id="A" x1="120" x2="100" y1="79" y2="118" gradientTransform="matrix(1.4353 0 0 1.4353 36.891 31.085)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#83aa69" offset="0"/>
-      <stop stop-color="#85ac6b" offset="1"/>
+      <stop stop-color="#86ad6d" offset="0"/>
+      <stop stop-color="#89af70" offset="1"/>
     </linearGradient>
     <linearGradient id="z" x1="92" x2="128" y1="124" y2="124" gradientTransform="matrix(1.4353 0 0 1.4353 36.891 31.085)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#bdae93" offset="0"/>
@@ -41,8 +41,8 @@
       <stop stop-color="#504945" offset="1"/>
     </linearGradient>
     <linearGradient id="d" x1="98" x2="30" y1="14" y2="56" gradientTransform="matrix(1.4353 0 0 1.4353 36.891 31.085)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#83aa69" offset="0"/>
-      <stop stop-color="#3c512e" offset="1"/>
+      <stop stop-color="#86ad6d" offset="0"/>
+      <stop stop-color="#334527" offset="1"/>
     </linearGradient>
     <linearGradient id="c" x1="64" x2="64" y1="57.999" y2="65.999" gradientTransform="matrix(1.4353 0 0 1.4353 36.891 31.085)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#504945" offset="0"/>

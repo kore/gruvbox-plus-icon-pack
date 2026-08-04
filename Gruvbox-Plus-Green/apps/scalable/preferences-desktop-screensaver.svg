@@ -13,7 +13,7 @@
     </linearGradient>
     <linearGradient id="_lgradient_13" x1=".14855" x2=".14855" y1=".12079" y2=".93879" gradientTransform="matrix(165 0 0 146.7 45.49 47.28)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#3c3836" offset="0"/>
-      <stop stop-color="#3c512e" offset="1"/>
+      <stop stop-color="#334527" offset="1"/>
     </linearGradient>
   </defs>
   <path d="m165 12c72 0 85 15 85 87v56c0 70-13 85-85 85h-74c-72 0-85-15-85-85v-56c0-72 13-87 85-87z" fill="url(#b)" style="isolation:isolate"/>

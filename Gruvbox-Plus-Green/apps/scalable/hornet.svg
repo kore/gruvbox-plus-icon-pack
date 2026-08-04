@@ -13,17 +13,17 @@
       <stop stop-opacity=".498" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient1457" x1="59.54" x2="237" y1="239" y2="28.56" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#91b47b" offset="0"/>
-      <stop stop-color="#91b47b" offset=".1"/>
-      <stop stop-color="#91b47b" offset=".2"/>
-      <stop stop-color="#91b47b" offset=".3"/>
-      <stop stop-color="#91b47b" offset=".4"/>
-      <stop stop-color="#91b47b" offset=".5"/>
-      <stop stop-color="#91b47b" offset=".6"/>
-      <stop stop-color="#91b47b" offset=".7"/>
-      <stop stop-color="#91b47b" offset=".8"/>
-      <stop stop-color="#91b47b" offset=".9"/>
-      <stop stop-color="#91b47b" offset="1"/>
+      <stop stop-color="#98b982" offset="0"/>
+      <stop stop-color="#98b982" offset=".1"/>
+      <stop stop-color="#98b982" offset=".2"/>
+      <stop stop-color="#98b982" offset=".3"/>
+      <stop stop-color="#98b982" offset=".4"/>
+      <stop stop-color="#98b982" offset=".5"/>
+      <stop stop-color="#98b982" offset=".6"/>
+      <stop stop-color="#98b982" offset=".7"/>
+      <stop stop-color="#98b982" offset=".8"/>
+      <stop stop-color="#98b982" offset=".9"/>
+      <stop stop-color="#98b982" offset="1"/>
     </linearGradient>
   </defs>
 </svg>

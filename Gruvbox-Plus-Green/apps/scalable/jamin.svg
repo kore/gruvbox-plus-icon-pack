@@ -8,8 +8,8 @@
       <stop stop-opacity=".2" offset="1"/>
     </linearGradient>
     <radialGradient id="radialGradient10" cx="128" cy="126" r="122" gradientTransform="matrix(1 0 0 .93443 0 8.2623)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#6a9051" offset="0"/>
-      <stop stop-color="#547240" offset="1"/>
+      <stop stop-color="#698f50" offset="0"/>
+      <stop stop-color="#4f6b3c" offset="1"/>
     </radialGradient>
   </defs>
   <path d="m165 12c72 0 85 15 85 87v56c0 70-13 85-85 85h-74c-72 0-85-15-85-85v-56c0-72 13-87 85-87z" fill="url(#radialGradient10)" style="isolation:isolate"/>

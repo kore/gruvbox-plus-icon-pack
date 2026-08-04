@@ -8,22 +8,22 @@
       <stop stop-opacity=".2" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient6" x1="140" x2="140" y1="12" y2="240" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#a8c495" offset="0"/>
-      <stop stop-color="#83aa69" offset="1"/>
+      <stop stop-color="#b2cba2" offset="0"/>
+      <stop stop-color="#86ad6d" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient19" x1="136.74" x2="136.74" y1="77.06" y2="178.94" gradientTransform="translate(-8.8621 3.8987)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#3c512e" stop-opacity="0" offset="0"/>
+      <stop stop-color="#334527" stop-opacity="0" offset="0"/>
       <stop stop-color="#282828" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient19-2" x1="136.74" x2="136.74" y1="77.06" y2="178.94" gradientTransform="translate(-8.8643 7.8987)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#3c512e" stop-opacity="0" offset="0"/>
+      <stop stop-color="#334527" stop-opacity="0" offset="0"/>
       <stop stop-color="#282828" offset="1"/>
     </linearGradient>
   </defs>
   <path d="m165 12c72 0 85 15 85 87v56c0 70-13 85-85 85h-74c-72 0-85-15-85-85v-56c0-72 13-87 85-87z" fill="url(#linearGradient6)" style="isolation:isolate"/>
   <path d="m114.04 53.632c-43.354 0-78.504 35.035-78.504 78.25 0 43.216 35.148 78.25 78.504 78.25 0.97078 0 1.9329-0.0355 2.8945-0.0723-38.64-5.7787-68.338-38.635-68.338-78.178 0-39.542 29.698-72.397 68.332-78.176-0.95853-0.03522-1.921-0.07422-2.8887-0.07422zm13.842 3.293a74.955 74.955 0 0 0-74.955 74.955 74.955 74.955 0 0 0 74.955 74.955 74.955 74.955 0 0 0 74.955-74.955 74.955 74.955 0 0 0-74.955-74.955z" fill="#282828" opacity=".3" stroke-width="1.5312"/>
-  <path d="m48.596 127.84c0-39.542 29.698-72.397 68.331-78.175-0.95852-0.03522-1.9216-0.07503-2.8894-0.07503-43.354 0-78.503 35.035-78.503 78.25 0 43.217 35.147 78.249 78.503 78.249 0.97078 0 1.9339-0.0352 2.8955-0.072-38.64-5.7787-68.337-38.634-68.337-78.177z" fill="#8eb277" stroke-width="1.5312"/>
-  <circle cx="127.88" cy="127.84" r="74.955" fill="#3c512e" style="paint-order:markers fill stroke"/>
+  <path d="m48.596 127.84c0-39.542 29.698-72.397 68.331-78.175-0.95852-0.03522-1.9216-0.07503-2.8894-0.07503-43.354 0-78.503 35.035-78.503 78.25 0 43.217 35.147 78.249 78.503 78.249 0.97078 0 1.9339-0.0352 2.8955-0.072-38.64-5.7787-68.337-38.634-68.337-78.177z" fill="#94b67e" stroke-width="1.5312"/>
+  <circle cx="127.88" cy="127.84" r="74.955" fill="#334527" style="paint-order:markers fill stroke"/>
   <circle cx="127.88" cy="135.9" r="50.938" fill="url(#linearGradient19-2)" opacity=".3" style="paint-order:markers fill stroke"/>
   <circle cx="127.88" cy="131.9" r="50.938" fill="url(#linearGradient19)" opacity=".3" style="paint-order:markers fill stroke"/>
   <path d="m55.074 110.02c-0.83297 2.7301-1.0378 5.536-1.5538 8.3917l148.72-5e-3c-0.5781-3.7812-0.94085-5.667-1.5532-8.3867zm-2.147 17.418c0.0049 1.4422 0.10254 4.3624 0.10254 4.3624s0.1938 2.7225 0.32094 4.0165l149.06-9e-3c0.15326-1.306 0.32064-4.0198 0.32064-4.0198s0.0992-2.9016 0.1031-4.3248zm1.9516 17.404c0.65897 3.0973 1.8681 6.6906 2.4763 8.3848h141.05c0.98891-2.708 1.7563-5.5456 2.4763-8.3848z" fill="#282828" opacity=".3" stroke-width="1.5312"/>

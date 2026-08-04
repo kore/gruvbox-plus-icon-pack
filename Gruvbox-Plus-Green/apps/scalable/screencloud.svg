@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" style="isolation:isolate" width="256" height="256" viewBox="0 0 256 256">
  <g filter="url(#b1GlWX0zkaHvgL5QpMA8NCOadRkxMxbq)">
   <linearGradient id="_lgradient_68" x1=".187" x2=".19" y1=".005" y2=".999" gradientTransform="matrix(244.648,0,0,228.338,5.43,11.577)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%" style="stop-color:#8eb276"/>
-   <stop offset="100%" style="stop-color:#60834a"/>
+   <stop offset="0%" style="stop-color:#94b67d"/>
+   <stop offset="100%" style="stop-color:#5e8048"/>
   </linearGradient>
   <path fill="url(#_lgradient_68)" d="M 165.439 11.577 C 239.495 11.577 250.078 22.134 250.078 96.12 L 250.078 155.371 C 250.078 229.358 239.495 239.915 165.439 239.915 L 90.069 239.915 C 16.014 239.915 5.43 229.358 5.43 155.371 L 5.43 96.12 C 5.43 22.134 16.014 11.577 90.069 11.577 L 165.439 11.577 Z"/>
  </g>
@@ -18,18 +18,18 @@
  <g>
   <path fill="#ebdbb2" d="M 116.752 60.626 C 101.833 60.625 87.525 66.419 76.975 76.733 C 66.425 87.048 60.498 101.038 60.498 115.626 C 60.509 120.35 61.142 125.052 62.382 129.618 C 52.382 134.419 45.5 144.539 45.5 156.331 L 45.5 162.92 C 45.5 179.375 58.868 192.625 75.469 192.625 L 180.53 192.625 C 197.128 192.625 210.499 179.375 210.499 162.92 L 210.499 156.331 C 210.499 143.861 202.817 133.248 191.873 128.832 C 196.636 122.999 199.236 115.759 199.249 108.295 C 199.249 99.542 195.692 91.148 189.362 84.959 C 183.032 78.771 174.447 75.294 165.495 75.295 C 162.378 75.298 159.276 75.724 156.278 76.56 C 145.76 66.369 131.556 60.644 116.749 60.627 L 116.752 60.626 Z"/>
   <linearGradient id="_lgradient_70" x1=".187" x2=".19" y1=".005" y2=".999" gradientTransform="matrix(87.999,0,0,87.999,84,88.125)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%" style="stop-color:#8eb276"/>
-   <stop offset="100%" style="stop-color:#60834a"/>
+   <stop offset="0%" style="stop-color:#94b67d"/>
+   <stop offset="100%" style="stop-color:#5e8048"/>
   </linearGradient>
   <path fill="url(#_lgradient_70)" d="M 127.999 88.125 C 103.699 88.125 84 107.825 84 132.125 C 84 156.425 103.699 176.125 127.999 176.125 C 152.3 176.125 171.999 156.425 171.999 132.125 C 171.999 107.825 152.3 88.125 127.999 88.125 Z M 127.999 99.125 C 146.225 99.125 160.999 113.9 160.999 132.125 C 160.999 150.35 146.225 165.125 127.999 165.125 C 109.774 165.125 95 150.35 95 132.125 C 95 113.9 109.774 99.125 127.999 99.125 Z"/>
   <linearGradient id="_lgradient_71" x1=".5" x2=".5" y1="0" y2="1" gradientTransform="matrix(44,0,0,44,106,110.125)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%" style="stop-color:#98b983"/>
-   <stop offset="100%" style="stop-color:#8eb276"/>
+   <stop offset="0%" style="stop-color:#a0be8c"/>
+   <stop offset="100%" style="stop-color:#94b67d"/>
   </linearGradient>
   <path fill="url(#_lgradient_71)" d="M 127.999 110.125 C 122.165 110.125 116.569 112.443 112.443 116.569 C 108.317 120.694 106 126.29 106 132.125 C 106 137.96 108.317 143.556 112.443 147.681 C 116.569 151.807 122.165 154.125 127.999 154.125 C 133.834 154.125 139.43 151.807 143.556 147.681 C 147.682 143.556 149.999 137.96 149.999 132.125 C 149.999 126.29 147.682 120.694 143.556 116.569 C 139.43 112.443 133.834 110.125 127.999 110.125 L 127.999 110.125 Z"/>
   <linearGradient id="_lgradient_72" x1=".187" x2=".19" y1=".005" y2=".999" gradientTransform="matrix(16.5,0,0,16.5,84,77.125)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%" style="stop-color:#8eb276"/>
-   <stop offset="100%" style="stop-color:#60834a"/>
+   <stop offset="0%" style="stop-color:#94b67d"/>
+   <stop offset="100%" style="stop-color:#5e8048"/>
   </linearGradient>
   <circle fill="url(#_lgradient_72)" cx="92.25" cy="85.375" r="8.25" vector-effect="non-scaling-stroke"/>
   <g opacity=".2">

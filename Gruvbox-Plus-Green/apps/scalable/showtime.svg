@@ -12,7 +12,7 @@
       <stop stop-color="#282828" stop-opacity=".2" offset="1"/>
     </linearGradient>
     <linearGradient id="_lgradient_68" x1="1.404" x2="0" y1="-.32" y2="1" gradientTransform="matrix(154.52 0 0 154.53 63.799 48.737)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#3c512e" offset="1"/>
+      <stop stop-color="#334527" offset="1"/>
     </linearGradient>
   </defs>
   <path d="m165 12c72 0 85 15 85 87v56c0 70-13 85-85 85h-74c-72 0-85-15-85-85v-56c0-72 13-87 85-87z" fill="url(#b)" style="isolation:isolate"/>

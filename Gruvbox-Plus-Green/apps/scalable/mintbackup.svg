@@ -8,12 +8,12 @@
       <stop stop-opacity=".2" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient17" x1="140" x2="140" y1="12" y2="240" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#6a9051" offset="0"/>
-      <stop stop-color="#547240" offset="1"/>
+      <stop stop-color="#698f50" offset="0"/>
+      <stop stop-color="#4f6b3c" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient19" x1="103.65" x2="103.65" y1="28.5" y2="223.5" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#547240" offset="0"/>
-      <stop stop-color="#405631" offset="1"/>
+      <stop stop-color="#4f6b3c" offset="0"/>
+      <stop stop-color="#374b2a" offset="1"/>
     </linearGradient>
   </defs>
   <path d="m165 12c72 0 85 15 85 87v56c0 70-13 85-85 85h-74c-72 0-85-15-85-85v-56c0-72 13-87 85-87z" fill="url(#linearGradient17)" style="isolation:isolate"/>
@@ -25,8 +25,8 @@
   <circle cx="128" cy="89" r="40" fill="#282828" opacity=".3" vector-effect="non-scaling-stroke" style="isolation:isolate"/>
   <circle cx="128" cy="85" r="40" fill="#ebdbb2" vector-effect="non-scaling-stroke" style="isolation:isolate"/>
   <circle cx="128" cy="85" r="34" fill="#d5c4a1" vector-effect="non-scaling-stroke" style="isolation:isolate"/>
-  <circle cx="128.5" cy="85" r="28" fill="#547240" vector-effect="non-scaling-stroke" style="isolation:isolate"/>
+  <circle cx="128.5" cy="85" r="28" fill="#4f6b3c" vector-effect="non-scaling-stroke" style="isolation:isolate"/>
   <path d="m128 57-5.953 8.93c-8.3479 2.6021-14.037 10.326-14.047 19.07-7.3e-4 10.27 7.7765 18.871 17.994 19.901s19.555-5.8461 21.604-15.909c2.0488-10.063-3.8569-20.042-13.664-23.089z" fill="#ebdbb2" style="isolation:isolate"/>
-  <path d="m128 62.6-4.763 7.144c-6.6778 2.0823-11.229 8.2611-11.237 15.256 0 4.243 1.686 8.313 4.686 11.314 6.2494 6.2466 16.379 6.2466 22.628 0 3.9618-3.9625 5.562-9.7088 4.2186-15.149s-5.4346-9.7806-10.786-11.443z" fill="#6a9051" style="isolation:isolate"/>
+  <path d="m128 62.6-4.763 7.144c-6.6778 2.0823-11.229 8.2611-11.237 15.256 0 4.243 1.686 8.313 4.686 11.314 6.2494 6.2466 16.379 6.2466 22.628 0 3.9618-3.9625 5.562-9.7088 4.2186-15.149s-5.4346-9.7806-10.786-11.443z" fill="#698f50" style="isolation:isolate"/>
   <path d="m91 12c-72 0-85 15-85 87v56c0 70 13 85 85 85h74c72 0 85-15 85-85v-56c0-72-13-87-85-87zm0 4h74c68 0 80 15 80 83v56c0 66-12 81-80 81h-74c-68 0-80-15-80-81v-56c0-68 12-83 80-83z" fill="url(#linearGradient31)" style="isolation:isolate"/>
 </svg>

@@ -23,7 +23,7 @@
   </g>
   <g>
    <linearGradient id="_lgradient_449" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(130.5,0,0,119.107,55.5,80.083)" gradientUnits="userSpaceOnUse">
-    <stop offset="0%" style="stop-color:#91b47b"/>
+    <stop offset="0%" style="stop-color:#98b982"/>
     <stop offset="100%" style="stop-color:#6e9554"/>
    </linearGradient>
    <path fill="url(#_lgradient_449)" d="M 55.5 83.19 L 55.5 126.69 L 55.5 130.315 L 55.5 152.065 L 55.5 157.762 L 104.696 157.762 L 104.696 199.19 L 128 199.19 L 131.625 199.19 L 174.721 199.19 C 174.721 199.19 181.82 198.697 185.596 194.921 L 186 194.517 L 186 173.815 L 138.357 170.708 L 138.357 152.583 L 135.25 155.69 L 135.25 130.315 L 91.75 127.208 L 91.75 80.083 L 55.5 83.19 Z"/>

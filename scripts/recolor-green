@@ -6,9 +6,11 @@ colour scheme and green accents: the Gruvbox warm neutral ramp (backgrounds,
 shadows, cream foregrounds) is kept verbatim, and every saturated accent hue --
 reds, oranges, yellows, blues, purples and the original greens/aquas alike -- is
 collapsed onto a single muted green ramp derived from the website palette
-($color-primary #748e63 in website/src/styles/variables.scss). Lightness is
-preserved per source colour, so gradients, highlights and shadows keep their
-relative contrast and shapes stay legible; only the hue collapses to green.
+($color-primary #748e63 in website/src/styles/variables.scss). Lightness ordering
+is preserved per source colour -- gradients, highlights and shadows keep their
+relative relationships and shapes stay legible -- but the lightness range is
+stretched around a pivot (see LIGHTNESS_GAIN) so the ramp doesn't collapse into
+one flat mid-green.
 
 It's a pure hex -> hex remap over every colour token (fills, gradient stops, and
 the `.ColorScheme-*` CSS blocks the small/symbolic icons use), applied to the
@@ -36,6 +38,16 @@ _r, _g, _b = (0x74 / 255, 0x8e / 255, 0x63 / 255)
 GREEN_H, _l, _s = colorsys.rgb_to_hls(_r, _g, _b)
 ACCENT_SATURATION = 0.28  # muted; raise toward 0.5 for a more vivid green
 
+# --- Contrast of the green ramp -----------------------------------------------
+# Lightness is otherwise passed through verbatim, which lands every accent in a
+# narrow mid-green band (the source hues differ mostly in hue, not lightness), so
+# icons read flat. These stretch the ramp around a pivot -- monotonic, so the
+# relative order of highlights/shadows within an icon is preserved, just wider.
+# gain 1.0 = the original pass-through behaviour.
+LIGHTNESS_PIVOT = 0.46
+LIGHTNESS_GAIN = 1.18
+LIGHTNESS_CLAMP = (0.10, 0.92)
+
 # --- Neutrals to preserve exactly ---------------------------------------------
 # The Gruvbox warm ramp. Its lighter cream tones carry enough saturation to be
 # caught by the accent rule, so they're listed explicitly; anything else with
@@ -48,28 +60,6 @@ NEUTRAL_HEXES = {
     "000000", "ffffff",
 }
 SATURATION_KEEP_BELOW = 0.12
-
-# --- "Hero" cream squircles ---------------------------------------------------
-# Applied post-remap to a few icons whose green foreground reads better on a
-# cream squircle than on a green one. Each entry is an exact-string edit on the
-# already-recolored SVG, verified to match exactly once (otherwise skipped, so an
-# upstream change just falls back to the standard green squircle). Most icons
-# read worse on cream (low-opacity dark shadows become a halo), so this is a
-# deliberate short list, not a general rule.
-CREAM_TOP, CREAM_BOT = "#ebdbb2", "#d5c4a1"
-HERO = {
-    # Firefox: greened fox squircle (from #fb4934/#d65d0e) -> cream, so the fox pops.
-    "apps/scalable/firefox.svg": [
-        ('<stop stop-color="#91b47b" offset="0"/>', f'<stop stop-color="{CREAM_TOP}" offset="0"/>'),
-        ('<stop stop-color="#8eb277" offset="1"/>', f'<stop stop-color="{CREAM_BOT}" offset="1"/>'),
-    ],
-    # Console: dark neutral squircle (#3c3836, kept by the remap) -> cream; the
-    # green ">_" prompt then stands out on a bright background.
-    "apps/scalable/org.gnome.Console.svg": [
-        ('<stop stop-color="#3c3836" offset="0"/>', f'<stop stop-color="{CREAM_TOP}" offset="0"/>'),
-        ('<stop stop-color="#3c3836" offset="1"/>', f'<stop stop-color="{CREAM_BOT}" offset="1"/>'),
-    ],
-}
 
 _cache = {}
 
@@ -88,11 +78,47 @@ def remap(hexcode):
     if s < SATURATION_KEEP_BELOW:
         _cache[hexcode] = hexcode
         return hexcode
+    l = LIGHTNESS_PIVOT + (l - LIGHTNESS_PIVOT) * LIGHTNESS_GAIN
+    l = min(max(l, LIGHTNESS_CLAMP[0]), LIGHTNESS_CLAMP[1])
     nr, ng, nb = colorsys.hls_to_rgb(GREEN_H, l, ACCENT_SATURATION)
     out = "{:02x}{:02x}{:02x}".format(round(nr * 255), round(ng * 255), round(nb * 255))
     _cache[hexcode] = out
     return out
 
+
+# --- "Hero" cream squircles ---------------------------------------------------
+# Applied post-remap to a few icons whose green foreground reads better on a
+# cream squircle than on a green one. Each entry is an exact-string edit on the
+# already-recolored SVG, verified to match exactly once (otherwise skipped, so an
+# upstream change just falls back to the standard green squircle). Most icons
+# read worse on cream (low-opacity dark shadows become a halo), so this is a
+# deliberate short list, not a general rule.
+CREAM_TOP, CREAM_BOT = "#ebdbb2", "#d5c4a1"
+
+# Swapping the squircle to cream inverts the icon's contrast direction: the
+# foreground keeps the lightness it was given for a *dark* background, so light
+# greens end up nearly invisible on cream (Firefox's fox is dominated by #fabd2f
+# -> a light green at ~1.7:1 against #ebdbb2). So the foreground of a cream icon
+# is re-mapped onto a dark band: the icon's own accent lightness range is
+# affinely rescaled into HERO_FG_BAND, which is monotonic -- highlights stay
+# highlights, shadows stay shadows, the whole ramp just moves down and keeps its
+# spread. Hue and saturation are untouched. Only cream (hero) icons get this;
+# icons on the standard green squircle are already the right way round.
+HERO_FG_BAND = (0.16, 0.36)  # target lightness range, ~4:1 upward on cream
+HERO = {
+    # Firefox: greened fox squircle (from #fb4934/#fabd2f) -> cream, so the fox pops.
+    # The stops are written via remap() so they follow the contrast knobs above.
+    "apps/scalable/firefox.svg": [
+        (f'<stop stop-color="#{remap("fb4934")}" offset="0"/>', f'<stop stop-color="{CREAM_TOP}" offset="0"/>'),
+        (f'<stop stop-color="#{remap("fabd2f")}" offset="1"/>', f'<stop stop-color="{CREAM_BOT}" offset="1"/>'),
+    ],
+    # Console: dark neutral squircle (#3c3836, kept by the remap) -> cream; the
+    # green ">_" prompt then stands out on a bright background.
+    "apps/scalable/org.gnome.Console.svg": [
+        ('<stop stop-color="#3c3836" offset="0"/>', f'<stop stop-color="{CREAM_TOP}" offset="0"/>'),
+        ('<stop stop-color="#3c3836" offset="1"/>', f'<stop stop-color="{CREAM_BOT}" offset="1"/>'),
+    ],
+}
 
 HEX_RE = re.compile(r"#([0-9a-fA-F]{6}|[0-9a-fA-F]{3})\b")
 
@@ -102,6 +128,62 @@ def _sub(match):
     if len(raw) == 3:
         raw = "".join(c * 2 for c in raw)
     return "#" + remap(raw)
+
+
+def _is_accent(hexcode):
+    """True if this colour was produced by the accent remap (not a kept neutral)."""
+    if hexcode in NEUTRAL_HEXES:
+        return False
+    r = int(hexcode[0:2], 16) / 255
+    g = int(hexcode[2:4], 16) / 255
+    b = int(hexcode[4:6], 16) / 255
+    _h, _l, s = colorsys.rgb_to_hls(r, g, b)
+    return s >= SATURATION_KEEP_BELOW
+
+
+def deepen_foreground(text):
+    """Rescale the accent lightness of an already-recolored SVG into HERO_FG_BAND.
+
+    Neutrals (including the cream squircle stops) are left alone, so this only
+    moves the icon's own artwork. Returns the rewritten text.
+    """
+    accents = {h.lower() for h in HEX_RE.findall(text)}
+    accents = {h if len(h) == 6 else "".join(c * 2 for c in h) for h in accents}
+    accents = {h for h in accents if _is_accent(h)}
+    if not accents:
+        return text
+
+    def lightness(hexcode):
+        r = int(hexcode[0:2], 16) / 255
+        g = int(hexcode[2:4], 16) / 255
+        b = int(hexcode[4:6], 16) / 255
+        return colorsys.rgb_to_hls(r, g, b)[1]
+
+    lo_in = min(lightness(h) for h in accents)
+    hi_in = max(lightness(h) for h in accents)
+    lo_out, hi_out = HERO_FG_BAND
+
+    mapping = {}
+    for hexcode in accents:
+        l = lightness(hexcode)
+        if hi_in - lo_in < 1e-6:
+            # A single accent tone (e.g. Console's prompt): no range to rescale,
+            # so just take it to the darkest end that still reads as the accent.
+            new_l = hi_out
+        else:
+            new_l = lo_out + (l - lo_in) * (hi_out - lo_out) / (hi_in - lo_in)
+        nr, ng, nb = colorsys.hls_to_rgb(GREEN_H, new_l, ACCENT_SATURATION)
+        mapping[hexcode] = "{:02x}{:02x}{:02x}".format(
+            round(nr * 255), round(ng * 255), round(nb * 255)
+        )
+
+    def sub(match):
+        raw = match.group(1).lower()
+        if len(raw) == 3:
+            raw = "".join(c * 2 for c in raw)
+        return "#" + mapping.get(raw, raw)
+
+    return HEX_RE.sub(sub, text)
 
 
 def recolor_svg(path):
@@ -126,6 +208,9 @@ def apply_hero(theme_dir):
             continue
         for old, new in edits:
             text = text.replace(old, new)
+        # Only after the squircle is cream, so the stops above are matched as
+        # written and are then skipped as neutrals.
+        text = deepen_foreground(text)
         with open(path, "w", encoding="utf-8") as fh:
             fh.write(text)
 

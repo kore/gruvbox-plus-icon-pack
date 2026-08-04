@@ -1,9 +1,9 @@
 <svg width="256" height="256" version="1.1" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="linearGradient7-6-0" x1="186" x2="156" y1="45.006" y2="75.012" gradientTransform="matrix(1.0833,0,0,1.0833,-17.997,-1.2506)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb276" offset="0"/>
-      <stop stop-color="#60834a" offset=".3027"/>
-      <stop stop-color="#3c512e" offset="1"/>
+      <stop stop-color="#94b67d" offset="0"/>
+      <stop stop-color="#5e8048" offset=".3027"/>
+      <stop stop-color="#334527" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient14-5" x1="128" x2="128" y1="15.001" y2="241" gradientTransform="translate(0,4.8e-4)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#ebdbb2" stop-opacity=".15" offset="0"/>
@@ -13,14 +13,14 @@
       <stop stop-opacity=".15" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient15" x1="104" x2="104" y1="15.001" y2="241" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#3c512e" offset="0"/>
-      <stop stop-color="#3c512e" offset="1"/>
+      <stop stop-color="#334527" offset="0"/>
+      <stop stop-color="#334527" offset="1"/>
     </linearGradient>
   </defs>
   <path d="m57 15c-9.9393 0-17 7.0595-17 17v192c0 9.9393 7.0595 17 17 17h142c9.9405 0 17-7.0607 17-17v-144l-64.999-64.999z" fill="url(#linearGradient15)" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="0" style="paint-order:markers fill stroke"/>
-  <path d="m57 241c-9.9393 0-17-7.0595-17-17v-43h176v43c0 9.9405-7.0607 17-17 17z" fill="#8eb276" opacity=".8" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="0" style="paint-order:markers fill stroke"/>
+  <path d="m57 241c-9.9393 0-17-7.0595-17-17v-43h176v43c0 9.9405-7.0607 17-17 17z" fill="#94b67d" opacity=".8" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="0" style="paint-order:markers fill stroke"/>
   <path d="m113.97 200c3.5365 10.61 7.9274 21.112 11.041 27.719h6c3.2084-6.8082 6.3514-14.267 11.039-27.719h-6.6387c-3.4018 10.205-5.9937 17.242-7.2812 20.359-1.1702-2.6915-2.9222-7.2882-7.2793-20.359z" fill="#ebdbb2" opacity=".15"/>
-  <path d="m113.95 197c3.5365 10.61 7.9274 21.112 11.041 27.719h6c3.2084-6.8082 6.3514-14.267 11.039-27.719h-6.6387c-3.4018 10.205-5.9937 17.242-7.2812 20.359-1.1702-2.6915-2.9222-7.2882-7.2793-20.359z" fill="#3c512e"/>
+  <path d="m113.95 197c3.5365 10.61 7.9274 21.112 11.041 27.719h6c3.2084-6.8082 6.3514-14.267 11.039-27.719h-6.6387c-3.4018 10.205-5.9937 17.242-7.2812 20.359-1.1702-2.6915-2.9222-7.2882-7.2793-20.359z" fill="#334527"/>
   <path d="m113.95 197c0.33469 1.004 0.6831 2.0031 1.0313 3.002h5.8711c4.3571 13.071 6.1091 17.668 7.2793 20.359 1.2876-3.1173 3.8794-10.154 7.2812-20.359h5.5566c0.35016-0.9859 0.69207-1.9446 1.0605-3.002h-6.6387c-3.4018 10.205-5.9937 17.242-7.2812 20.359-1.1702-2.6915-2.9222-7.2882-7.2793-20.359z" fill="#282828" opacity=".2"/>
   <path d="m102 52.5v29h-29v6h29v17h-29v6h29v17h-29v6h29v29h6v-29h17v29h6v-29h17v29h6v-29h29v-6h-29v-17h29v-6h-29v-17h29v-6h-29v-29h-6v29h-17v-29h-6v29h-17v-29zm6 35h17v17h-17zm23 0h17v17h-17zm-23 23h17v17h-17zm23 0h17v17h-17z" fill="#282828" opacity=".3" stroke-width=".66965"/>
   <path d="m102 50v29h-29v6h29v17h-29v6h29v17h-29v6h29v29h6v-29h17v29h6v-29h17v29h6v-29h29v-6h-29v-17h29v-6h-29v-17h29v-6h-29v-29h-6v29h-17v-29h-6v29h-17v-29zm6 35h17v17h-17zm23 0h17v17h-17zm-23 23h17v17h-17zm23 0h17v17h-17z" fill="#ebdbb2" stroke-width=".66965"/>

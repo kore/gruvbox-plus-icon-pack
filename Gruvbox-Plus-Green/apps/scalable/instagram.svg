@@ -1,14 +1,14 @@
 <svg width="256" height="256" style="isolation:isolate" version="1.1" xmlns="http://www.w3.org/2000/svg">
   <g filter="url(#a)">
     <linearGradient id="b" x1=".93855" x2=".082611" y1=".066192" y2=".95211" gradientTransform="matrix(244.65,0,0,228.34,5.676,11.947)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#61844a" offset="0"/>
-      <stop stop-color="#61844a" offset=".16009"/>
+      <stop stop-color="#5f8148" offset="0"/>
+      <stop stop-color="#5f8148" offset=".16009"/>
       <stop stop-color="#6e9554" offset=".35833"/>
-      <stop stop-color="#91b47b" offset=".53758"/>
-      <stop stop-color="#6b9252" offset=".68817"/>
-      <stop stop-color="#85ac6b" offset=".81431"/>
-      <stop stop-color="#759f59" offset=".9089"/>
-      <stop stop-color="#8eb277" offset="1"/>
+      <stop stop-color="#98b982" offset=".53758"/>
+      <stop stop-color="#6b9152" offset=".68817"/>
+      <stop stop-color="#89af70" offset=".81431"/>
+      <stop stop-color="#76a05a" offset=".9089"/>
+      <stop stop-color="#94b67e" offset="1"/>
     </linearGradient>
     <path d="m165.68 11.947c72.707 0 84.639 12.053 84.639 84.544v59.251c0 72.561-11.932 84.543-84.639 84.543h-75.37c-72.294 0-84.639-11.982-84.639-84.543v-59.251c0-72.491 12.329-84.544 84.639-84.544z" fill="url(#b)"/>
   </g>
@@ -32,16 +32,16 @@
       <circle transform="matrix(0,-1,-1,0,0,0)" cx="-156" cy="248" r="80" fill="#282828"/>
       <path d="m-248 76a80 80 0 0 0-80 80 80 80 0 0 0 80 80 80 80 0 0 0 80-80 80 80 0 0 0-80-80zm0 28.622a51.378 51.378 0 0 1 51.376 51.378 51.378 51.378 0 0 1-51.376 51.378 51.378 51.378 0 0 1-51.379-51.378 51.378 51.378 0 0 1 51.379-51.378z" fill="url(#h)"/>
       <circle transform="matrix(0,-1,-1,0,0,0)" cx="-158.11" cy="248" r="64" fill="#1d2021" style="isolation:isolate"/>
-      <circle transform="matrix(0,-1,-1,0,0,0)" cx="-156" cy="248" r="64" fill="#60834a"/>
+      <circle transform="matrix(0,-1,-1,0,0,0)" cx="-156" cy="248" r="64" fill="#5e8048"/>
       <path d="m-248 92a64 64 0 0 0-64 63.999 64 64 0 0 0 0.0747 1.0571 64 64 0 0 1 63.926-62.945 64 64 0 0 1 63.962 62.426 64 64 0 0 0 0.0383-0.53811 64 64 0 0 0-64-63.999z" fill="#ebdbb2" opacity=".15" style="isolation:isolate"/>
       <circle transform="matrix(0,-1,-1,0,0,0)" cx="-158.19" cy="248" r="60" fill="#ebdbb2" opacity=".2" style="isolation:isolate"/>
-      <circle transform="matrix(0,-1,-1,0,0,0)" cx="-156" cy="248" r="60" fill="#a8c495"/>
+      <circle transform="matrix(0,-1,-1,0,0,0)" cx="-156" cy="248" r="60" fill="#b2cba2"/>
       <path d="m-248 96a60 60 0 0 0-60 59.998 60 60 0 0 0 0.0785 1.0954 60 60 0 0 1 59.922-58.905 60 60 0 0 1 59.96 58.372 60 60 0 0 0 0.0402-0.563 60 60 0 0 0-60-59.998z" fill="#282828" opacity=".2" style="isolation:isolate"/>
       <circle transform="matrix(0,-1,-1,0,0,0)" cx="-157.6" cy="248" r="40" fill="#ebdbb2" opacity=".2" style="isolation:isolate"/>
-      <circle transform="matrix(0,-1,-1,0,0,0)" cx="-156" cy="248" r="40" fill="#83aa69"/>
+      <circle transform="matrix(0,-1,-1,0,0,0)" cx="-156" cy="248" r="40" fill="#86ad6d"/>
       <path d="m-248 116a40 40 0 0 0-40 39.998 40 40 0 0 0 0.0575 0.80046 40 40 0 0 1 39.943-39.2 40 40 0 0 1 39.971 38.805 40 40 0 0 0 0.0287-0.40597 40 40 0 0 0-40-39.998z" opacity=".1" style="isolation:isolate"/>
       <circle transform="matrix(-.13917 -.99027 -.99027 .13917 0 0)" cx="-121.17" cy="267.37" r="20" fill="#ebdbb2" opacity=".1" style="isolation:isolate"/>
-      <circle transform="matrix(-.13917 -.99027 -.99027 .13917 0 0)" cx="-119.98" cy="267.2" r="20" fill="#61844a"/>
+      <circle transform="matrix(-.13917 -.99027 -.99027 .13917 0 0)" cx="-119.98" cy="267.2" r="20" fill="#5f8148"/>
       <path d="m-247.84 136a20 20 0 0 0-2.8476 0.19341 20 20 0 0 0-17.174 20.372 20 20 0 0 1 17.174-19.165 20 20 0 0 1 22.589 17.022 20 20 0 0 1 0.18192 2.1486 20 20 0 0 0-0.18191-3.355 20 20 0 0 0-19.742-17.216z" fill="#282828" opacity=".1" style="isolation:isolate"/>
       <g fill="#ebdbb2">
         <circle transform="rotate(-8)" cx="-258.26" cy="113.16" r="6" opacity=".3"/>

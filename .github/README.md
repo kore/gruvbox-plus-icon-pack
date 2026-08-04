@@ -4,9 +4,10 @@ A fork of [**SylEleuth/gruvbox-plus-icon-pack**](https://github.com/SylEleuth/gr
 that adds a third theme, **Gruvbox Plus Green** — a near-neutral recolor with
 green accents. The Gruvbox warm neutrals (backgrounds, shadows, cream
 foregrounds) are kept; every saturated accent hue is collapsed onto one muted
-green ramp derived from `#748e63`, with per-colour lightness preserved so shapes
-stay legible. A couple of icons (Firefox, Console) get a cream squircle so their
-green foreground stands out.
+green ramp derived from `#748e63`, with per-colour lightness ordering preserved
+(and its range stretched a little, so the ramp doesn't read flat) so shapes stay
+legible. A couple of icons (Firefox, Console) get a cream squircle so their green
+foreground stands out.
 
 ![Preview of the green variant](green-preview.png)
 
@@ -28,11 +29,25 @@ pure hex→hex transform), applies the Firefox cream-squircle tweak, and rebrand
 `index.theme`. `Gruvbox-Plus-Dark` and `Gruvbox-Plus-Light` are left pristine so
 merges from upstream never conflict.
 
+The green ramp is tuned by constants at the top of the script: `ACCENT_SATURATION`
+fixes how vivid the green is (`0.28`, matching `#748e63`), while
+`LIGHTNESS_PIVOT` / `LIGHTNESS_GAIN` control contrast by stretching the lightness
+range — `1.0` passes source lightness through unchanged, higher values raise
+contrast without touching hue or saturation.
+
+The preview image above is a static PNG, so it needs regenerating whenever the
+palette changes:
+
+```sh
+python3 scripts/render-green-preview  # -> .github/green-preview.png
+```
+
 ## Keeping up with upstream
 
 ```sh
 git fetch upstream && git merge upstream/master # Pull upstream, review
 python3 scripts/recolor-green                   # Regenerate the variant
+python3 scripts/render-green-preview            # Refresh the preview image
 git add Gruvbox-Plus-Green && git commit -m "chore: Regenerate green variant"
 git tag v0.0.2 && git push && git push --tags   # Cut a release
 ```

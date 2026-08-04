@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" style="isolation:isolate" width="256" height="256" viewBox="0 0 256 256">
  <g filter="url(#UahMDGP29PNdV1x2GgZz50a55J1druBE)">
   <linearGradient id="_lgradient_48" x1="0" x2="0" y1="0" y2="1.02" gradientTransform="matrix(244.648,0,0,228.338,5.807,12.075)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%" style="stop-color:#91b47b"/>
+   <stop offset="0%" style="stop-color:#98b982"/>
    <stop offset="100%" style="stop-color:#6e9554"/>
   </linearGradient>
   <path fill="url(#_lgradient_48)" d="M 165.816 12.075 C 239.871 12.075 250.455 22.632 250.455 96.619 L 250.455 155.87 C 250.455 229.856 239.871 240.413 165.816 240.413 L 90.446 240.413 C 16.39 240.413 5.807 229.856 5.807 155.87 L 5.807 96.619 C 5.807 22.632 16.39 12.075 90.446 12.075 L 165.816 12.075 Z"/>
@@ -24,8 +24,8 @@
    <path d="M 216.113 170.974 C 214.728 194.172 195.524 212.283 172.285 212.306 C 149.27 212.305 130.153 194.548 128.456 171.596 C 128.389 172.467 128.348 173.341 128.333 174.215 C 128.333 198.489 148.011 218.167 172.285 218.167 C 196.559 218.167 216.237 198.489 216.237 174.215 C 216.235 173.134 216.194 172.053 216.113 170.974 L 216.113 170.974 Z"/>
   </g>
   <linearGradient id="_lgradient_50" x1=".518" x2=".532" y1="-.194" y2="1.114" gradientTransform="matrix(87.903,0,0,87.903,128.333,127.333)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%" style="stop-color:#98b983"/>
-   <stop offset="100%" style="stop-color:#60834a"/>
+   <stop offset="0%" style="stop-color:#a0be8c"/>
+   <stop offset="100%" style="stop-color:#5e8048"/>
   </linearGradient>
   <circle fill="url(#_lgradient_50)" cx="172.285" cy="171.285" r="43.952" vector-effect="non-scaling-stroke"/>
   <path fill="#ebdbb2" d="M 184.005 147.844 L 198.656 162.495 L 192.796 162.495 L 179.61 175.68 C 186.935 183.005 179.61 187.401 179.61 187.401 L 170.82 178.61 L 154.704 194.726 L 151.774 194.726 L 151.774 191.796 L 167.89 175.68 L 159.099 166.89 C 159.099 166.89 163.495 159.565 170.82 166.89 L 184.005 153.704 L 184.005 147.844 Z"/>

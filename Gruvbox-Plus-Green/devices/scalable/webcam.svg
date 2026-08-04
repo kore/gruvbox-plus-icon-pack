@@ -29,8 +29,8 @@
   <path d="m50.59 125.6c0-42.85 34.73-77.58 77.58-77.58 42.85 0 77.58 34.73 77.58 77.58 0 20.58-8.174 40.31-22.72 54.86-14.55 14.55-34.28 22.72-54.86 22.72-20.58 0-40.31-8.173-54.86-22.72-14.55-14.55-22.72-34.28-22.72-54.86" fill="url(#_lgradient_23)"/>
   <circle cx="128.2" cy="125.6" r="60.96" fill="#282828" vector-effect="non-scaling-stroke"/>
   <linearGradient id="_lgradient_25" x1="-.109" x2="-.109" y1="1.031" y2=".039" gradientTransform="matrix(110.8 0 0 110.8 72.75 70.17)" gradientUnits="userSpaceOnUse">
-    <stop stop-color="#61844a" offset="0"/>
-    <stop stop-color="#83aa69" offset="1"/>
+    <stop stop-color="#5f8148" offset="0"/>
+    <stop stop-color="#86ad6d" offset="1"/>
   </linearGradient>
   <circle cx="128.2" cy="125.6" r="55.42" fill="url(#_lgradient_25)" vector-effect="non-scaling-stroke"/>
   <g fill="#ebdbb2" opacity=".2">
@@ -46,8 +46,8 @@
   </g>
   <path transform="translate(.005 -.16)" d="m6.333 81.41c-0.2372 5.524-0.3324 11.32-0.3324 17.71v56c0 5.341 0.0711 10.26 0.2429 14.98l11.08-0.0215c6.137 0 11.08-4.947 11.08-11.08v-66.5c0-6.137-4.947-11.08-11.08-11.08zm232.7 2e-3c-6.137 0-11.08 4.947-11.08 11.08v66.5c0 6.137 4.947 11.08 11.08 11.08h10.77c0.1712-4.712 0.2438-9.622 0.2438-14.96v-56c0-6.393-0.0969-12.19-0.334-17.71z" fill="#ebdbb2" style="isolation:isolate"/>
   <linearGradient id="_lgradient_29" x1=".516" x2=".52" y1="1.651" y2=".098" gradientTransform="matrix(11.08 0 0 11.08 233.5 97.88)" gradientUnits="userSpaceOnUse">
-    <stop stop-color="#60834a" offset="0"/>
-    <stop stop-color="#98b983" offset="1"/>
+    <stop stop-color="#5e8048" offset="0"/>
+    <stop stop-color="#a0be8c" offset="1"/>
   </linearGradient>
   <circle cx="239" cy="103.4" r="5.541" fill="url(#_lgradient_29)" vector-effect="non-scaling-stroke"/>
   <g fill="#ebdbb2" opacity=".7">

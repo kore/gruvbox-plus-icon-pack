@@ -8,8 +8,8 @@
       <stop stop-opacity=".2" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient21" x1="6" x2="250" y1="126" y2="126" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#83aa69" offset=".09536"/>
-      <stop stop-color="#91b47b" offset=".9021"/>
+      <stop stop-color="#86ad6d" offset=".09536"/>
+      <stop stop-color="#98b982" offset=".9021"/>
     </linearGradient>
   </defs>
   <path d="m165 12c72 0 85 15 85 87v56c0 70-13 85-85 85h-74c-72 0-85-15-85-85v-56c0-72 13-87 85-87z" fill="url(#linearGradient21)" style="isolation:isolate"/>

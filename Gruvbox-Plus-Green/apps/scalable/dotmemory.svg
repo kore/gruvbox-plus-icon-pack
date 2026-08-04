@@ -2,23 +2,23 @@
   <defs>
     <linearGradient id="linearGradient31" x1=".5002" x2=".5002" y2="1" gradientTransform="matrix(244,0,0,228,5.986,12)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#282828" stop-opacity=".1" offset="0"/>
-      <stop stop-color="#a2c08f" stop-opacity=".1" offset=".1"/>
+      <stop stop-color="#acc79b" stop-opacity=".1" offset=".1"/>
       <stop stop-opacity="0" offset=".7036"/>
       <stop stop-opacity=".1" offset=".8975"/>
       <stop stop-opacity=".2" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient26" x1="20.33" x2="64.87" y1="58.92" y2="47.83" gradientTransform="matrix(0,-4.545,4.864,0,-42.67,274.9)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb277" offset=".2047"/>
-      <stop stop-color="#91b47b" offset=".5993"/>
+      <stop stop-color="#94b67e" offset=".2047"/>
+      <stop stop-color="#98b982" offset=".5993"/>
     </linearGradient>
     <linearGradient id="linearGradient24" x1="20" x2="240" y1="30" y2="220" gradientTransform="matrix(0 .9344 -1.07 0 262.8 6.393)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#91b47b" offset=".2706"/>
-      <stop stop-color="#61844a" offset=".799"/>
+      <stop stop-color="#98b982" offset=".2706"/>
+      <stop stop-color="#5f8148" offset=".799"/>
     </linearGradient>
   </defs>
   <path d="m112.2 12-106.2 85.53v57.47c0 70 13 85 85 85h59l96.84-185c-6.841-34.45-27.84-43.02-81.84-43.02z" fill="url(#linearGradient24)" stroke-width=".9998"/>
   <path d="m127.3 12c10.06 74.68 21.36 155.2 55.18 227.6 56.55-2.633 67.55-20.45 67.55-84.66v-56c0-71.97-13-86.97-85-86.97z" fill="url(#linearGradient26)"/>
-  <path d="m91 12c-71.59 0-84.76 14.78-85 85.55l144 142.5h15c69.98 0 84.21-14 84.95-79.74l-137.8-148.3z" fill="#8eb277"/>
+  <path d="m91 12c-71.59 0-84.76 14.78-85 85.55l144 142.5h15c69.98 0 84.21-14 84.95-79.74l-137.8-148.3z" fill="#94b67e"/>
   <path d="m204.25 54.5h-152.5v152.5h152.5z" fill="#ebdbb2" opacity=".2" stroke-width="3.812"/>
   <path d="m204.25 49.51h-152.5v152.5h152.5z" fill="#32302f" stroke-width="3.812"/>
   <path d="m51.75 49.51v4.9902h152.5v-4.9902z" fill="#1d2021"/>

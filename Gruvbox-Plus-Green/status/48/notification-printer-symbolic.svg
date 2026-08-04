@@ -6,7 +6,7 @@
   <path d="m6 15.004c-1.108 0-2 0.892-2 2v1c0-1.108 0.892-2 2-2h36c1.108 0 2 0.892 2 2v-1c0-1.108-0.892-2-2-2h-36z" fill="#ebdbb2" opacity=".2"/>
   <rect x="6" y="25" width="36" height="4" fill="#282828"/>
   <rect x="6" y="18" width="4" height="4" rx="1.5" ry="1.5" fill="#282828" opacity=".3"/>
-  <rect x="6" y="17" width="4" height="4" rx="1.5" ry="1.5" fill="#6a9051"/>
+  <rect x="6" y="17" width="4" height="4" rx="1.5" ry="1.5" fill="#698f50"/>
   <path d="m8 27v15c0 1.108 0.892 2 2 2h28c1.108 0 2-0.892 2-2v-15h-32z" fill="#ebdbb2"/>
   <path d="m10 4c-1.108 0-2 0.892-2 2v1c0-1.108 0.892-2 2-2h28c1.108 0 2 0.892 2 2v-1c0-1.108-0.892-2-2-2h-28z" fill="#fbf1c7" opacity=".5"/>
   <path d="m12 30v2h24v-2h-24zm0 4v2h17v-2h-17zm0 4v2h21v-2h-21z" fill="#7c6f64" fill-rule="evenodd"/>

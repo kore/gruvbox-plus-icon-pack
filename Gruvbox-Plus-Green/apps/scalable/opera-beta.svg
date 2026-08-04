@@ -16,10 +16,10 @@
       <stop stop-color="#282828" stop-opacity="0" offset="1"/>
     </radialGradient>
     <linearGradient id="a-7" x2="1" gradientTransform="matrix(0 153.7 -153.7 0 114.8 43.546)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#91b47b" offset="0"/>
-      <stop stop-color="#91b47b" offset=".3"/>
-      <stop stop-color="#91b47b" offset=".614"/>
-      <stop stop-color="#4a6439" offset="1"/>
+      <stop stop-color="#98b982" offset="0"/>
+      <stop stop-color="#98b982" offset=".3"/>
+      <stop stop-color="#98b982" offset=".614"/>
+      <stop stop-color="#435c33" offset="1"/>
     </linearGradient>
     <linearGradient id="b-5-8" x2="1" gradientTransform="matrix(0 136 -136 0 154.6 52.616)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#928374" offset="0"/>

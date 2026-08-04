@@ -27,7 +27,7 @@
   <linearGradient id="paint112_linear" x1="263" x2="263" y1="1086" y2="1036" gradientUnits="userSpaceOnUse">
    <stop id="stop645" stop-color="#6e9554"/>
    <stop id="stop647" offset=".1" stop-color="#6e9554"/>
-   <stop id="stop665" offset="1" stop-color="#85ac6b"/>
+   <stop id="stop665" offset="1" stop-color="#89af70"/>
   </linearGradient>
   <clipPath id="clip0">
    <rect fill="#ebdbb2" width="256" height="256"/>

@@ -20,7 +20,7 @@
    <path d="M 90.906976 129.686051 L 154.639541 200.5 L 90.906976 200.5 L 90.906976 129.686051 Z"/>
   </g>
   <linearGradient id="_lgradient_76" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(63.732565,0,0,70.813949,90.906976,126.313957)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%" style="stop-color:#91b47b"/>
+   <stop offset="0%" style="stop-color:#98b982"/>
    <stop offset="100%" style="stop-color:#6e9554"/>
   </linearGradient>
   <path fill="url(#_lgradient_76)" d="M 90.906976 126.313957 L 154.639541 197.127907 L 90.906976 197.127907 L 90.906976 126.313957 Z"/>
@@ -28,18 +28,18 @@
    <path d="M 90.906976 129.686051 L 152.279073 58.872092 L 90.906976 200.5 L 90.906976 129.686051 Z"/>
   </g>
   <linearGradient id="_lgradient_77" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(61.372098,0,0,141.627907,90.906976,55.5)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%" style="stop-color:#91b47b"/>
-   <stop offset="50%" style="stop-color:#91b47b"/>
-   <stop offset="100%" style="stop-color:#91b47b"/>
+   <stop offset="0%" style="stop-color:#98b982"/>
+   <stop offset="50%" style="stop-color:#98b982"/>
+   <stop offset="100%" style="stop-color:#98b982"/>
   </linearGradient>
   <path fill="url(#_lgradient_77)" d="M 90.906976 126.313957 L 152.279073 55.5 L 90.906976 197.127907 L 90.906976 126.313957 Z"/>
   <g opacity=".4" filter="url(#SWRjDwm3TjQQnLkUyUXegEDU1Co3omKV)">
    <circle cx="146.547" cy="148.233" r="18.547" vector-effect="non-scaling-stroke"/>
   </g>
   <linearGradient id="_lgradient_78" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(37.093024,0,0,37.093024,128,126.313951)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%" style="stop-color:#91b47b"/>
-   <stop offset="50%" style="stop-color:#91b47b"/>
-   <stop offset="100%" style="stop-color:#91b47b"/>
+   <stop offset="0%" style="stop-color:#98b982"/>
+   <stop offset="50%" style="stop-color:#98b982"/>
+   <stop offset="100%" style="stop-color:#98b982"/>
   </linearGradient>
   <circle fill="url(#_lgradient_78)" cx="146.547" cy="144.86" r="18.547" vector-effect="non-scaling-stroke"/>
  </g>

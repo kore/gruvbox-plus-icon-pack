@@ -40,10 +40,10 @@
       <stop stop-color="#bdae93" offset="1"/>
     </radialGradient>
     <linearGradient id="linearGradient6957" x1="37.018" x2="27.754" y1="19.24" y2="11.182" gradientTransform="translate(-49.305 1.8777)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#547240" offset="0"/>
-      <stop stop-color="#85ac6b" offset=".24242"/>
-      <stop stop-color="#6b9252" offset=".62121"/>
-      <stop stop-color="#85ac6b" offset="1"/>
+      <stop stop-color="#4f6b3c" offset="0"/>
+      <stop stop-color="#89af70" offset=".24242"/>
+      <stop stop-color="#6b9152" offset=".62121"/>
+      <stop stop-color="#89af70" offset="1"/>
     </linearGradient>
     <radialGradient id="radialGradient6969" cx="15.415" cy="35.357" r="7.5792" gradientTransform="matrix(1.5727 0 0 1.5326 -55.367 -21.358)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#665c54" offset="0"/>
@@ -78,7 +78,7 @@
   <path transform="matrix(4.6081,0,0,4.6081,15.651,11.21)" d="m26.095 22.817a2.0745 2.0745 0 1 1-4.1489 0 2.0745 2.0745 0 1 1 4.1489 0z" color="#000000" fill="#3c3836" fill-rule="evenodd" stroke="#282828" stroke-miterlimit="10" stroke-width=".90269"/>
   <path transform="matrix(4.6081,0,0,4.6081,15.651,11.21)" d="m24.659 21.859a1.4362 1.4362 0 1 1-2.8723 0 1.4362 1.4362 0 1 1 2.8723 0z" color="#000000" fill="#ebdbb2" fill-rule="evenodd"/>
   <g transform="matrix(-.47777 -1.6217 1.6217 -.47777 132.82 146.08)">
-    <path d="m-23.364 23.568 3.7101 3.4692c8.347-6.3808 17.094-20.099 17.094-20.099 1.9763-2.2424-0.11692-3.7505-2.1649-2.3979 0 0-12.97 10.115-18.639 19.028z" color="#000000" fill="url(#linearGradient6957)" stroke="#547240" stroke-linecap="round" stroke-width="2.4604"/>
+    <path d="m-23.364 23.568 3.7101 3.4692c8.347-6.3808 17.094-20.099 17.094-20.099 1.9763-2.2424-0.11692-3.7505-2.1649-2.3979 0 0-12.97 10.115-18.639 19.028z" color="#000000" fill="url(#linearGradient6957)" stroke="#4f6b3c" stroke-linecap="round" stroke-width="2.4604"/>
     <path d="m-30.45 32.814 2.2463 1.9338 8.4928-7.367 0.27506-0.70583 1.0944-0.01782c-0.4375-1.5625-2.9415-4.3835-4.8165-4.3835l0.08202 1.0901-0.66999 0.38003z" color="#000000" fill="#d5c4a1" stroke="#928374" stroke-linecap="round" stroke-width="2.4604"/>
     <path d="m-45.341 42.77c10.444 0 18.37 1.2437 19.871-6.3547 1.2092-6.1233-7.2105-9.0574-11.383-3.5909-4.0193 5.266-8.4877 9.9456-8.4877 9.9456z" color="#000000" fill="url(#radialGradient6969)"/>
     <path transform="matrix(2.0699 0 0 2.0699 -44.75 -41.51)" d="m8.875 37.75a1.25 1.25 0 1 1-2.5 0 1.25 1.25 0 1 1 2.5 0z" color="#000000" fill="#ebdbb2" opacity=".5"/>

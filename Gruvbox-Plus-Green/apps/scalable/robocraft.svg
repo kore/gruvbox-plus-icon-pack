@@ -29,8 +29,8 @@
    <stop stop-color="#3c3836" offset="1"/>
   </linearGradient>
   <linearGradient id="paint1_linear" x1="142.93" x2="142.93" y1="74.2295" y2="126.689" gradientUnits="userSpaceOnUse">
-   <stop stop-color="#85ac6b" offset="1e-7"/>
-   <stop stop-color="#719a56" offset="1"/>
+   <stop stop-color="#89af70" offset="1e-7"/>
+   <stop stop-color="#719a57" offset="1"/>
   </linearGradient>
   <linearGradient id="paint2_linear" x1="97.9649" x2="97.9649" y1="152.918" y2="205.377" gradientUnits="userSpaceOnUse">
    <stop stop-color="#ebdbb2" offset="1e-7"/>

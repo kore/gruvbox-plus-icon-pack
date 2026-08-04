@@ -20,24 +20,24 @@
       <stop stop-color="#665c54" offset="1"/>
     </linearGradient>
     <linearGradient id="_lgradient_25" x1="-.109" x2="-.109" y1="1.031" y2=".039" gradientTransform="matrix(110.8,0,0,110.8,72.745,70.21)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#61844a" offset="0"/>
-      <stop stop-color="#83aa69" offset="1"/>
+      <stop stop-color="#5f8148" offset="0"/>
+      <stop stop-color="#86ad6d" offset="1"/>
     </linearGradient>
     <linearGradient id="_lgradient_26" x1=".143" x2=".857" y1="37.24" y2="37.95" gradientTransform="matrix(44.33,0,0,44.33,106,103.4)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#3c3836" offset="0"/>
       <stop stop-color="#645a53" offset="1"/>
     </linearGradient>
     <linearGradient id="_lgradient_29" x1=".26933" x2=".26933" y1="-.0018951" y2=".99829" gradientTransform="matrix(11.08 0 0 11.08 233.48 97.92)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#7ba560" offset="0"/>
-      <stop stop-color="#597944" offset="1"/>
+      <stop stop-color="#7ea763" offset="0"/>
+      <stop stop-color="#557441" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient18" x1="114.31" x2="114.31" y1="81.27" y2="169.94" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#a8c495" offset="0"/>
-      <stop stop-color="#83aa69" offset="1"/>
+      <stop stop-color="#b2cba2" offset="0"/>
+      <stop stop-color="#86ad6d" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient21" x1="120.64" x2="120.64" y1="92.35" y2="158.96" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#83aa69" offset="0"/>
-      <stop stop-color="#a8c495" offset="1"/>
+      <stop stop-color="#86ad6d" offset="0"/>
+      <stop stop-color="#b2cba2" offset="1"/>
     </linearGradient>
   </defs>
   <path d="m165 12c72 0 85 15 85 87v56c0 70-13 85-85 85h-74c-72 0-85-15-85-85v-56c0-72 13-87 85-87z" fill="url(#linearGradient6)" style="isolation:isolate"/>
