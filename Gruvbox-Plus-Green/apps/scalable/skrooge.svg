@@ -12,8 +12,8 @@
       <stop stop-color="#282828" stop-opacity=".15" offset="1"/>
     </linearGradient>
     <linearGradient id="b-8" x1=".5002" x2=".5002" y2="1" gradientTransform="matrix(213.09 0 0 199.12 21.439 25.883)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb277" offset="0"/>
-      <stop stop-color="#85ac6b" offset="1"/>
+      <stop stop-color="#94b67e" offset="0"/>
+      <stop stop-color="#89af70" offset="1"/>
     </linearGradient>
     <linearGradient id="d" x1="410.88" x2="422.57" y1="520.94" y2="532.63" gradientTransform="matrix(6.323 0 0 6.323 -2456.2 -3187.1)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#282828" offset="0"/>
@@ -21,7 +21,7 @@
     </linearGradient>
     <linearGradient id="linearGradient15" x1="129.65" x2="234.7" y1="132.64" y2="302.82" gradientTransform="matrix(1.165 0 0 1.165 -22.128 -21.51)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#ebdbb2" offset="0"/>
-      <stop stop-color="#8eb277" offset="1"/>
+      <stop stop-color="#94b67e" offset="1"/>
     </linearGradient>
   </defs>
   <path d="m165 12c72 0 85 15 85 87v56c0 70-13 85-85 85h-74c-72 0-85-15-85-85v-56c0-72 13-87 85-87z" fill="url(#b)" style="isolation:isolate"/>

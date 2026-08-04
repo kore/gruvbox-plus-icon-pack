@@ -8,8 +8,8 @@
       <stop stop-opacity=".2" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient6" x1="140" x2="140" y1="12" y2="240" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb276" offset="0"/>
-      <stop stop-color="#60834a" offset="1"/>
+      <stop stop-color="#94b67d" offset="0"/>
+      <stop stop-color="#5e8048" offset="1"/>
     </linearGradient>
     <linearGradient id="_lgradient_42" x1=".44713" x2=".44713" y1=".99828" y2="-.0017164" gradientTransform="matrix(-146.87 0 0 46.61 201.38 152.16)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#bdae93" offset="0"/>
@@ -18,18 +18,18 @@
       <stop stop-color="#bdae93" offset="1"/>
     </linearGradient>
     <linearGradient id="_lgradient_43" x2="0" y2="1" gradientTransform="matrix(-12.95 0 0 12.95 192.64 163.6)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb277" offset="0"/>
-      <stop stop-color="#8eb277" offset=".5"/>
-      <stop stop-color="#759f59" offset="1"/>
+      <stop stop-color="#94b67e" offset="0"/>
+      <stop stop-color="#94b67e" offset=".5"/>
+      <stop stop-color="#76a05a" offset="1"/>
     </linearGradient>
     <linearGradient id="_lgradient_44" x2="0" y2="1" gradientTransform="matrix(-12.95 0 0 12.95 172.64 163.6)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb277" offset="0"/>
-      <stop stop-color="#8eb277" offset=".5"/>
-      <stop stop-color="#759f59" offset="1"/>
+      <stop stop-color="#94b67e" offset="0"/>
+      <stop stop-color="#94b67e" offset=".5"/>
+      <stop stop-color="#76a05a" offset="1"/>
     </linearGradient>
     <linearGradient id="_lgradient_45" x1=".5" x2=".5" y2="1" gradientTransform="matrix(-12.95 0 0 12.95 152.64 163.6)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb276" offset="0"/>
-      <stop stop-color="#60834a" offset="1"/>
+      <stop stop-color="#94b67d" offset="0"/>
+      <stop stop-color="#5e8048" offset="1"/>
     </linearGradient>
     <linearGradient id="_lgradient_46" x2="0" y2="1" gradientTransform="matrix(59.97 0 0 18.54 64.291 163.59)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#665c54" offset="0"/>
@@ -81,6 +81,6 @@
   <path d="m191.61 106.98c-1.7942 0-3.2387 1.4444-3.2387 3.2387s1.4445 3.2387 3.2387 3.2387h9.716v-6.4774z" fill="#3c3836" stroke-linejoin="round" stroke-miterlimit="0" stroke-width="10.167" style="paint-order:markers fill stroke"/>
   <path d="m191.61 106.98c-1.7942 0-3.2387 1.4444-3.2387 3.2387 0 0.18614 0.0164 0.36873 0.0463 0.5461 0.25861-1.5318 1.5847-2.6905 3.1923-2.6905h9.7161v-1.0943z" fill="#282828" stroke-linejoin="round" stroke-miterlimit="0" stroke-width="10.167" style="paint-order:markers fill stroke"/>
   <rect x="191.07" y="109.14" width="8.0967" height="4.3183" ry="2.1449" fill="#282828" stroke-linejoin="round" stroke-miterlimit="0" stroke-width="6.7782" style="paint-order:markers fill stroke"/>
-  <rect x="191.07" y="108.06" width="8.0967" height="4.3183" ry="2.1449" fill="#98b983" stroke-linejoin="round" stroke-miterlimit="0" stroke-width="6.7782" style="paint-order:markers fill stroke"/>
+  <rect x="191.07" y="108.06" width="8.0967" height="4.3183" ry="2.1449" fill="#a0be8c" stroke-linejoin="round" stroke-miterlimit="0" stroke-width="6.7782" style="paint-order:markers fill stroke"/>
   <path d="m193.22 108.06c-1.1883 0-2.1444 0.95608-2.1444 2.1444v0.0295c0 0.18128 0.0234 0.35712 0.0654 0.52503 0.23303-0.93283 1.072-1.6193 2.079-1.6193h3.808c1.007 0 1.846 0.68651 2.079 1.6193 0.042-0.16791 0.0654-0.34375 0.0654-0.52503v-0.0295c-1.1e-4 -1.1883-0.9562-2.1444-2.1445-2.1444z" fill="#ebdbb2" opacity=".3" stroke-linejoin="round" stroke-miterlimit="0" stroke-width="6.7782" style="paint-order:markers fill stroke"/>
 </svg>

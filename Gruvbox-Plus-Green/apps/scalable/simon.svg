@@ -26,10 +26,10 @@
    <stop offset="1" stop-color="#d5c4a1"/>
   </linearGradient>
   <linearGradient id="paint1_linear" x1="128" x2="128" y1="11.947" y2="240.285" gradientUnits="userSpaceOnUse">
-   <stop stop-color="#6a9051"/>
-   <stop offset=".414" stop-color="#85ac6b"/>
-   <stop offset=".545" stop-color="#8eb276"/>
-   <stop offset="1" stop-color="#8eb277"/>
+   <stop stop-color="#698f50"/>
+   <stop offset=".414" stop-color="#89af70"/>
+   <stop offset=".545" stop-color="#94b67d"/>
+   <stop offset="1" stop-color="#94b67e"/>
   </linearGradient>
   <linearGradient id="paint2_linear" x1="132.082" x2="132.082" y1="11.95" y2="240.29" gradientUnits="userSpaceOnUse">
    <stop stop-color="#ebdbb2"/>
@@ -38,23 +38,23 @@
    <stop offset="1" stop-opacity=".498"/>
   </linearGradient>
   <linearGradient id="paint3_linear" x1="59" x2="59" y1="58" y2="126.772" gradientUnits="userSpaceOnUse">
-   <stop offset="0" stop-color="#85ac6b"/>
-   <stop offset=".5" stop-color="#85ac6b"/>
-   <stop offset="1" stop-color="#91b47b"/>
+   <stop offset="0" stop-color="#89af70"/>
+   <stop offset=".5" stop-color="#89af70"/>
+   <stop offset="1" stop-color="#98b982"/>
   </linearGradient>
   <linearGradient id="paint4_linear" x1="127.772" x2="127.772" y1="58" y2="126.772" gradientUnits="userSpaceOnUse">
-   <stop offset="0" stop-color="#526f3f"/>
-   <stop offset=".5" stop-color="#526f3f"/>
-   <stop offset="1" stop-color="#526f3f"/>
+   <stop offset="0" stop-color="#4d683b"/>
+   <stop offset=".5" stop-color="#4d683b"/>
+   <stop offset="1" stop-color="#4d683b"/>
   </linearGradient>
   <linearGradient id="paint5_linear" x1="127.772" x2="127.772" y1="126.772" y2="195.544" gradientUnits="userSpaceOnUse">
-   <stop offset="0" stop-color="#8eb277"/>
-   <stop offset=".5" stop-color="#8eb277"/>
-   <stop offset="1" stop-color="#8eb277"/>
+   <stop offset="0" stop-color="#94b67e"/>
+   <stop offset=".5" stop-color="#94b67e"/>
+   <stop offset="1" stop-color="#94b67e"/>
   </linearGradient>
   <linearGradient id="paint6_linear" x1="59" x2="59" y1="126.772" y2="195.544" gradientUnits="userSpaceOnUse">
-   <stop offset="0" stop-color="#8eb276"/>
-   <stop offset="1" stop-color="#8eb276"/>
+   <stop offset="0" stop-color="#94b67d"/>
+   <stop offset="1" stop-color="#94b67d"/>
   </linearGradient>
   <clipPath id="clip0">
    <rect fill="#ebdbb2" width="256" height="256"/>

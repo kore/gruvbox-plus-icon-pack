@@ -17,20 +17,20 @@
  </g>
  <g>
   <linearGradient id="_lgradient_527" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(36.243,0,0,86.067,156.489,55.5)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%" style="stop-color:#60834a"/>
-   <stop offset="50%" style="stop-color:#8eb276"/>
-   <stop offset="100%" style="stop-color:#60834a"/>
+   <stop offset="0%" style="stop-color:#5e8048"/>
+   <stop offset="50%" style="stop-color:#94b67d"/>
+   <stop offset="100%" style="stop-color:#5e8048"/>
   </linearGradient>
   <path fill="url(#_lgradient_527)" d="M 192.732 55.5 L 156.489 70.984 L 156.489 131.83 C 156.529 144.937 192.732 143.833 192.732 134.33 L 192.732 55.5 Z"/>
   <linearGradient id="_lgradient_528" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(85.326,0,0,99.147,63.268,97.86)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%" style="stop-color:#60834a"/>
-   <stop offset="50%" style="stop-color:#8eb276"/>
-   <stop offset="100%" style="stop-color:#60834a"/>
+   <stop offset="0%" style="stop-color:#5e8048"/>
+   <stop offset="50%" style="stop-color:#94b67d"/>
+   <stop offset="100%" style="stop-color:#5e8048"/>
   </linearGradient>
   <path fill="url(#_lgradient_528)" d="M 99.518 97.86 L 63.268 113.974 L 63.268 136.064 C 63.268 145.552 64.528 154.244 67.047 162.105 C 69.546 169.966 73.424 176.731 78.678 182.41 C 83.128 187.231 88.619 191.144 95.114 194.178 L 104.304 197.007 C 133.847 193.923 144.364 169.857 147.716 163.336 L 147.73 163.336 L 148.594 161.219 C 143.376 166.605 136.093 169.429 128 169.429 C 112.062 169.429 99.518 157.014 99.518 140.948 L 99.518 132.006 L 99.518 97.86 Z"/>
   <linearGradient id="_lgradient_529" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(97.168,0,0,123.144,95.55,77.356)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%" style="stop-color:#98b983"/>
-   <stop offset="100%" style="stop-color:#98b983"/>
+   <stop offset="0%" style="stop-color:#a0be8c"/>
+   <stop offset="100%" style="stop-color:#a0be8c"/>
   </linearGradient>
   <path fill="url(#_lgradient_529)" d="M 156.475 77.356 L 156.475 80.733 C 156.475 80.781 156.482 80.827 156.482 80.875 L 156.482 140.948 C 156.482 149.184 153.372 156.57 147.934 161.835 C 148.15 161.625 148.385 161.435 148.594 161.219 L 147.73 163.336 L 147.716 163.336 C 144.364 169.857 128.921 190.981 99.378 194.064 L 95.55 194.163 C 96.491 194.724 97.502 195.251 98.654 195.707 C 106.728 198.897 116.329 200.5 127.424 200.5 L 127.403 200.458 C 138.685 200.458 148.42 198.926 156.644 195.799 C 164.871 192.695 171.629 188.299 176.971 182.616 C 182.29 176.953 186.257 170.139 188.841 162.211 C 191.426 154.283 192.718 145.555 192.718 136.05 L 192.718 124.722 C 190.336 103.096 171.1 83.189 156.475 77.356 Z M 147.702 162.054 C 147.005 162.714 146.278 163.342 145.518 163.93 C 146.278 163.341 147.005 162.716 147.702 162.054 Z"/>
  </g>

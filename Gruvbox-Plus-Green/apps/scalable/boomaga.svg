@@ -8,8 +8,8 @@
       <stop stop-opacity=".2" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient6" x1="140" x2="140" y1="12" y2="240" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb276" offset="0"/>
-      <stop stop-color="#60834a" offset="1"/>
+      <stop stop-color="#94b67d" offset="0"/>
+      <stop stop-color="#5e8048" offset="1"/>
     </linearGradient>
     <linearGradient id="_lgradient_82" x2="0" y2="1" gradientTransform="matrix(121,0,0,3.419,67.87,192.7)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#665c54" offset="0"/>
@@ -54,7 +54,7 @@
       <stop stop-color="#ebdbb2" offset="1"/>
     </linearGradient>
     <linearGradient id="b-9-6" x1=".6312" x2=".6312" y1=".4998" y2=".9998" gradientTransform="matrix(244,0,0,228,5.995,12)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#91b47b" offset="0"/>
+      <stop stop-color="#98b982" offset="0"/>
       <stop stop-color="#6e9554" offset="1"/>
     </linearGradient>
   </defs>
@@ -73,7 +73,7 @@
     <path d="m78.65 66.21h97.71v24.53h-97.71z" fill="url(#_lgradient_90)" fill-rule="evenodd"/>
     <path d="m85.63 59.86h84.87v30.99h-84.87z" fill="url(#_lgradient_91)" fill-rule="evenodd"/>
     <path d="m191.55 114.99h8.896v5.931h-8.896c-1.642 0-2.965-1.323-2.965-2.966s1.323-2.965 2.965-2.965z" fill="#3c3836" fill-rule="evenodd"/>
-    <path d="m192.55 116.19h4.433c0.994 0 1.801 0.807 1.801 1.801s-0.807 1.801-1.801 1.801h-4.433c-0.994 0-1.801-0.807-1.801-1.801s0.807-1.801 1.801-1.801z" fill="#98b983"/>
+    <path d="m192.55 116.19h4.433c0.994 0 1.801 0.807 1.801 1.801s-0.807 1.801-1.801 1.801h-4.433c-0.994 0-1.801-0.807-1.801-1.801s0.807-1.801 1.801-1.801z" fill="#a0be8c"/>
   </g>
   <g transform="translate(0 .05)" style="isolation:isolate">
     <path d="m128.54 239.95-2.542 1e-5 -0.335-29.11c0-74.81 10.64-85.1 85.52-85.1l38.82-0.2723-1e-3 0.532" fill="#32302f" opacity=".3" stroke-width="1.011" style="isolation:isolate"/>

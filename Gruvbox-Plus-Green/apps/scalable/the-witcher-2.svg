@@ -9,15 +9,15 @@
     </linearGradient>
     <linearGradient id="linearGradient6" x1="140" x2="140" y1="12" y2="240" gradientUnits="userSpaceOnUse">
       <stop stop-color="#6e9554" offset="0"/>
-      <stop stop-color="#91b47b" offset="1"/>
+      <stop stop-color="#98b982" offset="1"/>
     </linearGradient>
     <linearGradient id="_lgradient_66" x2="0" y2="1" gradientTransform="matrix(24.885 0 0 19.264 90.672 87.747)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#85ac6b" offset="0"/>
-      <stop stop-color="#719a56" offset="1"/>
+      <stop stop-color="#89af70" offset="0"/>
+      <stop stop-color="#719a57" offset="1"/>
     </linearGradient>
     <linearGradient id="_lgradient_67" x2="0" y2="1" gradientTransform="matrix(24.885 0 0 19.264 140.44 87.747)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#85ac6b" offset="0"/>
-      <stop stop-color="#719a56" offset="1"/>
+      <stop stop-color="#89af70" offset="0"/>
+      <stop stop-color="#719a57" offset="1"/>
     </linearGradient>
   </defs>
   <path d="m165 12c72 0 85 15 85 87v56c0 70-13 85-85 85h-74c-72 0-85-15-85-85v-56c0-72 13-87 85-87z" fill="url(#linearGradient6)" style="isolation:isolate"/>

@@ -12,38 +12,38 @@
       <stop stop-color="#3c3836" offset="1"/>
     </linearGradient>
     <radialGradient id="j" cx="0" cy="0" r="1" gradientTransform="matrix(8 27.6 -53.95 15.64 29.59 28)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#3c512e" offset="0"/>
+      <stop stop-color="#334527" offset="0"/>
       <stop stop-color="#ebdbb2" offset="1"/>
     </radialGradient>
     <radialGradient id="h" cx="0" cy="0" r="1" gradientTransform="matrix(13.6 27.2 -62.46 31.23 25.59 28)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#3c512e" offset="0"/>
-      <stop stop-color="#8eb276" offset="1"/>
+      <stop stop-color="#334527" offset="0"/>
+      <stop stop-color="#94b67d" offset="1"/>
     </radialGradient>
     <radialGradient id="f" cx="0" cy="0" r="1" gradientTransform="matrix(36.82 -21.73 28.68 48.61 157.8 117.4)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#61844a" stop-opacity="0" offset=".7188"/>
-      <stop stop-color="#61844a" stop-opacity=".44" offset="1"/>
+      <stop stop-color="#5f8148" stop-opacity="0" offset=".7188"/>
+      <stop stop-color="#5f8148" stop-opacity=".44" offset="1"/>
     </radialGradient>
     <radialGradient id="e" cx="0" cy="0" r="1" gradientTransform="matrix(74.06 -54.31 48.06 65.53 129 153.7)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#3c512e" offset=".7775"/>
-      <stop stop-color="#8eb276" offset="1"/>
+      <stop stop-color="#334527" offset=".7775"/>
+      <stop stop-color="#94b67d" offset="1"/>
     </radialGradient>
     <linearGradient id="d" x1="63.99" x2="37.19" y1="33.6" y2="34.4" gradientTransform="matrix(2.469 0 0 2.469 49.01 49)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#61844a" offset="0"/>
-      <stop stop-color="#61844a" stop-opacity="0" offset="1"/>
+      <stop stop-color="#5f8148" offset="0"/>
+      <stop stop-color="#5f8148" stop-opacity="0" offset="1"/>
     </linearGradient>
     <radialGradient id="c" cx="0" cy="0" r="1" gradientTransform="matrix(76.04 70.11 -70.11 76.04 111.2 110.2)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#61844a" stop-opacity="0" offset=".5204"/>
-      <stop stop-color="#61844a" offset="1"/>
+      <stop stop-color="#5f8148" stop-opacity="0" offset=".5204"/>
+      <stop stop-color="#5f8148" offset="1"/>
     </radialGradient>
     <radialGradient id="b" cx="0" cy="0" r="1" gradientTransform="matrix(-39.5 43.45 -43.45 -39.5 103.3 128)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#ebdbb2" stop-opacity=".3028" offset="0"/>
-      <stop stop-color="#8eb276" stop-opacity=".15" offset="1"/>
+      <stop stop-color="#94b67d" stop-opacity=".15" offset="1"/>
     </radialGradient>
     <radialGradient id="a" cx="0" cy="0" r="1" gradientTransform="matrix(79.44 92.63 -92.63 79.44 102.2 114.4)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb276" offset=".02604"/>
-      <stop stop-color="#8eb276" offset=".2708"/>
-      <stop stop-color="#8eb276" offset=".4844"/>
-      <stop stop-color="#3c512e" offset=".932"/>
+      <stop stop-color="#94b67d" offset=".02604"/>
+      <stop stop-color="#94b67d" offset=".2708"/>
+      <stop stop-color="#94b67d" offset=".4844"/>
+      <stop stop-color="#334527" offset=".932"/>
     </radialGradient>
   </defs>
   <path d="m165 12c72 0 85 15 85 87v56c0 70-13 85-85 85h-74c-72 0-85-15-85-85v-56c0-72 13-87 85-87z" fill="url(#linearGradient6)" style="isolation:isolate"/>

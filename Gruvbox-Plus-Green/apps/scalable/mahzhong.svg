@@ -1,8 +1,8 @@
 <svg width="256" height="256" viewBox="0 0 67.73 67.73" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
     <defs>
         <linearGradient id="a">
-            <stop offset="0" stop-color="#60834a"/>
-            <stop offset="1" stop-color="#60834a"/>
+            <stop offset="0" stop-color="#5e8048"/>
+            <stop offset="1" stop-color="#5e8048"/>
         </linearGradient>
         <linearGradient id="k" x1="296" x2="296" y1="-212" y2="236" gradientUnits="userSpaceOnUse">
             <stop offset="0" stop-color="#ebdbb2"/>
@@ -11,11 +11,11 @@
             <stop offset="1" stop-opacity=".498"/>
         </linearGradient>
         <clipPath id="j">
-            <path d="M361.938-212C507.235-212 528-191.287 528-46.125v116.25C528 215.286 507.235 236 361.937 236H214.063C68.766 236 48 215.286 48 70.125v-116.25C48-191.287 68.765-212 214.063-212z" fill="#83aa69"/>
+            <path d="M361.938-212C507.235-212 528-191.287 528-46.125v116.25C528 215.286 507.235 236 361.937 236H214.063C68.766 236 48 215.286 48 70.125v-116.25C48-191.287 68.765-212 214.063-212z" fill="#86ad6d"/>
         </clipPath>
         <linearGradient id="d" x1="32" x2="272" y1="156" y2="156" gradientTransform="rotate(60 152 156)" gradientUnits="userSpaceOnUse">
-            <stop offset="0" stop-color="#60834a"/>
-            <stop offset="1" stop-color="#60834a"/>
+            <stop offset="0" stop-color="#5e8048"/>
+            <stop offset="1" stop-color="#5e8048"/>
         </linearGradient>
         <linearGradient id="g" x1="494.345" x2="4.414" y1="386.295" y2="169.657" gradientTransform="matrix(0 -.31615 -.31615 0 230.089 240.072)" gradientUnits="userSpaceOnUse">
             <stop offset="0" stop-color="#ebdbb2"/>

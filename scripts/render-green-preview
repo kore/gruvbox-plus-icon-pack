@@ -1,0 +1,115 @@
+#!/usr/bin/env python3
+"""Render .github/green-preview.png from the Gruvbox-Plus-Green theme.
+
+The README preview is a static PNG, so it silently goes stale whenever the green
+palette changes. Re-run this after `scripts/recolor-green` to regenerate it.
+
+Two rows of seven icons at 96px on the Gruvbox dark background: the first row is
+a set of common applications, the second a mix of folders and file types, so the
+preview shows squircles, folders and mimetype sheets together.
+
+Requires rsvg-convert (librsvg).
+
+Usage:
+  scripts/render-green-preview               # -> .github/green-preview.png
+  scripts/render-green-preview THEME OUT.png # explicit theme dir / output file
+"""
+
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+
+ICONS = [
+    # Row 1: applications.
+    "apps/scalable/org.gnome.Console.svg",
+    "apps/scalable/firefox.svg",
+    "apps/scalable/vivaldi.svg",
+    "apps/scalable/nautilus.svg",
+    "apps/scalable/spotify.svg",
+    "apps/scalable/evolution.svg",
+    "apps/scalable/enpass.svg",
+    # Row 2: places and mimetypes.
+    "places/scalable/folder.svg",
+    "places/scalable/folder-home.svg",
+    "places/scalable/folder-download.svg",
+    "places/scalable/folder-music.svg",
+    "mimetypes/scalable/text-x-python.svg",
+    "mimetypes/scalable/application-pdf.svg",
+    "mimetypes/scalable/application-zip.svg",
+]
+
+COLUMNS = 7
+SIZE = 96
+GAP = 16
+BORDER = 24
+BACKGROUND = "#282828"  # Gruvbox dark bg0, as the icons are meant to be seen
+
+
+def render(theme_dir, out_path):
+    rows = (len(ICONS) + COLUMNS - 1) // COLUMNS
+    width = 2 * BORDER + COLUMNS * SIZE + (COLUMNS - 1) * GAP
+    height = 2 * BORDER + rows * SIZE + (rows - 1) * GAP
+
+    missing = [i for i in ICONS if not os.path.exists(os.path.join(theme_dir, *i.split("/")))]
+    if missing:
+        print("icons not found in theme (upstream rename?):", file=sys.stderr)
+        for path in missing:
+            print(f"  {path}", file=sys.stderr)
+        return 1
+
+    tmp = tempfile.mkdtemp(prefix="green-preview-")
+    try:
+        # Compose by hand: one rsvg-convert per icon into an <image> collage, then
+        # a single final rasterisation. Avoids depending on ImageMagick.
+        parts = [
+            f'<svg xmlns="http://www.w3.org/2000/svg" '
+            f'xmlns:xlink="http://www.w3.org/1999/xlink" '
+            f'width="{width}" height="{height}">',
+            f'<rect width="{width}" height="{height}" fill="{BACKGROUND}"/>',
+        ]
+        for index, relpath in enumerate(ICONS):
+            src = os.path.join(theme_dir, *relpath.split("/"))
+            png = os.path.join(tmp, f"{index:02d}.png")
+            subprocess.run(
+                ["rsvg-convert", "-w", str(SIZE), "-h", str(SIZE), src, "-o", png],
+                check=True,
+            )
+            x = BORDER + (index % COLUMNS) * (SIZE + GAP)
+            y = BORDER + (index // COLUMNS) * (SIZE + GAP)
+            parts.append(
+                f'<image x="{x}" y="{y}" width="{SIZE}" height="{SIZE}" '
+                f'xlink:href="file://{png}"/>'
+            )
+        parts.append("</svg>")
+
+        collage = os.path.join(tmp, "collage.svg")
+        with open(collage, "w", encoding="utf-8") as fh:
+            fh.write("\n".join(parts))
+        subprocess.run(
+            ["rsvg-convert", "--unlimited", collage, "-o", out_path], check=True
+        )
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+    print(f"wrote {out_path} ({width}x{height}, {len(ICONS)} icons)")
+    return 0
+
+
+def main(argv):
+    here = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    theme = argv[0] if len(argv) > 0 else os.path.join(here, "Gruvbox-Plus-Green")
+    out = argv[1] if len(argv) > 1 else os.path.join(here, ".github", "green-preview.png")
+
+    if not os.path.isdir(theme):
+        print(f"theme not found: {theme}", file=sys.stderr)
+        return 1
+    if not shutil.which("rsvg-convert"):
+        print("rsvg-convert not found (install librsvg)", file=sys.stderr)
+        return 1
+    return render(theme, out)
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

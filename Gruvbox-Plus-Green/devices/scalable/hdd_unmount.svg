@@ -26,8 +26,8 @@
     <filter id="wBb1wNSgSQ0c8DHhwpBs3sPy9gWOL0Dc-4" x="-.08402" y="-.09018" width="1.168" height="1.18" color-interpolation-filters="sRGB">
     </filter>
     <linearGradient id="b-9-6-2" x1=".6517" x2=".6517" y1=".5002" y2=".9999" gradientTransform="matrix(244,0,0,228,6.01,11.07)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb277" offset="0"/>
-      <stop stop-color="#5f8148" offset="1"/>
+      <stop stop-color="#94b67e" offset="0"/>
+      <stop stop-color="#5c7d46" offset="1"/>
     </linearGradient>
   </defs>
   <g transform="translate(-8.61e-5 .0055)" style="isolation:isolate">

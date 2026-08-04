@@ -20,9 +20,9 @@
    <circle cx="128" cy="129.295" r="72.5" vector-effect="non-scaling-stroke"/>
   </g>
   <linearGradient id="_lgradient_127" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(145,0,0,145,55.5,54.205357)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%" style="stop-color:#8eb277"/>
-   <stop offset="50%" style="stop-color:#85ac6b"/>
-   <stop offset="100%" style="stop-color:#85ac6b"/>
+   <stop offset="0%" style="stop-color:#94b67e"/>
+   <stop offset="50%" style="stop-color:#89af70"/>
+   <stop offset="100%" style="stop-color:#89af70"/>
   </linearGradient>
   <circle fill="url(#_lgradient_127)" cx="128" cy="126.705" r="72.5" vector-effect="non-scaling-stroke"/>
   <g opacity=".2">

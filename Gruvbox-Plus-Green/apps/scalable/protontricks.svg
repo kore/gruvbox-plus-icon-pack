@@ -8,13 +8,13 @@
       <stop stop-opacity=".2" offset="1"/>
     </linearGradient>
     <radialGradient id="radialGradient4309" cx="20.853" cy="17.349" r="8.129" gradientTransform="matrix(-.064717 6.6509 -7.0952 -.06904 251.77 -67.008)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#91b47b" offset="0"/>
-      <stop stop-color="#4a6439" offset="1"/>
+      <stop stop-color="#98b982" offset="0"/>
+      <stop stop-color="#435c33" offset="1"/>
     </radialGradient>
   </defs>
-  <path d="m165 12c72 0 85 15 85 87v56c0 70-13 85-85 85h-74c-72 0-85-15-85-85v-56c0-72 13-87 85-87z" fill="#60834a" style="isolation:isolate"/>
+  <path d="m165 12c72 0 85 15 85 87v56c0 70-13 85-85 85h-74c-72 0-85-15-85-85v-56c0-72 13-87 85-87z" fill="#5e8048" style="isolation:isolate"/>
   <path d="m91 12c-72 0-85 15-85 87v56c0 70 13 85 85 85h74c72 0 85-15 85-85v-56c0-72-13-87-85-87zm0 4h74c68 0 80 15 80 83v56c0 66-12 81-80 81h-74c-68 0-80-15-80-81v-56c0-68 12-83 80-83z" fill="url(#linearGradient31)" style="isolation:isolate"/>
-  <path d="m148.03 12-19.658 113.87 121.63 21v-47.865c0-72-13-87-85-87h-16.973zm-19.658 113.87-122.37-21.127v50.262c0 70 13 85 85 85h17.664l19.705-114.13z" fill="#3c512e" opacity=".49206" style="isolation:isolate"/>
+  <path d="m148.03 12-19.658 113.87 121.63 21v-47.865c0-72-13-87-85-87h-16.973zm-19.658 113.87-122.37-21.127v50.262c0 70 13 85 85 85h17.664l19.705-114.13z" fill="#334527" opacity=".49206" style="isolation:isolate"/>
   <path d="m183.65 53.327-5.5644 28.174-11.131 10.783h-44.521l-38.957-38.26-6.6094 38.607 10.783 37.914 40.695 41.738-0.34766 14.609-44.521 11.131 41.975 41.975h39.547c72 0 85-15 85-85v-35.324z" fill="#282828" opacity=".2" style="isolation:isolate"/>
   <rect x="72.348" y="53.329" width="110.12" height="39.48" rx="0" ry="0" color="#000000" color-rendering="auto" fill="#ebdbb2" image-rendering="auto" opacity=".5" shape-rendering="auto" solid-color="#000000" style="isolation:auto;mix-blend-mode:normal"/>
   <path d="m83.624 93.496c0.08737 24.883 20.282 45.01 45.165 45.013 24.883-4e-3 45.078-20.13 45.165-45.013l-1.4317-12.347-89.043 0.12299z" color="#000000" color-rendering="auto" fill="url(#radialGradient4309)" image-rendering="auto" shape-rendering="auto" solid-color="#000000" style="isolation:auto;mix-blend-mode:normal"/>

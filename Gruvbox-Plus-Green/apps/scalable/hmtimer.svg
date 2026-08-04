@@ -15,12 +15,12 @@
    <stop stop-color="#d5c4a1" offset="1"/>
   </linearGradient>
   <linearGradient id="paint1_linear" x1="128.425" x2="129.075" y1="55.9729" y2="127.117" gradientUnits="userSpaceOnUse">
-   <stop stop-color="#98b983" offset="0"/>
-   <stop stop-color="#8eb276" offset="1"/>
+   <stop stop-color="#a0be8c" offset="0"/>
+   <stop stop-color="#94b67d" offset="1"/>
   </linearGradient>
   <linearGradient id="paint2_linear" x1="127.465" x2="127.756" y1="78.4722" y2="198.172" gradientUnits="userSpaceOnUse">
-   <stop stop-color="#98b983" offset="0"/>
-   <stop stop-color="#8eb276" offset="1"/>
+   <stop stop-color="#a0be8c" offset="0"/>
+   <stop stop-color="#94b67d" offset="1"/>
   </linearGradient>
   <linearGradient id="paint3_linear" x1="132.082" x2="132.082" y1="11.95" y2="240.29" gradientUnits="userSpaceOnUse">
    <stop stop-color="#ebdbb2" offset="0"/>

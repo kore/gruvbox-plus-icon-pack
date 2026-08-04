@@ -32,13 +32,13 @@
       <path d="m126.82 116.92c2.814 7.7062 0.43996 15.675-5.3025 17.799-2.7576 1.02-5.9391 0.52825-8.8446-1.3672-2.9055-1.8955-5.2969-5.0393-6.6482-8.74-1.3513-3.7006-1.5518-7.655-0.55741-10.993 0.99442-3.338 3.1023-5.7864 5.8599-6.8064 5.7425-2.1242 12.679 2.401 15.493 10.107z"/>
     </g>
     <linearGradient id="_lgradient_135" x2="0" y2="1" gradientTransform="matrix(72.368 0 0 120.41 55.633 87.18)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#91b47b" offset="0"/>
-      <stop stop-color="#91b47b" offset=".5"/>
+      <stop stop-color="#98b982" offset="0"/>
+      <stop stop-color="#98b982" offset=".5"/>
       <stop stop-color="#6e9554" offset="1"/>
     </linearGradient>
     <path d="m57.486 87.18c-1.2176 2.5103-1.8513 5.2655-1.8532 8.0577v62.625c0.0019 6.5834 3.5009 12.666 9.1795 15.957l54.009 31.313c2.7916 1.6153 5.9575 2.4642 9.1795 2.4616v-80.902z" fill="url(#_lgradient_135)"/>
     <linearGradient id="_lgradient_136" x2="0" y2="1" gradientTransform="matrix(72.376 0 0 120.26 127.99 87.331)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#91b47b" offset="0"/>
+      <stop stop-color="#98b982" offset="0"/>
       <stop stop-color="#6e9554" offset="1"/>
     </linearGradient>
     <path d="m198.56 87.331-70.57 39.537 8e-3 80.727c3.2193 1e-3 6.3823-0.84772 9.1716-2.4616l54.017-31.313c5.6785-3.2911 9.1776-9.3737 9.1795-15.957v-62.625c-0.01-2.7377-0.62661-5.4389-1.806-7.9073z" fill="url(#_lgradient_136)"/>

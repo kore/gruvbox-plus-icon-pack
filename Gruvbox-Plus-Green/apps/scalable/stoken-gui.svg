@@ -8,8 +8,8 @@
   </g>
   <defs>id="defs22"&gt;
     <linearGradient id="f" x1="6.614" x2="6.614" y1="3.175" y2="13.76" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb276" offset="0"/>
-      <stop stop-color="#60834a" offset="1"/>
+      <stop stop-color="#94b67d" offset="0"/>
+      <stop stop-color="#5e8048" offset="1"/>
     </linearGradient>
   </defs>
   <path d="m87.22 11.83h81.55v228.3h-81.55v-228.3z" fill="#504945" opacity=".1"/>

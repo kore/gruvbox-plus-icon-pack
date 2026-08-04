@@ -33,16 +33,16 @@
       <stop stop-opacity=".498" offset="1"/>
     </linearGradient>
     <linearGradient id="_lgradient_138" x2="0" y2="1" gradientTransform="matrix(67.67 0 0 67.67 63.95 86.62)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#91b47b" offset="0"/>
+      <stop stop-color="#98b982" offset="0"/>
       <stop stop-color="#6e9554" offset="1"/>
     </linearGradient>
     <linearGradient id="_lgradient_139" x2="0" y2="1" gradientTransform="matrix(18.12 0 0 18.12 193.1 159.1)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb276" offset="0"/>
-      <stop stop-color="#60834a" offset="1"/>
+      <stop stop-color="#94b67d" offset="0"/>
+      <stop stop-color="#5e8048" offset="1"/>
     </linearGradient>
     <linearGradient id="_lgradient_140" x2="0" y2="1" gradientTransform="matrix(18.12 0 0 18.12 168.9 159.1)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb276" offset="0"/>
-      <stop stop-color="#60834a" offset="1"/>
+      <stop stop-color="#94b67d" offset="0"/>
+      <stop stop-color="#5e8048" offset="1"/>
     </linearGradient>
   </defs>
   <g transform="translate(.004996 -.116)" opacity=".4">

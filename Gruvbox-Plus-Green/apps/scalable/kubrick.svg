@@ -20,22 +20,22 @@
   </g>
   <defs>
     <linearGradient id="_lgradient_85" x2="0" y2="1">
-      <stop stop-color="#91b47b" offset="0"/>
+      <stop stop-color="#98b982" offset="0"/>
       <stop stop-color="#6e9554" offset="1"/>
     </linearGradient>
   </defs>
   <path d="m61.077 54.106h33.462c3.078 0 5.5769 2.4989 5.5769 5.5769v33.462c0 3.078-2.4989 5.5769-5.5769 5.5769h-33.462c-3.078 0-5.5769-2.4989-5.5769-5.5769v-33.462c0-3.078 2.4989-5.5769 5.5769-5.5769z" fill="url(#_lgradient_85)"/>
   <defs>
     <linearGradient id="_lgradient_86" x1=".059" x2=".06" y1="-.362" y2=".888">
-      <stop stop-color="#8eb277" offset="0"/>
-      <stop stop-color="#759f59" offset="1"/>
+      <stop stop-color="#94b67e" offset="0"/>
+      <stop stop-color="#76a05a" offset="1"/>
     </linearGradient>
   </defs>
   <path d="m111.27 54.106h33.462c3.078 0 5.5769 2.4989 5.5769 5.5769v33.462c0 3.078-2.4989 5.5769-5.5769 5.5769h-33.462c-3.078 0-5.5769-2.4989-5.5769-5.5769v-33.462c0-3.078 2.4989-5.5769 5.5769-5.5769z" fill="url(#_lgradient_86)"/>
   <defs>
     <linearGradient id="_lgradient_87" x2="0" y2="1">
-      <stop stop-color="#6a9051" offset="-99"/>
-      <stop stop-color="#547240" offset="1"/>
+      <stop stop-color="#698f50" offset="-99"/>
+      <stop stop-color="#4f6b3c" offset="1"/>
     </linearGradient>
   </defs>
   <path d="m161.46 54.106h33.462c3.078 0 5.5769 2.4989 5.5769 5.5769v33.462c0 3.078-2.4989 5.5769-5.5769 5.5769h-33.462c-3.078 0-5.5769-2.4989-5.5769-5.5769v-33.462c0-3.078 2.4989-5.5769 5.5769-5.5769z" fill="url(#_lgradient_87)"/>
@@ -43,8 +43,8 @@
   <path d="m61.077 104.3h33.462c3.078 0 5.5769 2.4989 5.5769 5.5769v33.462c0 3.078-2.4989 5.5769-5.5769 5.5769h-33.462c-3.078 0-5.5769-2.4989-5.5769-5.5769v-33.462c0-3.078 2.4989-5.5769 5.5769-5.5769z" fill="url(#_lgradient_87)"/>
   <defs>
     <linearGradient id="_lgradient_89" x2="0" y2="1">
-      <stop stop-color="#8eb276" offset="0"/>
-      <stop stop-color="#60834a" offset="100"/>
+      <stop stop-color="#94b67d" offset="0"/>
+      <stop stop-color="#5e8048" offset="100"/>
     </linearGradient>
   </defs>
   <path d="m111.27 104.3h33.462c3.078 0 5.5769 2.4989 5.5769 5.5769v33.462c0 3.078-2.4989 5.5769-5.5769 5.5769h-33.462c-3.078 0-5.5769-2.4989-5.5769-5.5769v-33.462c0-3.078 2.4989-5.5769 5.5769-5.5769z" fill="url(#_lgradient_89)"/>

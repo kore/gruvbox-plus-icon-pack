@@ -1,7 +1,7 @@
 <svg width="256" height="256" viewBox="0 0 67.73 67.73" xmlns="http://www.w3.org/2000/svg">
     <defs>
         <clipPath id="c">
-            <path d="M361.938-212C507.235-212 528-191.287 528-46.125v116.25C528 215.286 507.235 236 361.937 236H214.063C68.766 236 48 215.286 48 70.125v-116.25C48-191.287 68.765-212 214.063-212z" fill="#83aa69"/>
+            <path d="M361.938-212C507.235-212 528-191.287 528-46.125v116.25C528 215.286 507.235 236 361.937 236H214.063C68.766 236 48 215.286 48 70.125v-116.25C48-191.287 68.765-212 214.063-212z" fill="#86ad6d"/>
         </clipPath>
         <linearGradient id="d" x1="296" x2="296" y1="-212" y2="236" gradientUnits="userSpaceOnUse">
             <stop offset="0" stop-color="#ebdbb2"/>
@@ -10,10 +10,10 @@
             <stop offset="1" stop-opacity=".498"/>
         </linearGradient>
         <linearGradient id="e" x1="12.033" x2="55.709" y1="262.631" y2="262.631" gradientUnits="userSpaceOnUse">
-            <stop offset="0" stop-color="#85ac6b"/>
-            <stop offset=".5" stop-color="#8eb277" stop-opacity=".988"/>
-            <stop offset=".75" stop-color="#7ba560" stop-opacity=".98"/>
-            <stop offset="1" stop-color="#7ba560" stop-opacity=".976"/>
+            <stop offset="0" stop-color="#89af70"/>
+            <stop offset=".5" stop-color="#94b67e" stop-opacity=".988"/>
+            <stop offset=".75" stop-color="#7ea763" stop-opacity=".98"/>
+            <stop offset="1" stop-color="#7ea763" stop-opacity=".976"/>
         </linearGradient>
     </defs>
     <path transform="matrix(.2697 0 0 .2697 -7.129 -8.706)" d="M188.969 46C261.617 46 272 56.357 272 128.938v58.125c0 72.58-10.383 82.937-83.031 82.937H115.03C42.383 270 32 259.643 32 187.062v-58.125C32 56.358 42.383 46 115.031 46z" filter="url(#a)" opacity=".2"/>

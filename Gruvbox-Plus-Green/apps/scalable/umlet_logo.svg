@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" style="isolation:isolate" width="256" height="256" viewBox="0 0 256 256">
  <g filter="url(#rAG92KDh09msqKAGRvI2Pr1QdeWwc9BB)">
   <linearGradient id="_lgradient_530" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(244.648,0,0,228.338,5.68,11.95)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%" style="stop-color:#83aa69"/>
-   <stop offset="100%" style="stop-color:#61844a"/>
+   <stop offset="0%" style="stop-color:#86ad6d"/>
+   <stop offset="100%" style="stop-color:#5f8148"/>
   </linearGradient>
   <path fill="url(#_lgradient_530)" d="M 165.689 11.95 C 239.745 11.95 250.328 22.507 250.328 96.494 L 250.328 155.745 C 250.328 229.731 239.745 240.288 165.689 240.288 L 90.319 240.288 C 16.264 240.288 5.68 229.731 5.68 155.745 L 5.68 96.494 C 5.68 22.507 16.264 11.95 90.319 11.95 L 165.689 11.95 Z"/>
  </g>
@@ -18,7 +18,7 @@
  <g>
   <defs>
    <linearGradient id="_lgradient_532" x1="0" x2="0" y1="0" y2="1">
-    <stop offset="0%" style="stop-color:#91b47b"/>
+    <stop offset="0%" style="stop-color:#98b982"/>
     <stop offset="100%" style="stop-color:#6e9554"/>
    </linearGradient>
   </defs>
@@ -29,8 +29,8 @@
   </linearGradient>
   <circle fill="url(#_lgradient_533)" cx="128" cy="128" r="38.667" vector-effect="non-scaling-stroke"/>
   <linearGradient id="_lgradient_534" x1=".187" x2=".19" y1=".005" y2=".999" gradientTransform="matrix(145,0,0,29,55.5,113.5)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%" style="stop-color:#8eb276"/>
-   <stop offset="100%" style="stop-color:#60834a"/>
+   <stop offset="0%" style="stop-color:#94b67d"/>
+   <stop offset="100%" style="stop-color:#5e8048"/>
   </linearGradient>
   <rect fill="url(#_lgradient_534)" width="145" height="29" x="55.5" y="113.5" transform="matrix(1,0,0,1,0,0)"/>
  </g>

@@ -1,8 +1,8 @@
 <svg width="256" height="256" style="isolation:isolate" version="1.1" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
   <g filter="url(#OMPyEpW7OJAIEd0oZtxT7won8jhEDLjf)">
     <linearGradient id="_lgradient_118" x2="0" y2="1" gradientTransform="matrix(244.65 0 0 228.34 5.68 11.952)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb277" offset="0"/>
-      <stop stop-color="#759f59" offset="1"/>
+      <stop stop-color="#94b67e" offset="0"/>
+      <stop stop-color="#76a05a" offset="1"/>
     </linearGradient>
     <path d="m165.69 11.952c74.056 0 84.639 10.557 84.639 84.544v59.251c0 73.986-10.584 84.544-84.639 84.544h-75.37c-74.056 0-84.639-10.557-84.639-84.544v-59.251c0-73.987 10.584-84.544 84.639-84.544h75.37z" fill="url(#_lgradient_118)"/>
   </g>

@@ -81,6 +81,6 @@
   <path d="m182.66 140.52c-1.5398 0-2.7794 1.2396-2.7794 2.7794s1.2396 2.7794 2.7794 2.7794h8.3382v-5.5588z" fill="#3c3836" stroke-linejoin="round" stroke-miterlimit="0" stroke-width="8.7255" style="paint-order:markers fill stroke"/>
   <path d="m182.66 140.52c-1.5398 0-2.7794 1.2396-2.7794 2.7794 0 0.15974 0.0141 0.31644 0.0398 0.46866 0.22194-1.3146 1.36-2.3089 2.7396-2.3089h8.3382v-0.93913z" fill="#282828" stroke-linejoin="round" stroke-miterlimit="0" stroke-width="8.7255" style="paint-order:markers fill stroke"/>
   <rect x="182.2" y="142.37" width="6.9485" height="3.7059" ry="1.8408" fill="#282828" stroke-linejoin="round" stroke-miterlimit="0" stroke-width="5.817" style="paint-order:markers fill stroke"/>
-  <rect x="182.2" y="141.45" width="6.9485" height="3.7059" ry="1.8408" fill="#98b983" stroke-linejoin="round" stroke-miterlimit="0" stroke-width="5.817" style="paint-order:markers fill stroke"/>
+  <rect x="182.2" y="141.45" width="6.9485" height="3.7059" ry="1.8408" fill="#a0be8c" stroke-linejoin="round" stroke-miterlimit="0" stroke-width="5.817" style="paint-order:markers fill stroke"/>
   <path d="m184.04 141.45c-1.0198 0-1.8403 0.82051-1.8403 1.8403v0.0253c0 0.15556 0.0201 0.30647 0.0562 0.45057 0.19998-0.80055 0.91995-1.3897 1.7842-1.3897h3.268c0.86422 0 1.5842 0.58916 1.7842 1.3897 0.0361-0.1441 0.0562-0.29501 0.0562-0.45057v-0.0253c-9e-5 -1.0198-0.8206-1.8403-1.8404-1.8403z" fill="#ebdbb2" opacity=".3" stroke-linejoin="round" stroke-miterlimit="0" stroke-width="5.817" style="paint-order:markers fill stroke"/>
 </svg>

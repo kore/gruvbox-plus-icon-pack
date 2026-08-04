@@ -18,33 +18,33 @@
     </linearGradient>
     <linearGradient id="g" x1="400.24" x2="400.24" y1="517.8" y2="514.8" gradientTransform="matrix(4.3373,0,0,4.3373,-1644.1,-2153.6)" gradientUnits="userSpaceOnUse" xlink:href="#linearGradient28"/>
     <linearGradient id="e" x1="409.8" x2="409.8" y1="516.8" y2="503.8" gradientTransform="matrix(4.3373,0,0,4.3373,-1644.1,-2153.6)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#3c512e" offset="0"/>
-      <stop stop-color="#8eb276" offset="1"/>
+      <stop stop-color="#334527" offset="0"/>
+      <stop stop-color="#94b67d" offset="1"/>
     </linearGradient>
     <linearGradient id="c" x1="13.664" x2="13.664" y1="10" y2="14" gradientTransform="matrix(4.3373,0,0,4.3373,23.904,14.157)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#1d2021" offset="0"/>
       <stop stop-color="#3c3836" offset="1"/>
     </linearGradient>
     <linearGradient id="d" x1="14.252" x2="14.252" y1="14" y2="10" gradientTransform="matrix(4.3373,0,0,4.3373,23.904,14.158)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#3c512e" offset="0"/>
-      <stop stop-color="#8eb276" offset="1"/>
+      <stop stop-color="#334527" offset="0"/>
+      <stop stop-color="#94b67d" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient47" x1="128.81" x2="128.81" y1="101.94" y2="185.17" gradientTransform="translate(0 -.31064)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#ebdbb2" offset="0"/>
-      <stop stop-color="#8eb276" offset="1"/>
+      <stop stop-color="#94b67d" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient45" x1="89.246" x2="171.22" y1="103.73" y2="185.71" gradientTransform="translate(0 -.31064)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#282828" offset="0"/>
       <stop stop-color="#282828" stop-opacity="0" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient18" x1="398.83" x2="398.83" y1="543.8" y2="513.8" gradientTransform="matrix(4.8795,0,0,4.3373,-1865.6,-2153.6)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#60834a" offset="0"/>
-      <stop stop-color="#8eb276" offset="1"/>
+      <stop stop-color="#5e8048" offset="0"/>
+      <stop stop-color="#94b67d" offset="1"/>
     </linearGradient>
   </defs>
   <path d="m165 12c72 0 85 15 85 87v56c0 70-13 85-85 85h-74c-72 0-85-15-85-85v-56c0-72 13-87 85-87z" fill="url(#b)" style="isolation:isolate"/>
   <rect x="49.928" y="79.88" width="156.14" height="130.12" rx="0" fill="#282828" opacity=".15" stroke-width="4.3373"/>
-  <path d="m62.94 61.868v8.6747l4.3373-4.3373zm130.12 0-4.3373 4.3373 4.3373 4.3373z" fill="#8eb276" fill-rule="evenodd" stroke-width="4.3373"/>
+  <path d="m62.94 61.868v8.6747l4.3373-4.3373zm130.12 0-4.3373 4.3373 4.3373 4.3373z" fill="#94b67d" fill-rule="evenodd" stroke-width="4.3373"/>
   <rect x="49.928" y="74.88" width="156.14" height="130.12" rx="0" fill="url(#linearGradient18)" stroke-width="4.3373"/>
   <path d="m49.928 74.88v5h156.14v-5z" fill="#ebdbb2" opacity=".2" stroke-width="4.3373"/>
   <path d="m109.37 103.42-8.8262 8.8262 43.852 43.846-6.7266 6.7266 42.182 42.18h26.219v-37.818l-36.361-36.389-16.547 16.539zm-5.1445 30.547-14.982 14.465 25.434 25.434-7.6836 7.6816 23.451 23.451h44.812z" fill="url(#linearGradient45)" opacity=".24804"/>

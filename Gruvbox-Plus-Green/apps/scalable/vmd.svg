@@ -23,19 +23,19 @@
   </g>
   <g>
    <linearGradient id="_lgradient_442" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(43.689,0,0,65,55.5,95.5)" gradientUnits="userSpaceOnUse">
-    <stop offset="0%" style="stop-color:#91b47b"/>
-    <stop offset="50%" style="stop-color:#91b47b"/>
-    <stop offset="100%" style="stop-color:#91b47b"/>
+    <stop offset="0%" style="stop-color:#98b982"/>
+    <stop offset="50%" style="stop-color:#98b982"/>
+    <stop offset="100%" style="stop-color:#98b982"/>
    </linearGradient>
    <path fill="url(#_lgradient_442)" d="M 55.5 95.5 L 64.698 134.847 L 70.675 160.5 L 84.015 160.5 L 89.992 134.847 L 90.533 132.545 L 99.189 95.5 L 85.849 95.5 L 85.824 95.5 L 77.345 131.885 L 68.865 95.5 L 68.84 95.5 L 55.5 95.5 Z"/>
    <linearGradient id="_lgradient_443" x1=".5" x2=".5" y1="0" y2="1" gradientTransform="matrix(69.507,0,0,65,90.127,95.5)" gradientUnits="userSpaceOnUse">
-    <stop offset="0%" style="stop-color:#6a9051"/>
-    <stop offset="100%" style="stop-color:#6a9051"/>
+    <stop offset="0%" style="stop-color:#698f50"/>
+    <stop offset="100%" style="stop-color:#698f50"/>
    </linearGradient>
    <path fill="url(#_lgradient_443)" d="M 103.112 95.5 L 90.38 159.222 L 90.127 160.5 L 103.366 160.5 L 110.222 126.206 L 118.21 160.5 L 131.551 160.5 L 139.539 126.206 L 146.395 160.5 L 159.634 160.5 L 159.381 159.222 L 146.649 95.5 L 133.36 95.5 L 124.881 131.885 L 116.401 95.5 L 103.112 95.5 Z"/>
    <linearGradient id="_lgradient_444" x1=".5" x2=".5" y1="0" y2="1" gradientTransform="matrix(38.955,0,0,65,161.545,95.5)" gradientUnits="userSpaceOnUse">
-    <stop offset="0%" style="stop-color:#98b983"/>
-    <stop offset="100%" style="stop-color:#8eb276"/>
+    <stop offset="0%" style="stop-color:#a0be8c"/>
+    <stop offset="100%" style="stop-color:#94b67d"/>
    </linearGradient>
    <path fill="url(#_lgradient_444)" d="M 161.545 95.5 L 161.545 102 L 161.545 160.5 L 168.037 160.5 C 168.037 160.5 175.881 160.589 183.922 156.564 C 191.963 152.539 200.5 143.167 200.5 128 C 200.5 112.833 191.963 103.461 183.922 99.436 C 175.881 95.411 168.037 95.5 168.037 95.5 L 161.545 95.5 Z M 174.53 110.15 C 176.099 110.53 176.361 110.183 178.123 111.065 C 183.067 113.539 187.515 117.167 187.515 128 C 187.515 138.833 183.067 142.461 178.123 144.935 C 176.361 145.817 176.099 145.47 174.53 145.85 L 174.53 110.15 Z"/>
   </g>

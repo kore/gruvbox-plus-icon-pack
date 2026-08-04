@@ -2,16 +2,16 @@
   <defs>
     <linearGradient id="b-9" x1="16" x2="112" y1="72" y2="72" gradientTransform="matrix(1.4256 0 0 1.4256 47.191 39.91)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#6e9554" offset="0"/>
-      <stop stop-color="#91b47b" offset=".11813"/>
+      <stop stop-color="#98b982" offset=".11813"/>
       <stop stop-color="#6e9554" offset=".26956"/>
-      <stop stop-color="#60834a" offset=".78271"/>
-      <stop stop-color="#8eb276" offset=".9372"/>
-      <stop stop-color="#3c512e" offset="1"/>
+      <stop stop-color="#5e8048" offset=".78271"/>
+      <stop stop-color="#94b67d" offset=".9372"/>
+      <stop stop-color="#334527" offset="1"/>
     </linearGradient>
     <linearGradient id="d" x1="32" x2="96" y1="77" y2="77" gradientTransform="matrix(1.4256 0 0 1.4256 35.786 17.101)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#91b47b" offset="0"/>
-      <stop stop-color="#83aa69" offset=".5"/>
-      <stop stop-color="#60834a" offset="1"/>
+      <stop stop-color="#98b982" offset="0"/>
+      <stop stop-color="#86ad6d" offset=".5"/>
+      <stop stop-color="#5e8048" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient31-3" x1=".5002" x2=".5002" y2="1" gradientTransform="matrix(244,0,0,228,5.986,12)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#ebdbb2" stop-opacity=".2" offset="0"/>

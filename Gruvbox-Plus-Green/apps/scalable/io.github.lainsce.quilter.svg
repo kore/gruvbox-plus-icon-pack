@@ -7,8 +7,8 @@
       <stop stop-color="#282828" stop-opacity=".498" offset="1"/>
     </linearGradient>
     <linearGradient id="b" x1=".5" x2=".5" y1="-.0005124" y2="1" gradientTransform="matrix(244.6 0 0 228.3 5.676 11.95)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#83aa69" offset="0"/>
-      <stop stop-color="#61844a" offset="1"/>
+      <stop stop-color="#86ad6d" offset="0"/>
+      <stop stop-color="#5f8148" offset="1"/>
     </linearGradient>
   </defs>
   <g transform="translate(.004996 -.116)" filter="url(#a)" style="isolation:isolate">
@@ -24,6 +24,6 @@
   <g opacity=".1">
     <path d="m79.67 54.5c-4.228 0-7.632 3.404-7.632 7.632v2.544c0-4.228 3.404-7.632 7.632-7.632h96.67c4.228 0 7.632 3.404 7.632 7.632v-2.544c0-4.228-3.404-7.632-7.632-7.632h-96.67z" fill="#ebdbb2"/>
   </g>
-  <rect x="167.5" y="100" width="5.088" height="31.08" fill="#60834a"/>
+  <rect x="167.5" y="100" width="5.088" height="31.08" fill="#5e8048"/>
   <path d="m85 70v5h10v-5h-10zm15 0v5h15v-5h-15zm20 0v5h5v-5h-5zm10 0v5h10v-5h-10zm15 0v5h15v-5h-15zm-60 10v5h10v-5h-10zm15 0v5h25v-5h-25zm30 0v5h10v-5h-10zm15 0v5h15v-5h-15zm-60 10v5h30v-5h-30zm35 0v5h25v-5h-25zm30 0v5h10v-5h-10zm-65 10v5h20v-5h-20zm25 0v5h15v-5h-15zm20 0v5h10v-5h-10zm15 0v5h5v-5h-5zm10 0v5h5v-5h-5zm-70 10v5h15v-5h-15zm20 0v5h30v-5h-30zm35 0v5h5v-5h-5zm10 0v5h10v-5h-10zm-65 10v5h5v-5h-5zm10 0v5h10v-5h-10zm15 0v5h5v-5h-5zm10 0v5h15v-5h-15zm20 0v5h20v-5h-20zm-55 10v5h10v-5h-10zm15 0v5h10v-5h-10zm15 0v5h15v-5h-15zm20 0v5h20v-5h-20zm-25 10v10h20v-10h-20zm25 0v10h25v-10h-25z" fill="#bdae93" style="isolation:isolate;paint-order:stroke fill markers"/>
 </svg>

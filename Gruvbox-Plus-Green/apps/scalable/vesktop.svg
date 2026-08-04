@@ -12,16 +12,16 @@
       <stop stop-color="#282828" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient9" x1="64.027" x2="200" y1="204.14" y2="119" gradientTransform="matrix(1.0524 0 0 1.0524 -11.971 1.7348)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#a8c495" offset="0"/>
+      <stop stop-color="#b2cba2" offset="0"/>
       <stop stop-color="#ebdbb2" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient21" x1="178.67" x2="117.31" y1="12" y2="225.51" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#91b47b" offset="0"/>
-      <stop stop-color="#85ac6b" offset=".2047"/>
-      <stop stop-color="#8eb277" offset=".40338"/>
-      <stop stop-color="#98b983" offset=".59803"/>
-      <stop stop-color="#60834a" offset=".80451"/>
-      <stop stop-color="#83aa69" offset="1"/>
+      <stop stop-color="#98b982" offset="0"/>
+      <stop stop-color="#89af70" offset=".2047"/>
+      <stop stop-color="#94b67e" offset=".40338"/>
+      <stop stop-color="#a0be8c" offset=".59803"/>
+      <stop stop-color="#5e8048" offset=".80451"/>
+      <stop stop-color="#86ad6d" offset="1"/>
     </linearGradient>
   </defs>
   <path d="m165 12c72 0 85 15 85 87v56c0 70-13 85-85 85h-74c-72 0-85-15-85-85v-56c0-72 13-87 85-87z" fill="url(#linearGradient6)" style="isolation:isolate"/>

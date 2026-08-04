@@ -8,7 +8,7 @@
       <stop stop-opacity=".2" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient6" x1="140" x2="140" y1="12" y2="240" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#91b47b" offset="0"/>
+      <stop stop-color="#98b982" offset="0"/>
       <stop stop-color="#6e9554" offset="1"/>
     </linearGradient>
   </defs>
@@ -19,7 +19,7 @@
     <circle cx="12" cy="12" r="5"/>
     <circle cx="36" cy="36" r="5"/>
   </g>
-  <circle cx="128" cy="125.4" r="25.52" fill="#a8c495" stroke-width="5.104"/>
+  <circle cx="128" cy="125.4" r="25.52" fill="#b2cba2" stroke-width="5.104"/>
   <circle cx="66.75" cy="64.2" r="25.52" fill="#ebdbb2" stroke-width="5.104"/>
   <circle cx="189.3" cy="186.7" r="25.52" fill="#ebdbb2" stroke-width="5.104"/>
 </svg>

@@ -8,8 +8,8 @@
       <stop stop-color="#1d2021" stop-opacity=".25" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient15" x1="128" x2="128" y1="12" y2="240" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb276" offset="0"/>
-      <stop stop-color="#60834a" offset="1"/>
+      <stop stop-color="#94b67d" offset="0"/>
+      <stop stop-color="#5e8048" offset="1"/>
     </linearGradient>
     <linearGradient id="_lgradient_83-3-2" x1=".515" x2=".515" y1=".99998" y2="-.08" gradientTransform="matrix(146.77 0 0 56.337 54.595 91.684)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#bdae93" offset="0"/>
@@ -37,18 +37,18 @@
       <stop stop-color="#bdae93" offset="1"/>
     </linearGradient>
     <linearGradient id="_lgradient_43" x2="0" y2="1" gradientTransform="matrix(-12.941 0 0 12.941 192.65 161.22)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb277" offset="0"/>
-      <stop stop-color="#8eb277" offset=".5"/>
-      <stop stop-color="#759f59" offset="1"/>
+      <stop stop-color="#94b67e" offset="0"/>
+      <stop stop-color="#94b67e" offset=".5"/>
+      <stop stop-color="#76a05a" offset="1"/>
     </linearGradient>
     <linearGradient id="_lgradient_44" x2="0" y2="1" gradientTransform="matrix(-12.941 0 0 12.941 172.66 161.22)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb277" offset="0"/>
-      <stop stop-color="#8eb277" offset=".5"/>
-      <stop stop-color="#759f59" offset="1"/>
+      <stop stop-color="#94b67e" offset="0"/>
+      <stop stop-color="#94b67e" offset=".5"/>
+      <stop stop-color="#76a05a" offset="1"/>
     </linearGradient>
     <linearGradient id="_lgradient_45" x1=".5" x2=".5" y2="1" gradientTransform="matrix(-12.941 0 0 12.941 152.68 161.22)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb276" offset="0"/>
-      <stop stop-color="#60834a" offset="1"/>
+      <stop stop-color="#94b67d" offset="0"/>
+      <stop stop-color="#5e8048" offset="1"/>
     </linearGradient>
     <linearGradient id="_lgradient_46" x2="0" y2="1" gradientTransform="matrix(59.929 0 0 18.527 64.39 161.21)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#665c54" offset="0"/>
@@ -76,7 +76,7 @@
   <path d="m191.67 115.17c-1.7942 0-3.2387 1.4444-3.2387 3.2387s1.4445 3.2387 3.2387 3.2387h9.716v-6.4774z" fill="#3c3836" stroke-linejoin="round" stroke-miterlimit="0" stroke-width="10.167" style="paint-order:markers fill stroke"/>
   <path d="m191.67 115.17c-1.7942 0-3.2387 1.4444-3.2387 3.2387 0 0.18614 0.0164 0.36873 0.0463 0.5461 0.25861-1.5318 1.5847-2.6905 3.1923-2.6905h9.7161v-1.0943z" fill="#282828" stroke-linejoin="round" stroke-miterlimit="0" stroke-width="10.167" style="paint-order:markers fill stroke"/>
   <rect x="191.13" y="117.33" width="8.0967" height="4.3183" ry="2.1449" fill="#282828" stroke-linejoin="round" stroke-miterlimit="0" stroke-width="6.7782" style="paint-order:markers fill stroke"/>
-  <rect x="191.13" y="116.25" width="8.0967" height="4.3183" ry="2.1449" fill="#98b983" stroke-linejoin="round" stroke-miterlimit="0" stroke-width="6.7782" style="paint-order:markers fill stroke"/>
+  <rect x="191.13" y="116.25" width="8.0967" height="4.3183" ry="2.1449" fill="#a0be8c" stroke-linejoin="round" stroke-miterlimit="0" stroke-width="6.7782" style="paint-order:markers fill stroke"/>
   <path d="m193.28 116.25c-1.1883 0-2.1444 0.95608-2.1444 2.1444v0.0295c0 0.18128 0.0234 0.35712 0.0654 0.52503 0.23303-0.93283 1.072-1.6193 2.079-1.6193h3.808c1.007 0 1.846 0.68651 2.079 1.6193 0.042-0.16791 0.0654-0.34375 0.0654-0.52503v-0.0295c-1.1e-4 -1.1883-0.9562-2.1444-2.1445-2.1444z" fill="#ebdbb2" opacity=".3" stroke-linejoin="round" stroke-miterlimit="0" stroke-width="6.7782" style="paint-order:markers fill stroke"/>
   <path d="m91 12c-72 0-85 15-85 87v56c0 70 13 85 85 85h74c72 0 85-15 85-85v-56c0-72-13-87-85-87zm0 5h74c35.653 0 55.307 3.9448 65.895 14.965 10.588 11.02 14.105 31.336 14.105 67.035v56c0 34.69-3.4936 54.457-14.07 65.25-10.577 10.793-30.277 14.75-65.93 14.75h-74c-35.653 0-55.353-3.9574-65.93-14.75-10.577-10.793-14.07-30.56-14.07-65.25v-56c0-35.699 3.5176-56.015 14.105-67.035 10.588-11.02 30.242-14.965 65.895-14.965z" fill="url(#linearGradient10)" style="isolation:isolate"/>
 </svg>

@@ -12,8 +12,8 @@
  </linearGradient>
  <path fill="url(#b)" d="M165.007 60.395c-5.523 0-10 4.477-10 10a10 10 0 0 0 4.277 8.183c-7.332 22.117-20.727 58.267-34.277 71.817 0 0 20 30 20 50h50c0-20 20-50 20-50-13.55-13.55-26.935-49.65-34.25-71.805a9.999 9.999 0 0 0 4.25-8.195c0-5.523-4.477-10-10-10v91.35a10.01 10.01 0 0 1 5 8.65c0 5.525-4.475 10-10 10s-10-4.475-10-10a10.002 10.002 0 0 1 5-8.645V60.395z"/>
  <linearGradient id="c" x1="-1.308" x2="-1.308" y1="1.333" gradientTransform="matrix(65.00002 0 0 15.00002 137.507 200.395)" gradientUnits="userSpaceOnUse">
-  <stop offset="0%" stop-color="#8eb277"/>
-  <stop offset="100%" stop-color="#8eb277"/>
+  <stop offset="0%" stop-color="#94b67e"/>
+  <stop offset="100%" stop-color="#94b67e"/>
  </linearGradient>
  <path fill="url(#c)" d="M145.007 200.395h50c4.155 0 7.5 3.345 7.5 7.5 0 4.155-3.345 7.5-7.5 7.5h-50a7.484 7.484 0 0 1-7.5-7.5c0-4.155 3.345-7.5 7.5-7.5z"/>
  <linearGradient id="d" x1=".8" x2="0" y1="2" y2="1.312" gradientTransform="matrix(50 0 0 25 145.007 215.394)" gradientUnits="userSpaceOnUse">

@@ -8,8 +8,8 @@
       <stop stop-opacity=".2" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient6" x1="140" x2="140" y1="12" y2="240" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#60834a" offset="0"/>
-      <stop stop-color="#3c512e" offset="1"/>
+      <stop stop-color="#5e8048" offset="0"/>
+      <stop stop-color="#334527" offset="1"/>
     </linearGradient>
     <linearGradient id="o" x1="220.37" x2="185.21" y1="756.76" y2="491.07" gradientTransform="matrix(.2708 0 0 .2708 14.354 3.8195)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#eeeeee" offset="0"/>
@@ -41,7 +41,7 @@
     </linearGradient>
     <linearGradient id="g" x1="225.14" x2="327.55" y1="730.4" y2="597.41" gradientTransform="matrix(.2708 0 0 .2708 14.354 3.8195)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#ebdbb2" offset="0"/>
-      <stop stop-color="#3e5430" offset="1"/>
+      <stop stop-color="#354929" offset="1"/>
     </linearGradient>
     <linearGradient id="h" x1="206.84" x2="271.22" y1="674.81" y2="591.21" gradientTransform="matrix(.2708 0 0 .2708 14.354 3.8195)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#ebdbb2" offset="0"/>

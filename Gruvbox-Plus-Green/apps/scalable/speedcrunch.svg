@@ -8,19 +8,19 @@
       <stop stop-opacity=".2" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient6" x1="140" x2="140" y1="12" y2="240" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#61844a" offset="0"/>
-      <stop stop-color="#61844a" offset="1"/>
+      <stop stop-color="#5f8148" offset="0"/>
+      <stop stop-color="#5f8148" offset="1"/>
     </linearGradient>
     <linearGradient id="b-9-6" x1=".6312" x2=".6312" y1=".4998" y2=".9998" gradientTransform="matrix(244,0,0,228,5.995,12)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#759f59" offset="0"/>
-      <stop stop-color="#5f8148" offset="1"/>
+      <stop stop-color="#76a05a" offset="0"/>
+      <stop stop-color="#5c7d46" offset="1"/>
     </linearGradient>
   </defs>
   <path d="m165 12c72 0 85 15 85 87v56c0 70-13 85-85 85h-74c-72 0-85-15-85-85v-56c0-72 13-87 85-87z" fill="url(#linearGradient6)" style="isolation:isolate"/>
   <path d="m64.04 48.711v8.6191h127.92v-8.6191zm18.27 17.24v8.6191h109.64v-8.6191zm-18.27 34.471v8.6172h127.92v-8.6172zm18.27 17.238v8.6191h109.64v-8.6191zm-18.27 34.48v8.6191h127.92v-8.6191zm18.27 17.24v8.6191h109.64v-8.6191z" fill="#282828" opacity=".2" style="isolation:isolate"/>
   <path d="m64.04 45.694v8.6191h127.92v-8.6191zm0 51.711v8.6172h127.92v-8.6172zm0 51.719v8.6192h127.92v-8.6192z" fill="#ebdbb2" style="isolation:isolate"/>
   <path d="m64.039 45.693v3.0176h127.92v-3.0176h-127.92zm0 51.711v3.0176h127.92v-3.0176h-127.92zm0 51.719v3.0176h127.92v-3.0176h-127.92z" fill="#fbf1c7" opacity=".6" style="isolation:isolate"/>
-  <path d="m82.31 62.934v8.6191h109.64v-8.6191zm0 51.709v8.6191h109.64v-8.6191zm0 51.721v8.6191h109.64v-8.6191z" fill="#60834a" style="isolation:isolate"/>
+  <path d="m82.31 62.934v8.6191h109.64v-8.6191zm0 51.709v8.6191h109.64v-8.6191zm0 51.721v8.6191h109.64v-8.6191z" fill="#5e8048" style="isolation:isolate"/>
   <path d="m82.309 62.934v3.0176h109.64v-3.0176h-109.64zm0 51.709v3.0176h109.64v-3.0176h-109.64zm0 51.721v3.0176h109.64v-3.0176h-109.64z" fill="#ebdbb2" opacity=".15" style="isolation:isolate"/>
   <path d="m9.3373 198.66c7.2084 33.024 28.13 41.338 81.663 41.338h74c53.532 0 74.454-8.3135 81.663-41.338z" fill="#282828" opacity=".3" style="isolation:isolate"/>
   <g transform="translate(0 .0497)" style="isolation:isolate">

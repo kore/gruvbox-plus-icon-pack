@@ -13,8 +13,8 @@
    <path fill="url(#_lgradient_376)" d="M 165.689 11.95 C 239.745 11.95 250.328 22.507 250.328 96.494 L 250.328 155.745 C 250.328 229.731 239.745 240.288 165.689 240.288 L 90.319 240.288 C 16.264 240.288 5.68 229.731 5.68 155.745 L 5.68 96.494 C 5.68 22.507 16.264 11.95 90.319 11.95 L 165.689 11.95 Z"/>
   </g>
   <linearGradient id="_lgradient_377" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(55.411,0,0,55.411,27.747,171.111)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%" style="stop-color:#78a35c"/>
-   <stop offset="100%" style="stop-color:#719a56"/>
+   <stop offset="0%" style="stop-color:#7aa55e"/>
+   <stop offset="100%" style="stop-color:#719a57"/>
   </linearGradient>
   <circle fill="url(#_lgradient_377)" cx="55.453" cy="198.816" r="27.705" vector-effect="non-scaling-stroke"/>
   <linearGradient id="_lgradient_378" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(244.648,0,0,228.338,5.68,11.952)" gradientUnits="userSpaceOnUse">
@@ -36,8 +36,8 @@
     <circle cx="179.906" cy="113.942" r="26.386" vector-effect="non-scaling-stroke"/>
    </g>
    <linearGradient id="_lgradient_380" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(52.772,0,0,52.772,153.52,83.158)" gradientUnits="userSpaceOnUse">
-    <stop offset="0%" style="stop-color:#78a35c"/>
-    <stop offset="100%" style="stop-color:#719a56"/>
+    <stop offset="0%" style="stop-color:#7aa55e"/>
+    <stop offset="100%" style="stop-color:#719a57"/>
    </linearGradient>
    <circle fill="url(#_lgradient_380)" cx="179.906" cy="109.544" r="26.386" vector-effect="non-scaling-stroke"/>
    <path fill="#7c7c7c" d="M 102.98 153.51 C 104.69 152.25 106.83 151.72 108.92 152.03 C 111.02 152.35 112.91 153.48 114.17 155.19 C 115.43 156.89 115.96 159.03 115.65 161.13 C 115.33 163.23 114.2 165.11 112.49 166.38 L 80.29 190.17 C 78.59 191.43 76.45 191.97 74.35 191.65 C 72.25 191.34 70.37 190.2 69.11 188.5 C 67.84 186.79 67.31 184.65 67.63 182.55 C 67.94 180.46 69.08 178.57 70.78 177.31 L 102.98 153.51 Z"/>
@@ -46,8 +46,8 @@
     <circle cx="127.135" cy="149.123" r="35.181" vector-effect="non-scaling-stroke"/>
    </g>
    <linearGradient id="_lgradient_381" x1=".5" x2=".5" y1="0" y2="1" gradientTransform="matrix(70.363,0,0,70.363,91.953,109.544)" gradientUnits="userSpaceOnUse">
-    <stop offset="0%" style="stop-color:#98b983"/>
-    <stop offset="100%" style="stop-color:#8eb276"/>
+    <stop offset="0%" style="stop-color:#a0be8c"/>
+    <stop offset="100%" style="stop-color:#94b67d"/>
    </linearGradient>
    <circle fill="url(#_lgradient_381)" cx="127.135" cy="144.725" r="35.181" vector-effect="non-scaling-stroke"/>
    <path fill="#7c7c7c" d="M 118.79 108.93 C 119.58 110.9 119.55 113.1 118.72 115.05 C 117.88 117 116.31 118.54 114.34 119.33 C 112.37 120.12 110.16 120.09 108.21 119.26 C 106.27 118.42 104.73 116.84 103.94 114.87 L 80.13 55.35 C 79.34 53.38 79.37 51.17 80.2 49.22 C 81.04 47.28 82.62 45.74 84.58 44.95 C 86.55 44.16 88.76 44.19 90.71 45.02 C 92.66 45.86 94.2 47.44 94.98 49.4 L 118.79 108.93 Z"/>
@@ -55,16 +55,16 @@
     <circle cx="87.556" cy="56.772" r="30.784" vector-effect="non-scaling-stroke"/>
    </g>
    <linearGradient id="_lgradient_382" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(61.567,0,0,61.567,56.772,21.591)" gradientUnits="userSpaceOnUse">
-    <stop offset="0%" style="stop-color:#78a35c"/>
-    <stop offset="100%" style="stop-color:#719a56"/>
+    <stop offset="0%" style="stop-color:#7aa55e"/>
+    <stop offset="100%" style="stop-color:#719a57"/>
    </linearGradient>
    <circle fill="url(#_lgradient_382)" cx="87.556" cy="52.374" r="30.784" vector-effect="non-scaling-stroke"/>
    <g opacity=".4" filter="url(#gq5RuhPpKLFop06t362I3x8R6sIEpB4F)">
     <circle cx="193.104" cy="206.292" r="30.784" vector-effect="non-scaling-stroke"/>
    </g>
    <linearGradient id="_lgradient_383" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(61.567,0,0,61.567,162.32,171.111)" gradientUnits="userSpaceOnUse">
-    <stop offset="0%" style="stop-color:#78a35c"/>
-    <stop offset="100%" style="stop-color:#719a56"/>
+    <stop offset="0%" style="stop-color:#7aa55e"/>
+    <stop offset="100%" style="stop-color:#719a57"/>
    </linearGradient>
    <circle fill="url(#_lgradient_383)" cx="193.104" cy="201.895" r="30.784" vector-effect="non-scaling-stroke"/>
    <g opacity=".2">

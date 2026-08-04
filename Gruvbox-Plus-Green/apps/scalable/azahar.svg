@@ -12,12 +12,12 @@
       <stop stop-color="#282828" stop-opacity=".2" offset="1"/>
     </linearGradient>
     <radialGradient id="radialGradient76" cx="347.49" cy="79.459" r="36.481" gradientTransform="matrix(.49166 0 0 .39272 13.351 -27.104)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb277" offset="0"/>
-      <stop stop-color="#8eb277" stop-opacity="0" offset=".77382"/>
+      <stop stop-color="#94b67e" offset="0"/>
+      <stop stop-color="#94b67e" stop-opacity="0" offset=".77382"/>
     </radialGradient>
     <radialGradient id="radialGradient73" cx="250.56" cy="268.28" r="82.734" gradientTransform="matrix(.28527 0 0 .24465 107.04 -9.5415)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#98b983" offset="0"/>
-      <stop stop-color="#98b983" stop-opacity="0" offset=".79783"/>
+      <stop stop-color="#a0be8c" offset="0"/>
+      <stop stop-color="#a0be8c" stop-opacity="0" offset=".79783"/>
     </radialGradient>
     <radialGradient id="radialGradient7" cx="349.33" cy="116.62" r="43.558" gradientTransform="matrix(.41673 0 0 .40851 30.071 9.8284)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#fbf1c7" offset="0"/>

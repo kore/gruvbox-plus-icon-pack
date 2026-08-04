@@ -20,8 +20,8 @@
    <path fill="#3c3836" d="M 124.802 53.563 C 144.609 52.738 163.894 60.024 178.187 73.73 C 192.48 87.437 200.54 106.375 200.5 126.155 C 200.41 166.137 167.902 198.5 127.832 198.5 C 88.42 198.318 56.338 166.822 55.516 127.505 C 54.694 88.189 85.432 55.385 124.802 53.563 Z"/>
   </g>
    <linearGradient id="_lgradient_4" x1=".88" x2=".123" y1=".817" y2=".16" gradientTransform="matrix(90.625,0,0,90.531,82.688,80.735)" gradientUnits="userSpaceOnUse">
-    <stop offset="0%" style="stop-color:#98b983"/>
-    <stop offset="100%" style="stop-color:#60834a"/>
+    <stop offset="0%" style="stop-color:#a0be8c"/>
+    <stop offset="100%" style="stop-color:#5e8048"/>
    </linearGradient>
    <ellipse fill="url(#_lgradient_4)" cx="128" cy="126" rx="45.313" ry="45.265" vector-effect="non-scaling-stroke"/>
  </g>

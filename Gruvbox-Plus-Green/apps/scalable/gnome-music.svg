@@ -8,8 +8,8 @@
   </g>
   <defs>
     <linearGradient id="g" x1="99.846" x2="431.14" y1="91.301" y2="91.301" gradientTransform="translate(-246.02,-371.38)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#759f59" offset="0"/>
-      <stop stop-color="#8eb277" offset="1"/>
+      <stop stop-color="#76a05a" offset="0"/>
+      <stop stop-color="#94b67e" offset="1"/>
     </linearGradient>
     <radialGradient id="i" cx="265.28" cy="65.436" r="56" gradientTransform="matrix(1.3372 .35831 -.35834 1.3373 -60.034 -112.8)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#a89984" offset="0"/>

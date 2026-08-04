@@ -7,8 +7,8 @@
  <g clip-path="url(#_clipPath_rXoUt7ffC2gF4X7SwVLWeakULjoDcKv6)">
   <g filter="url(#vYxV5gTFJ7ZlbB9dLW8T6jmD65jNWX8k)">
    <linearGradient id="_lgradient_250" x1=".5" x2=".5" y1="0" y2="1" gradientTransform="matrix(244.648,0,0,228.338,5.68,11.95)" gradientUnits="userSpaceOnUse">
-    <stop offset="0%" style="stop-color:#98b983"/>
-    <stop offset="100%" style="stop-color:#8eb276"/>
+    <stop offset="0%" style="stop-color:#a0be8c"/>
+    <stop offset="100%" style="stop-color:#94b67d"/>
    </linearGradient>
    <path fill="url(#_lgradient_250)" d="M 165.689 11.95 C 239.745 11.95 250.328 22.507 250.328 96.494 L 250.328 155.745 C 250.328 229.731 239.745 240.288 165.689 240.288 L 90.319 240.288 C 16.264 240.288 5.68 229.731 5.68 155.745 L 5.68 96.494 C 5.68 22.507 16.264 11.95 90.319 11.95 L 165.689 11.95 Z"/>
   </g>
@@ -32,24 +32,24 @@
    </linearGradient>
    <path fill="url(#_lgradient_252)" d="M 195.768 124.527 C 195.768 161.954 165.427 192.295 128 192.295 C 98.973 192.295 74.208 174.045 64.554 148.393 C 61.76 140.97 70.411 131.942 70.411 123.542 C 70.411 86.115 87.289 76.789 124.716 76.789 C 142.111 76.789 161.258 63.312 173.256 74.084 C 187.075 86.491 195.768 104.494 195.768 124.527 Z"/>
    <linearGradient id="_lgradient_253" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(67.768,0,0,55.723,60.232,70.041)" gradientUnits="userSpaceOnUse">
-    <stop offset="0%" style="stop-color:#8eb277"/>
-    <stop offset="50%" style="stop-color:#8eb277"/>
-    <stop offset="100%" style="stop-color:#759f59"/>
+    <stop offset="0%" style="stop-color:#94b67e"/>
+    <stop offset="50%" style="stop-color:#94b67e"/>
+    <stop offset="100%" style="stop-color:#76a05a"/>
    </linearGradient>
    <path fill="url(#_lgradient_253)" d="M 87.834 70.041 C 70.506 82.792 60.263 103.013 60.232 124.527 C 60.243 124.94 60.258 125.352 60.276 125.765 L 128 124.527 L 87.834 70.041 Z"/>
    <linearGradient id="_lgradient_254" x1=".5" x2=".5" y1="0" y2="1" gradientTransform="matrix(67.768,0,0,33.756,60.232,116.151)" gradientUnits="userSpaceOnUse">
-    <stop offset="0%" style="stop-color:#98b983"/>
-    <stop offset="100%" style="stop-color:#8eb276"/>
+    <stop offset="0%" style="stop-color:#a0be8c"/>
+    <stop offset="100%" style="stop-color:#94b67d"/>
    </linearGradient>
    <path fill="url(#_lgradient_254)" d="M 60.813 116.151 C 60.447 118.929 60.252 121.726 60.232 124.527 C 60.246 133.228 61.935 141.845 65.208 149.908 L 128 124.527 L 60.813 116.151 Z"/>
    <linearGradient id="_lgradient_255" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(91.132,0,0,67.768,82.733,56.759)" gradientUnits="userSpaceOnUse">
-    <stop offset="0%" style="stop-color:#98b983"/>
-    <stop offset="100%" style="stop-color:#98b983"/>
+    <stop offset="0%" style="stop-color:#a0be8c"/>
+    <stop offset="100%" style="stop-color:#a0be8c"/>
    </linearGradient>
    <path fill="url(#_lgradient_255)" d="M 128 56.759 C 111.275 56.789 95.153 63.002 82.733 74.203 L 128 124.527 L 173.865 74.752 C 161.375 63.213 145.004 56.79 128 56.759 Z"/>
    <linearGradient id="_lgradient_256" x1=".5" x2=".5" y1="0" y2="1" gradientTransform="matrix(28.598,0,0,31.098,102.406,96.426)" gradientUnits="userSpaceOnUse">
-    <stop offset="0%" style="stop-color:#98b983"/>
-    <stop offset="100%" style="stop-color:#8eb276"/>
+    <stop offset="0%" style="stop-color:#a0be8c"/>
+    <stop offset="100%" style="stop-color:#94b67d"/>
    </linearGradient>
    <path fill="url(#_lgradient_256)" d="M 103.18 101.43 C 102.65 100.84 102.37 100.06 102.41 99.27 C 102.46 98.48 102.81 97.73 103.4 97.2 C 104 96.67 104.77 96.39 105.57 96.43 C 106.36 96.47 107.11 96.83 107.64 97.42 L 130.23 122.52 C 130.76 123.11 131.04 123.89 131 124.68 C 130.95 125.48 130.6 126.22 130.01 126.76 C 129.42 127.29 128.64 127.56 127.84 127.52 C 127.05 127.48 126.3 127.12 125.77 126.53 L 103.18 101.43 Z"/>
    <g opacity=".2">
@@ -59,7 +59,7 @@
    <g opacity=".2">
     <path d="M 130.8 128.56 L 113.23 173.74 C 112.94 174.48 112.37 175.08 111.64 175.4 C 110.91 175.72 110.08 175.74 109.34 175.45 C 108.6 175.16 108.01 174.59 107.68 173.86 C 107.36 173.13 107.35 172.31 107.63 171.57 L 125.2 126.39 C 125.49 125.65 126.06 125.05 126.79 124.73 C 127.52 124.41 128.35 124.39 129.09 124.68 C 129.83 124.97 130.43 125.54 130.75 126.27 C 131.07 126.99 131.08 127.82 130.8 128.56 Z"/>
    </g>
-   <path fill="#91b47b" d="M 130.8 125.61 L 113.23 170.79 C 112.94 171.53 112.37 172.13 111.64 172.45 C 110.91 172.77 110.08 172.79 109.34 172.5 C 108.6 172.21 108.01 171.64 107.68 170.91 C 107.36 170.19 107.35 169.36 107.63 168.62 L 125.2 123.44 C 125.49 122.7 126.06 122.1 126.79 121.78 C 127.52 121.46 128.35 121.44 129.09 121.73 C 129.83 122.02 130.43 122.59 130.75 123.32 C 131.07 124.05 131.08 124.87 130.8 125.61 Z"/>
+   <path fill="#98b982" d="M 130.8 125.61 L 113.23 170.79 C 112.94 171.53 112.37 172.13 111.64 172.45 C 110.91 172.77 110.08 172.79 109.34 172.5 C 108.6 172.21 108.01 171.64 107.68 170.91 C 107.36 170.19 107.35 169.36 107.63 168.62 L 125.2 123.44 C 125.49 122.7 126.06 122.1 126.79 121.78 C 127.52 121.46 128.35 121.44 129.09 121.73 C 129.83 122.02 130.43 122.59 130.75 123.32 C 131.07 124.05 131.08 124.87 130.8 125.61 Z"/>
    <g opacity=".2">
     <path d="M 119.928 131.073 C 117.94 126.617 119.944 121.387 124.4 119.399 C 128.855 117.412 134.086 119.416 136.073 123.871 C 138.06 128.327 136.057 133.557 131.601 135.545 C 127.146 137.532 121.915 135.528 119.928 131.073 Z"/>
    </g>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" version="1">
  <rect opacity=".2" width="28" height="24" x="2" y="5" rx="2" ry="2"/>
- <rect style="fill:#61844a" width="28" height="24" x="2" y="4" rx="2" ry="2"/>
+ <rect style="fill:#5f8148" width="28" height="24" x="2" y="4" rx="2" ry="2"/>
  <g opacity=".2" transform="translate(0 .99967)">
   <path d="m12 10c1.6569 0 3 1.3432 3 3s-1.3431 3-3 3-3-1.3432-3-3 1.3431-3 3-3z"/>
   <path d="m12 17.667c6-0.003 6 4 6 4v0.99933h-12v-0.99933s0-3.9973 6.0002-4.0007z"/>

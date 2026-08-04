@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" style="isolation:isolate" width="256" height="256" viewBox="0 0 256 256">
  <g filter="url(#HoyKM0NKHn9ewXT3sjv4mmC0iq1rifUG)">
   <linearGradient id="_lgradient_55" x1=".5" x2=".5" y1="1" y2="0" gradientTransform="matrix(244.648309,0,0,228.338396,5.68,11.95)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%" style="stop-color:#597944"/>
-   <stop offset="100%" style="stop-color:#7ba560"/>
+   <stop offset="0%" style="stop-color:#557441"/>
+   <stop offset="100%" style="stop-color:#7ea763"/>
   </linearGradient>
   <path fill="url(#_lgradient_55)" d="M 165.688919 11.95 C 239.744626 11.95 250.328309 22.507198 250.328309 96.493859 L 250.328309 155.744653 C 250.328309 229.73091 239.744626 240.288396 165.688919 240.288396 L 90.319393 240.288396 C 16.26369 240.288396 5.68 229.73091 5.68 155.744653 L 5.68 96.493859 C 5.68 22.507198 16.26369 11.95 90.319393 11.95 L 165.688919 11.95 Z"/>
  </g>
@@ -20,26 +20,26 @@
    <path d="M 57.149436 154.709837 C 56.903193 156.388772 56.77193 158.082969 56.77193 159.797518 C 68.875 162.5 70.875 162.875 87.298027 165.797518 L 87.298027 154.709837 L 57.149436 154.709837 Z M 168.701973 154.709837 L 168.701973 165.797518 C 185.25 162.75 185.25 163.125 199.22807 159.797518 C 199.22807 158.084903 199.096604 156.389077 198.850462 154.709837 L 168.700854 154.709837 L 168.701973 154.709837 Z M 87.299044 188.365876 L 87.299044 193.45356 C 87.299044 193.45356 87.807814 200.5 94.93057 200.5 L 161.070448 200.5 C 168.193204 200.5 168.701973 193.454577 168.701973 193.454577 L 168.701973 188.366894 C 168.701973 188.366894 168.193204 195.413334 161.070448 195.413334 L 94.93057 195.413334 C 87.807814 195.413334 87.299044 188.366894 87.299044 188.366894 L 87.299044 188.365876 Z"/>
   </g>
   <linearGradient id="_lgradient_57" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(142.455122,0,0,91.578291,56.77193,106.376867)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%" style="stop-color:#98b983"/>
-   <stop offset="100%" style="stop-color:#6a9051"/>
+   <stop offset="0%" style="stop-color:#a0be8c"/>
+   <stop offset="100%" style="stop-color:#698f50"/>
   </linearGradient>
   <path fill="url(#_lgradient_57)" d="M 127.999491 106.376867 C 88.661528 106.376867 56.77193 130.019329 56.77193 157.253697 C 69.25 160.125 73.25 161 87.298027 163.253697 L 87.298027 190.908718 C 87.298027 190.908718 87.806796 197.955158 94.929552 197.955158 L 161.06943 197.955158 C 168.192186 197.955158 168.700956 190.908718 168.700956 190.908718 L 168.700956 163.253697 C 183 160.625 185.875 160.125 199.227053 157.253697 C 199.227053 130.019329 167.337454 106.376867 127.999491 106.376867 Z"/>
   <g opacity=".2">
    <path fill="#ebdbb2" d="M 128 106.377193 C 88.662037 106.377193 56.77193 130.020018 56.77193 157.254386 L 56.866331 157.254386 C 58.774024 131.107538 89.891349 108.921053 128 108.921053 C 166.108651 108.921053 197.225976 131.107538 199.13367 157.254386 L 199.22807 157.254386 C 199.22807 130.020018 167.337963 106.377193 128 106.377193 Z"/>
   </g>
   <linearGradient id="_lgradient_58" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(40.701464,0,0,24.876883,107.648759,106.376867)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%" style="stop-color:#60834a"/>
-   <stop offset="50%" style="stop-color:#8eb276"/>
-   <stop offset="100%" style="stop-color:#60834a"/>
+   <stop offset="0%" style="stop-color:#5e8048"/>
+   <stop offset="50%" style="stop-color:#94b67d"/>
+   <stop offset="100%" style="stop-color:#5e8048"/>
   </linearGradient>
   <path fill="url(#_lgradient_58)" d="M 107.648759 106.376867 L 148.350223 106.376867 L 143.26254 126.7276 C 131.754519 132.757467 121.589153 132.767467 112.736443 126.7276 L 107.648759 106.376867 Z"/>
   <g opacity=".2">
    <circle cx="128" cy="88.57" r="30.526" vector-effect="non-scaling-stroke"/>
   </g>
   <linearGradient id="_lgradient_59" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(61.052632,0,0,61.052632,97.473684,55.5)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%" style="stop-color:#8eb277"/>
-   <stop offset="50%" style="stop-color:#8eb277"/>
-   <stop offset="100%" style="stop-color:#759f59"/>
+   <stop offset="0%" style="stop-color:#94b67e"/>
+   <stop offset="50%" style="stop-color:#94b67e"/>
+   <stop offset="100%" style="stop-color:#76a05a"/>
   </linearGradient>
   <circle fill="url(#_lgradient_59)" cx="128" cy="86.026" r="30.526" vector-effect="non-scaling-stroke"/>
   <g opacity=".2">

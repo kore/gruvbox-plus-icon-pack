@@ -21,8 +21,8 @@
     </linearGradient>
     <path d="m60 105.3h136c5.361 0 9.714 4.353 9.714 9.714v73.82c0 5.361-4.353 9.714-9.714 9.714h-136c-5.361 0-9.714-4.353-9.714-9.714v-73.82c0-5.361 4.353-9.714 9.714-9.714z" fill="url(#_lgradient_55)"/>
     <linearGradient id="_lgradient_56" x1=".5" x2=".5" y2="1" gradientTransform="matrix(155.4 0 0 23.31 50.29 175.2)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb276" offset="0"/>
-      <stop stop-color="#60834a" offset="1"/>
+      <stop stop-color="#94b67d" offset="0"/>
+      <stop stop-color="#5e8048" offset="1"/>
     </linearGradient>
     <path d="m50.29 175.2v13.6c0 5.378 4.332 9.714 9.714 9.714h136c5.378 0 9.714-4.336 9.714-9.714v-13.6z" fill="url(#_lgradient_56)"/>
     <g opacity=".2">

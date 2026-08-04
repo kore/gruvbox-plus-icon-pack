@@ -1,8 +1,8 @@
 <svg width="256" height="256" version="1.1" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="paint2_linear" x1="114.68" x2="114.68" y1="89.993" y2="165.39" gradientTransform="matrix(1.1909 0 0 1.1909 -26.892 -42.098)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#759f59" offset="4e-8"/>
-      <stop stop-color="#8eb277" offset="1"/>
+      <stop stop-color="#76a05a" offset="4e-8"/>
+      <stop stop-color="#94b67e" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient26-7" x1="-160" x2="-160" y2="226" gradientTransform="translate(267,15)" gradientUnits="userSpaceOnUse">
       <stop stop-color="#3c3836" offset="0"/>

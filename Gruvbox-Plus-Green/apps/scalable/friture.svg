@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" style="isolation:isolate" width="256" height="256" viewBox="0 0 256 256">
  <g filter="url(#eyYLory5bt52f1bBQahdZIW2SE2SzCRf)">
   <linearGradient id="_lgradient_43" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(244.648309,0,0,228.338396,5.68,11.95)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%" style="stop-color:#8eb277"/>
-   <stop offset="50%" style="stop-color:#85ac6b"/>
-   <stop offset="100%" style="stop-color:#6b9252"/>
+   <stop offset="0%" style="stop-color:#94b67e"/>
+   <stop offset="50%" style="stop-color:#89af70"/>
+   <stop offset="100%" style="stop-color:#6b9152"/>
   </linearGradient>
   <path fill="url(#_lgradient_43)" d="M 165.688919 11.95 C 239.744626 11.95 250.328309 22.507198 250.328309 96.493859 L 250.328309 155.744653 C 250.328309 229.73091 239.744626 240.288396 165.688919 240.288396 L 90.319393 240.288396 C 16.26369 240.288396 5.68 229.73091 5.68 155.744653 L 5.68 96.493859 C 5.68 22.507198 16.26369 11.95 90.319393 11.95 L 165.688919 11.95 Z"/>
  </g>
@@ -21,8 +21,8 @@
    <path d="M 99.38791 119.013038 L 65.128614 169.995878 C 60.646824 174.994457 60.187164 178.772228 61.886709 184.50745 C 64.371333 192.76586 69.281494 196.773178 76.729812 197.981311 C 84.106642 199.491952 86.827741 197.670795 92.252529 192.937273 L 139.901125 151.36038 L 140.956444 152.115002 L 99.38791 119.013038 Z"/>
   </g>
   <linearGradient id="_lgradient_45" x1=".146" x2=".854" y1=".146" y2=".854" gradientTransform="matrix(79.9813,0,0,79.486962,64.046061,115.275528)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%" style="stop-color:#597944"/>
-   <stop offset="100%" style="stop-color:#7ba560"/>
+   <stop offset="0%" style="stop-color:#557441"/>
+   <stop offset="100%" style="stop-color:#7ea763"/>
   </linearGradient>
   <path fill="url(#_lgradient_45)" d="M 102.458834 115.275528 L 68.199538 166.258368 C 63.717747 171.256949 63.258087 175.034714 64.957635 180.769938 C 67.442258 189.028351 72.352416 193.03567 79.800732 194.243801 C 87.177566 195.754442 89.898662 193.933286 95.323452 189.19976 L 142.972042 147.62287 L 144.027362 148.377494 L 102.458834 115.275528 Z"/>
   <g opacity=".4" filter="url(#Got8Cntd1NqWxPICPTVi4Wjm2ohTsmpZ)">

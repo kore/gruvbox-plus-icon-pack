@@ -1,6 +1,6 @@
 <svg width="48" height="48" version="1.1" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
   <rect transform="matrix(0,-1,-1,0,0,-284.3)" x="-329.3" y="-42" width="37" height="36" rx="3" ry="3" fill="#282828" opacity=".2"/>
-  <rect transform="matrix(0,-1,-1,0,0,-284.3)" x="-328.3" y="-42" width="37" height="36" rx="3" ry="3" fill="#85ac6b"/>
+  <rect transform="matrix(0,-1,-1,0,0,-284.3)" x="-328.3" y="-42" width="37" height="36" rx="3" ry="3" fill="#89af70"/>
   <path transform="translate(0,-284.3)" d="m38 296.3h-28v5.6001l3 2.3999 3-2 4 1 4-2 4 2 6-2 4 0.60014z" fill="#282828" opacity=".3"/>
   <path transform="translate(0,-284.3)" d="m38 295.3h-28v5.6001l3 2.3999 3-2 4 1 4-2 4 2 6-2 4 0.60014z" fill="#ebdbb2"/>
   <path transform="translate(0,-284.3)" d="m9 291.3c-1.662 0-3 1.338-3 3v1c0-1.662 1.338-3 3-3h30c1.662 0 3 1.338 3 3v-1c0-1.662-1.338-3-3-3z" fill="#ebdbb2" opacity=".2"/>

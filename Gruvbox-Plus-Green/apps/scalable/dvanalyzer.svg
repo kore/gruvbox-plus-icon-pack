@@ -14,14 +14,14 @@
   </g>
   <g>
    <linearGradient id="_lgradient_26" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(57.556,0,0,57.556,99.222,52.8)" gradientUnits="userSpaceOnUse">
-    <stop offset="0%" style="stop-color:#91b47b"/>
+    <stop offset="0%" style="stop-color:#98b982"/>
     <stop offset="100%" style="stop-color:#6e9554"/>
    </linearGradient>
    <circle fill="url(#_lgradient_26)" cx="128" cy="81.578" r="28.778" vector-effect="non-scaling-stroke"/>
    <linearGradient id="_lgradient_27" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(74,0,0,113.2,91,126.8)" gradientUnits="userSpaceOnUse">
-    <stop offset="0%" style="stop-color:#8eb277"/>
-    <stop offset="50%" style="stop-color:#85ac6b"/>
-    <stop offset="100%" style="stop-color:#85ac6b"/>
+    <stop offset="0%" style="stop-color:#94b67e"/>
+    <stop offset="50%" style="stop-color:#89af70"/>
+    <stop offset="100%" style="stop-color:#89af70"/>
    </linearGradient>
    <path fill="url(#_lgradient_27)" d="M 91 163.8 L 91 240 L 107.444 240 L 107.444 194.562 C 113.325 198.501 120.396 200.8 128 200.8 C 148.421 200.8 165 184.221 165 163.8 C 165 143.379 148.421 126.8 128 126.8 C 107.579 126.8 91 143.379 91 163.8 Z"/>
   </g>

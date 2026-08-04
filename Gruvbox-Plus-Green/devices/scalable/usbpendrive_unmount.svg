@@ -7,12 +7,12 @@
       <stop stop-color="#282828" stop-opacity=".4" offset="1"/>
     </linearGradient>
     <linearGradient id="b" x1=".5002" x2=".5002" y2="1" gradientTransform="matrix(244,0,0,228,5.981,12.12)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb276" offset="0"/>
-      <stop stop-color="#60834a" offset="1"/>
+      <stop stop-color="#94b67d" offset="0"/>
+      <stop stop-color="#5e8048" offset="1"/>
     </linearGradient>
     <linearGradient id="b-9-6" x1=".6517" x2=".6515" y1=".5002" y2=".9999" gradientTransform="matrix(244 0 0 228 6.022 11.07)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb277" offset="0"/>
-      <stop stop-color="#5f8148" offset="1"/>
+      <stop stop-color="#94b67e" offset="0"/>
+      <stop stop-color="#5c7d46" offset="1"/>
     </linearGradient>
   </defs>
   <g transform="translate(0,1.88)" filter="url(#a)" style="isolation:isolate">

@@ -7,12 +7,12 @@
             <stop offset="1" stop-opacity=".498"/>
         </linearGradient>
         <clipPath id="d">
-            <path d="M361.938-212C507.235-212 528-191.287 528-46.125v116.25C528 215.286 507.235 236 361.937 236H214.063C68.766 236 48 215.286 48 70.125v-116.25C48-191.287 68.765-212 214.063-212z" fill="#83aa69"/>
+            <path d="M361.938-212C507.235-212 528-191.287 528-46.125v116.25C528 215.286 507.235 236 361.937 236H214.063C68.766 236 48 215.286 48 70.125v-116.25C48-191.287 68.765-212 214.063-212z" fill="#86ad6d"/>
         </clipPath>
         <linearGradient id="f" x1="153.442" x2="153.442" y1="171.66" y2="136.658" gradientTransform="translate(-26.432 -32.77)" gradientUnits="userSpaceOnUse" xlink:href="#a"/>
         <linearGradient id="a">
-            <stop offset="0" stop-color="#91b47b"/>
-            <stop offset="1" stop-color="#91b47b" stop-opacity="0"/>
+            <stop offset="0" stop-color="#98b982"/>
+            <stop offset="1" stop-color="#98b982" stop-opacity="0"/>
         </linearGradient>
         <linearGradient id="h" x1="88" x2="488" y1="88" y2="488" gradientUnits="userSpaceOnUse">
             <stop offset="0" stop-opacity=".588"/>
@@ -42,7 +42,7 @@
         <path d="M125.57 49.59v156.289h34.239c24.627 0 27.277-2.53 27.156-27.207V76.797c.12-24.678-2.53-27.207-27.156-27.207z" fill="#ebdbb2" opacity=".2"/>
         <path d="M86.903 71.968l-13.769 36.281h-3.382v2.791h9.768v-2.79h-3.127l3.262-8.38h16.188l3.259 8.38h-4.225v2.79h14.012v-2.79h-3.865L91.25 71.967zm.846 6.28l7.128 18.844H80.741z" font-size="13.717" font-weight="400" letter-spacing="0" overflow="visible" word-spacing="0" fill="#282828"/>
         <path d="M114.406 74.76v2.79h66.982v-2.79zM114.406 85.923v2.79h66.982v-2.79zM114.406 97.035v2.79h66.982v-2.79zM114.406 108.198v2.791h66.982v-2.79zM69.752 119.362v2.79l111.636.052v-2.79zM69.752 130.525v2.791h111.636v-2.79zM69.752 141.689v2.79h111.636v-2.79zM69.752 152.852v2.791l111.636.052v-2.791zM69.752 164.016v2.79h111.636v-2.79zM69.752 175.18v2.79h92.1v-2.79z" fill-opacity=".996" fill="#ebdbb2"/>
-        <path fill="#91b47b" d="M5.567 136.105h240v2.79h-240z"/>
+        <path fill="#98b982" d="M5.567 136.105h240v2.79h-240z"/>
         <path fill="url(#j)" opacity=".4" d="M97.63 252.56h250.496v45.532H97.63z" transform="translate(16.291 -10.067) scale(.49036)"/>
         <path transform="matrix(.49036 0 0 -.49036 16.291 -10.067)" fill="url(#k)" opacity=".4" d="M97.63-349.32h250.496v45.532H97.63z"/>
         <path d="M64.166 138.898v39.774c0 24.677 2.53 27.207 27.157 27.207h68.486c24.627 0 27.277-2.53 27.156-27.207v-39.774z" opacity=".45"/>

@@ -14,7 +14,7 @@
             <stop offset="1" stop-opacity=".498"/>
         </linearGradient>
         <clipPath id="l" clipPathUnits="userSpaceOnUse">
-            <path d="M361.938-212C507.235-212 528-191.287 528-46.125v116.25C528 215.286 507.235 236 361.937 236H214.063C68.766 236 48 215.286 48 70.125v-116.25C48-191.287 68.765-212 214.063-212z" fill="#83aa69"/>
+            <path d="M361.938-212C507.235-212 528-191.287 528-46.125v116.25C528 215.286 507.235 236 361.937 236H214.063C68.766 236 48 215.286 48 70.125v-116.25C48-191.287 68.765-212 214.063-212z" fill="#86ad6d"/>
         </clipPath>
         <linearGradient id="k" x1="256" x2="256" y1="-212" y2="-93.481" gradientTransform="matrix(.62409 0 0 .55 -30.946 178.363)" gradientUnits="userSpaceOnUse" xlink:href="#b"/>
         <linearGradient id="b">
@@ -23,8 +23,8 @@
         </linearGradient>
         <linearGradient id="j" x1="197.5" x2="197.5" y1="-124.344" y2="-212" gradientTransform="matrix(.7356 0 0 .74074 -59.626 229.237)" gradientUnits="userSpaceOnUse" xlink:href="#c"/>
         <linearGradient id="c">
-            <stop offset="0" stop-color="#91b47b"/>
-            <stop offset="1" stop-color="#91b47b"/>
+            <stop offset="0" stop-color="#98b982"/>
+            <stop offset="1" stop-color="#98b982"/>
         </linearGradient>
         <linearGradient id="i" x1="255.75" x2="255.75" y1="400" y2="208" gradientTransform="matrix(.50926 0 0 .50926 -1.684 43.681)" gradientUnits="userSpaceOnUse" xlink:href="#d"/>
         <linearGradient id="d">

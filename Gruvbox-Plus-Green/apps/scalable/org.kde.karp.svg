@@ -8,7 +8,7 @@
       <stop stop-opacity=".2" offset="1"/>
     </linearGradient>
     <linearGradient id="linearGradient6" x1="140" x2="140" y1="12" y2="240" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#91b47b" offset="0"/>
+      <stop stop-color="#98b982" offset="0"/>
       <stop stop-color="#6e9554" offset="1"/>
     </linearGradient>
     <radialGradient id="b" cx="-12.915" cy="3.5248" r="11.947" gradientTransform="matrix(.34313 -.000747 -.001541 .086832 2.6213 10.77)" gradientUnits="userSpaceOnUse">

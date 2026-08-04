@@ -41,8 +41,8 @@
       <stop stop-color="#7c6f64" offset="1"/>
     </linearGradient>
     <radialGradient id="d" cx="40" cy="32" r="120" gradientTransform="matrix(1.3755 0 0 1.3755 39.872 37.968)" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb277" offset="0"/>
-      <stop stop-color="#7ba560" offset="1"/>
+      <stop stop-color="#94b67e" offset="0"/>
+      <stop stop-color="#7ea763" offset="1"/>
     </radialGradient>
     <radialGradient id="radialGradient33" cx="48" cy="40" r="80" gradientUnits="userSpaceOnUse">
       <stop stop-color="#282828" stop-opacity=".4" offset="0"/>

@@ -32,18 +32,18 @@
       <stop stop-opacity=".498" offset="1"/>
     </linearGradient>
     <linearGradient id="paint2_linear" x1="77.18" x2="77.18" y1="71.7" y2="198.5" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#85ac6b" offset="1e-7"/>
-      <stop stop-color="#719a56" offset="1"/>
+      <stop stop-color="#89af70" offset="1e-7"/>
+      <stop stop-color="#719a57" offset="1"/>
     </linearGradient>
     <linearGradient id="paint3_linear" x1="67" x2="67" y1="56" y2="86.53" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb277" offset="1e-7"/>
-      <stop stop-color="#8eb277" offset=".5"/>
-      <stop stop-color="#8eb277" offset="1"/>
+      <stop stop-color="#94b67e" offset="1e-7"/>
+      <stop stop-color="#94b67e" offset=".5"/>
+      <stop stop-color="#94b67e" offset="1"/>
     </linearGradient>
     <linearGradient id="paint4_linear" x1="138.2" x2="138.2" y1="56" y2="86.53" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8eb277" offset="1e-7"/>
-      <stop stop-color="#8eb277" offset=".5"/>
-      <stop stop-color="#8eb277" offset="1"/>
+      <stop stop-color="#94b67e" offset="1e-7"/>
+      <stop stop-color="#94b67e" offset=".5"/>
+      <stop stop-color="#94b67e" offset="1"/>
     </linearGradient>
     <clipPath id="clip0">
       <rect width="256" height="256" fill="#ebdbb2"/>

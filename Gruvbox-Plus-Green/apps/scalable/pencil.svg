@@ -19,9 +19,9 @@
   <circle fill="#ebdbb2" cx="128" cy="126.527" r="82.5" vector-effect="non-scaling-stroke"/>
   <path fill="#665c54" fill-rule="evenodd" d="M 145.679 97.063 L 104.429 118.277 L 104.429 205.55 C 112.076 207.843 120.016 209.015 128 209.027 C 150.189 208.997 171.43 200.031 186.929 184.153 L 186.929 118.277 L 145.679 97.063 Z"/>
   <linearGradient id="_lgradient_216" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(70.714,0,0,106.071,110.321,102.955)" gradientUnits="userSpaceOnUse">
-   <stop offset="0%" style="stop-color:#8eb277"/>
-   <stop offset="50%" style="stop-color:#85ac6b"/>
-   <stop offset="100%" style="stop-color:#85ac6b"/>
+   <stop offset="0%" style="stop-color:#94b67e"/>
+   <stop offset="50%" style="stop-color:#89af70"/>
+   <stop offset="100%" style="stop-color:#89af70"/>
   </linearGradient>
   <path fill="url(#_lgradient_216)" fill-rule="evenodd" d="M 145.679 102.955 L 110.321 122.408 L 110.321 207.047 C 116.126 208.342 122.053 209.006 128 209.027 C 147.412 208.996 166.192 202.12 181.036 189.61 L 181.036 122.408 L 145.679 102.955 Z"/>
   <path fill="#665c54" d="M 157.464 120.634 C 157.464 122.739 155.218 124.685 151.571 125.737 C 147.925 126.79 143.432 126.79 139.786 125.737 C 136.139 124.685 133.893 122.739 133.893 120.634"/>

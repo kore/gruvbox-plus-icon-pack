@@ -7,20 +7,20 @@
   <path fill="url(#_lgradient_741)" d="M 165.689 11.95 C 239.745 11.95 250.328 22.507 250.328 96.494 L 250.328 155.745 C 250.328 229.731 239.745 240.288 165.689 240.288 L 90.319 240.288 C 16.264 240.288 5.68 229.731 5.68 155.745 L 5.68 96.494 C 5.68 22.507 16.264 11.95 90.319 11.95 L 165.689 11.95 Z"/>
  </g>
  <linearGradient id="_lgradient_742" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(27.259,0,0,33.828,185,206.138)" gradientUnits="userSpaceOnUse">
-  <stop offset="0%" style="stop-color:#98b983"/>
-  <stop offset="100%" style="stop-color:#98b983"/>
+  <stop offset="0%" style="stop-color:#a0be8c"/>
+  <stop offset="100%" style="stop-color:#a0be8c"/>
  </linearGradient>
  <path fill="url(#_lgradient_742)" d="M 185 206.138 L 212.259 206.138 L 212.259 206.138 L 212.149 237.091 L 212.149 237.091 C 204.619 238.673 195.654 239.543 185 239.966 L 185 206.138 L 185 206.138 Z"/>
  <linearGradient id="_lgradient_743" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(129.667,0,0,34.151,55.333,206.138)" gradientUnits="userSpaceOnUse">
-  <stop offset="0%" style="stop-color:#8eb277"/>
-  <stop offset="50%" style="stop-color:#8eb277"/>
-  <stop offset="100%" style="stop-color:#759f59"/>
+  <stop offset="0%" style="stop-color:#94b67e"/>
+  <stop offset="50%" style="stop-color:#94b67e"/>
+  <stop offset="100%" style="stop-color:#76a05a"/>
  </linearGradient>
  <path fill="url(#_lgradient_743)" d="M 185 206.138 L 55.333 206.138 L 55.333 238.811 L 55.333 238.811 C 64.955 239.923 76.538 240.288 90.319 240.288 L 165.689 240.288 C 172.672 240.288 179.091 240.195 185 239.966 L 185 206.138 L 185 206.138 Z"/>
  <linearGradient id="_lgradient_744" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(37.586,0,0,34.38,212.68,53.62)" gradientUnits="userSpaceOnUse">
-  <stop offset="0%" style="stop-color:#60834a"/>
-  <stop offset="50%" style="stop-color:#8eb276"/>
-  <stop offset="100%" style="stop-color:#60834a"/>
+  <stop offset="0%" style="stop-color:#5e8048"/>
+  <stop offset="50%" style="stop-color:#94b67d"/>
+  <stop offset="100%" style="stop-color:#5e8048"/>
  </linearGradient>
  <path fill="url(#_lgradient_744)" d="M 212.68 88 L 212.802 53.62 L 247.766 53.62 L 247.766 53.62 C 249.398 62.885 250.09 74.203 250.266 88 L 212.68 88 L 212.68 88 Z"/>
  <linearGradient id="_lgradient_745" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(157.469,0,0,34.38,55.333,53.62)" gradientUnits="userSpaceOnUse">
@@ -44,9 +44,9 @@
  </linearGradient>
  <path fill="url(#_lgradient_748)" d="M 247.766 53.62 C 241.636 18.061 222.034 11.95 165.689 11.95 L 90.319 11.95 C 76.538 11.95 64.955 12.316 55.333 13.427 L 55.333 53.62 L 247.766 53.62 L 247.766 53.62 Z"/>
  <linearGradient id="_lgradient_749" x1="0" x2="0" y1="0" y2="1" gradientTransform="matrix(47.1,0,0,40.193,8.233,13.427)" gradientUnits="userSpaceOnUse">
-  <stop offset="0%" style="stop-color:#91b47b"/>
-  <stop offset="50%" style="stop-color:#91b47b"/>
-  <stop offset="100%" style="stop-color:#91b47b"/>
+  <stop offset="0%" style="stop-color:#98b982"/>
+  <stop offset="50%" style="stop-color:#98b982"/>
+  <stop offset="100%" style="stop-color:#98b982"/>
  </linearGradient>
  <path fill="url(#_lgradient_749)" d="M 55.333 53.62 L 55.333 13.427 C 25.214 16.711 12.871 26.755 8.233 53.62 L 55.333 53.62 L 55.333 53.62 Z"/>
  <g opacity=".4">
