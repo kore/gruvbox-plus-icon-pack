@@ -3,7 +3,7 @@
 <br />
 
 <p align="center">
-  <img alt="apps" src="https://img.shields.io/badge/7.7k-apps_count?style=flat-square&label=apps%20icons&labelColor=%23504945&color=%23458588"/>
+  <img alt="apps" src="https://img.shields.io/badge/7.8k-apps_count?style=flat-square&label=apps%20icons&labelColor=%23504945&color=%23458588"/>
   <img alt="actions" src="https://img.shields.io/badge/3.3k-actions_count?style=flat-square&label=actions%20icons&labelColor=%23504945&color=%23689d6a"/>
   <img alt="panel" src="https://img.shields.io/badge/2.9k-panel_count?style=flat-square&label=panel%20icons&labelColor=%23504945&color=%23d79921"/>
   <img alt="places" src="https://img.shields.io/badge/3.5k-places_count?style=flat-square&label=places%20icons&labelColor=%23504945&color=%23b16286"/>
@@ -156,12 +156,11 @@ Contribution
 ------------
 
 If You'll find a missing icon please open a new issue and give as much information as You can:
-1. If it's a program, please provide name and link to the website or repository page.
+1. If it's a program, please provide a name and a link to the repository page (or webpage if repo doesn't exist).
 2. If You can, find a link to the original svg icon.
-3. Link to .desktop file (located in .local/share/applications or /usr/share/applications folder) and output of the xprop.
+3. Link to .desktop file (located in .local/share/applications or /usr/share/applications folder).
 
-If You want to create new icons Yourself or modify existing ones please read how to do that
-[HERE](https://github.com/SylEleuth/gruvbox-plus-icon-pack/tree/master/templates).
+If You want to create new icons Yourself or modify existing ones please read [THIS](https://github.com/SylEleuth/gruvbox-plus-icon-pack/wiki/How-to-create-icons).
 
 If You have any questions, suggestions or propositions please use [Discussions page](https://github.com/SylEleuth/gruvbox-plus-icon-pack/discussions).
 
@@ -174,4 +173,4 @@ License
 -------
 Gruvbox Plus icon theme is a free and open source project distributed under the terms of the GNU General Public License, version 3. See the [`LICENSE`](LICENSE) file for details.
 
-You can find additional licenses [here]().
+You can find additional licenses [here](https://github.com/SylEleuth/gruvbox-plus-icon-pack/blob/master/Licenses).
