@@ -1,0 +1,138 @@
+#!/usr/bin/env python3
+"""Rebase the fork onto upstream, regenerate the green variant, optionally release.
+
+Usage:
+  scripts/sync-upstream                    # rebase + regenerate + commit, no push
+  scripts/sync-upstream --release          # ...then tag next v0.0.N and push
+  scripts/sync-upstream --release v0.1.0   # ...with an explicit version
+  scripts/sync-upstream --release-only     # skip the sync, just tag HEAD and push
+
+Steps:
+  1. Ensure an `upstream` remote (SylEleuth/gruvbox-plus-icon-pack) that never
+     fetches tags -- upstream's v6.x tags would otherwise mix with ours.
+  2. Fetch upstream and rebase master onto upstream/master. Pending `fixup!`
+     commits are squashed automatically; merge commits are linearised.
+  3. Run scripts/recolor-green and scripts/render-green-preview, committing the
+     result as "chore: Regenerate green variant" if anything changed.
+  4. With --release: tag, then force-push master (with lease, as the rebase
+     rewrites history) and the tag. The tag push triggers the release workflow.
+
+The pre-sync HEAD is saved as refs/backup/pre-sync; undo a bad sync with
+  git reset --hard refs/backup/pre-sync
+"""
+
+import argparse
+import os
+import re
+import subprocess
+import sys
+
+UPSTREAM_URL = "https://github.com/SylEleuth/gruvbox-plus-icon-pack.git"
+BRANCH = "master"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def git(*args, capture=False, check=True, env=None):
+    res = subprocess.run(
+        ["git", *args], cwd=ROOT, check=check, text=True, env=env,
+        stdout=subprocess.PIPE if capture else None,
+    )
+    return res.stdout.strip() if capture else res.returncode
+
+
+def die(msg):
+    sys.exit(f"error: {msg}")
+
+
+def step(msg):
+    print(f"\n==> {msg}", flush=True)
+
+
+def preflight():
+    if git("rev-parse", "--abbrev-ref", "HEAD", capture=True) != BRANCH:
+        die(f"not on {BRANCH}")
+    if git("status", "--porcelain", capture=True):
+        die("working tree not clean; commit or stash first")
+
+
+def sync():
+    step("Fetching upstream")
+    remotes = git("remote", capture=True).split()
+    if "upstream" not in remotes:
+        git("remote", "add", "upstream", UPSTREAM_URL)
+    git("config", "remote.upstream.tagOpt", "--no-tags")
+    git("fetch", "--no-tags", "upstream")
+    git("fetch", "origin")
+
+    behind = git("rev-list", "--count", f"HEAD..upstream/{BRANCH}", capture=True)
+    print(f"{behind} new upstream commit(s)")
+
+    step(f"Rebasing onto upstream/{BRANCH} (backup: refs/backup/pre-sync)")
+    git("update-ref", "refs/backup/pre-sync", "HEAD")
+    # Non-interactive "interactive" rebase, purely so --autosquash applies.
+    env = dict(os.environ, GIT_SEQUENCE_EDITOR=":")
+    if git("rebase", "-i", "--autosquash", f"upstream/{BRANCH}",
+           check=False, env=env) != 0:
+        die("rebase stopped on a conflict. Resolve it and run "
+            "'git rebase --continue', then re-run this script, or abort with "
+            "'git rebase --abort'.")
+
+    step("Regenerating Gruvbox-Plus-Green and preview")
+    subprocess.run([sys.executable, "scripts/recolor-green"], cwd=ROOT, check=True)
+    subprocess.run([sys.executable, "scripts/render-green-preview"], cwd=ROOT, check=True)
+    git("add", "-A", "Gruvbox-Plus-Green", ".github/green-preview.png")
+    if git("diff", "--cached", "--quiet", check=False) != 0:
+        git("commit", "-q", "-m", "chore: Regenerate green variant")
+        print("Committed regenerated variant")
+    else:
+        print("Variant already up to date")
+
+
+def next_version():
+    tags = git("tag", "--list", "v*", capture=True).split()
+    versions = sorted(
+        tuple(map(int, m.groups()))
+        for t in tags if (m := re.fullmatch(r"v(\d+)\.(\d+)\.(\d+)", t))
+        and int(m.group(1)) < 6  # guard against stray upstream v6.x tags
+    )
+    major, minor, patch = versions[-1] if versions else (0, 0, 0)
+    return f"v{major}.{minor}.{patch + 1}"
+
+
+def release(version):
+    version = version or next_version()
+    if not re.fullmatch(r"v\d+\.\d+\.\d+", version):
+        die(f"bad version {version!r}, expected vX.Y.Z")
+    if git("rev-parse", "-q", "--verify", f"refs/tags/{version}",
+           capture=True, check=False):
+        die(f"tag {version} already exists")
+    step(f"Tagging {version} and pushing")
+    git("tag", version)
+    git("push", "--force-with-lease", "origin", BRANCH)
+    git("push", "origin", version)
+    print(f"Pushed {version}; the release workflow will publish the Nix hash.")
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    g = ap.add_mutually_exclusive_group()
+    g.add_argument("--release", nargs="?", const="", metavar="VERSION",
+                   help="tag (default: next patch version) and push after syncing")
+    g.add_argument("--release-only", nargs="?", const="", metavar="VERSION",
+                   help="skip syncing; tag current HEAD and push")
+    args = ap.parse_args()
+
+    preflight()
+    if args.release_only is None:
+        sync()
+        print("\nLocal history:", flush=True)
+        git("--no-pager", "log", "--oneline", f"upstream/{BRANCH}..HEAD")
+    if args.release is not None or args.release_only is not None:
+        release(args.release or args.release_only)
+    else:
+        print(f"\nReview, then release with: scripts/sync-upstream --release-only"
+              f"  (would tag {next_version()})")
+
+
+if __name__ == "__main__":
+    main()

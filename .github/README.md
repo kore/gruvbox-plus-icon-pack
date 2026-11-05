@@ -45,12 +45,17 @@ python3 scripts/render-green-preview  # -> .github/green-preview.png
 ## Keeping up with upstream
 
 ```sh
-git fetch upstream && git merge upstream/master # Pull upstream, review
-python3 scripts/recolor-green                   # Regenerate the variant
-python3 scripts/render-green-preview            # Refresh the preview image
-git add Gruvbox-Plus-Green && git commit -m "chore: Regenerate green variant"
-git tag v0.0.2 && git push && git push --tags   # Cut a release
+python3 scripts/sync-upstream                 # Rebase onto upstream, regenerate, commit
+python3 scripts/sync-upstream --release-only  # After review: tag next v0.0.N, push
 ```
+
+`sync-upstream` adds the `upstream` remote if needed (configured to never fetch
+upstream's `v6.x` tags), rebases `master` onto `upstream/master` (squashing any
+pending `fixup!` commits), runs `recolor-green` and `render-green-preview`, and
+commits the result. Releasing force-pushes `master` with `--force-with-lease`
+(the rebase rewrites history) and pushes the tag. `--release` does both in one go,
+and an explicit version can be passed (`--release-only v0.1.0`). The pre-sync
+state is kept at `refs/backup/pre-sync` (`git reset --hard refs/backup/pre-sync`).
 
 Pushing a `v*` tag triggers
 [`.github/workflows/green-variant-release.yml`](workflows/green-variant-release.yml),
